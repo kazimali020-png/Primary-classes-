@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>اردو کا شجرہ | Urdu Ka Shajra — 500 منفرد SLO سوالات</title>
+  <title>اردو کا شجرہ | Urdu Ka Shajra — مکمل PECTAA SLO ٹیسٹ پریکٹس ایپ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -233,11 +233,11 @@
           <div class="logo-box">UKS</div>
           <div>
             <div class="brand-title">اردو کا شجرہ (Urdu Ka Shajra)</div>
-            <div class="brand-tagline">ہر جماعت و مضمون میں متعدد SLOs — ہر SLO میں کم از کم 5 منفرد سوالات (کل 500 سوالات)</div>
+            <div class="brand-tagline">مکمل PECTAA SLO ٹیسٹ پریکٹس ایپ — اردو و انگریزی میڈیم (ہر SLO میں کم از کم 5 منفرد سوالات)</div>
           </div>
         </div>
         <div>
-          <span class="badge" id="bankCountBadge">500 منفرد سوالات فعال</span>
+          <span class="badge" id="bankCountBadge">سوالات لوڈ ہو رہے ہیں...</span>
         </div>
       </div>
 
@@ -252,9 +252,9 @@
     <!-- HOME VIEW -->
     <section id="view-home">
       <div class="card">
-        <div class="section-title">ٹیسٹ سیٹ اپ — ہر SLO کا الگ اور منفرد ٹیسٹ</div>
+        <div class="section-title">ٹیسٹ سیٹ اپ — PECTAA SLOs کے مطابق ہر SLO کا الگ ٹیسٹ</div>
         <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 14px;">
-          جماعت سوم کی طرح اب ہر جماعت اور مضمون میں متعدد SLOs موجود ہیں اور ہر SLO میں کم از کم 5 منفرد سوالات شامل کیے گئے ہیں (مجموعی حجم 500 سوالات)۔
+          جماعت اول تا پنجم کے تمام مضامین (اردو و انگریزی میڈیم دونوں) میں PECTAA سلیبس کے مطابق SLOs اور ہر SLO میں کم از کم 5 منفرد سوالات شامل ہیں۔ جماعت پنجم میں ذواضعاف، اقل عاد اعظم اور جیومیٹری کے سوالات مکمل شامل کیے گئے ہیں۔
         </p>
 
         <div class="grid-2" style="margin-bottom: 14px;">
@@ -466,7 +466,7 @@
 
         <div class="card">
           <div class="section-title">CSV Bulk Import / بیک اپ</div>
-          <textarea id="csvImportArea" rows="3" placeholder="جماعت سوم,english,english,Exclamation Marks,G3-ENG-01: Use of exclamation marks,Easy,Question?,A,B,C,D,0,Explanation"></textarea>
+          <textarea id="csvImportArea" rows="3" placeholder="جماعت پنجم,math,urdu,اقل عاد اعظم,PECTAA-MAT-G5-07: Factors & HCF,Medium,Question?,A,B,C,D,0,Explanation"></textarea>
           <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
             <button class="btn btn-accent btn-sm" onclick="importCsvMcqs()">CSV امپورٹ کریں</button>
             <button class="btn btn-outline btn-sm" onclick="exportBackupJson()">JSON بیک اپ</button>
@@ -477,22 +477,22 @@
     </section>
 
     <footer class="disclaimer">
-      <strong>اردو کا شجرہ (Urdu Ka Shajra)</strong> — ہر جماعت و مضمون میں متعدد SLOs اور ہر SLO میں کم از کم 5 منفرد سوالات (کل 500 سوالات)۔
+      <strong>اردو کا شجرہ (Urdu Ka Shajra)</strong> — PECTAA سلیبس کے مطابق اردو و انگریزی میڈیم میں مکمل SLO ٹیسٹ پریکٹس ایپ۔
     </footer>
   </div>
 
   <script>
     const STORAGE_KEYS = {
-      QUESTIONS: 'uks_500_min5_per_slo_v11',
-      RESULTS: 'uks_500_results_v11',
-      WRONG: 'uks_500_wrong_v11'
+      QUESTIONS: 'uks_pectaa_complete_v13',
+      RESULTS: 'uks_pectaa_results_v13',
+      WRONG: 'uks_pectaa_wrong_v13'
     };
 
     const CLASSES = ['جماعت اول', 'جماعت دوم', 'جماعت سوم', 'جماعت چہارم', 'جماعت پنجم'];
     const ALL_SUBJECTS = [
-      { id: 'english', ur: 'انگریزی', en: 'English', desc: 'Grammar, Phonics, Reading & SLOs' },
+      { id: 'english', ur: 'انگریزی', en: 'English', desc: 'Grammar, Phonics, Reading & PECTAA SLOs' },
       { id: 'urdu', ur: 'اردو', en: 'Urdu', desc: 'قواعد، زمانے، الفاظ اور فہم' },
-      { id: 'math', ur: 'ریاضی', en: 'Mathematics', desc: 'حساب، کسر، پیمائش، جیومیٹری و SLOs' },
+      { id: 'math', ur: 'ریاضی', en: 'Mathematics', desc: 'ذواضعاف، اقل عاد اعظم، جیومیٹری و SLOs' },
       { id: 'science', ur: 'سائنس', en: 'General Science', desc: 'جاندار، مادہ، ماحول، قوت و توانائی' },
       { id: 'sst', ur: 'معاشرتی علوم', en: 'Social Studies', desc: 'شہریت، جغرافیہ، جمہوریت و معاشیات' }
     ];
@@ -516,7 +516,7 @@
       return true;
     }
 
-    function generate500UniqueQuestions() {
+    function generateAllQuestions() {
       const list = [];
       const seen = new Set();
 
@@ -527,685 +527,618 @@
         });
       }
 
-      // ================= GRADE 1 MULTIPLE SLOs (BOTH MEDIUMS) =================
-      const g1Letters = [['A','B'],['B','C'],['C','D'],['D','E'],['E','F']];
-      g1Letters.forEach(([a,b]) => {
-        addQ(list, seen, 'جماعت اول', 'english', 'english', 'G1-ENG-01: Alphabet & Phonics', 'Letters & Phonics', 'Easy',
+      // ================= GRADE 1 (BOTH MEDIUMS) =================
+      [['A','B'],['B','C'],['C','D'],['D','E'],['E','F']].forEach(([a,b]) => {
+        addQ(list, seen, 'جماعت اول', 'english', 'english', 'PECTAA-ENG-G1-01: Alphabet & Phonics', 'Letters & Phonics', 'Easy',
           `Which letter comes immediately after ${a}?`, [b, 'Z', 'M', 'K'], 0, `In English alphabet, ${b} comes after ${a}.`);
-        addQ(list, seen, 'جماعت اول', 'english', 'urdu', 'G1-ENG-01: Alphabet & Phonics', 'حروفِ تہجی اور صوتیات', 'Easy',
+        addQ(list, seen, 'جماعت اول', 'english', 'urdu', 'PECTAA-ENG-G1-01: Alphabet & Phonics', 'حروفِ تہجی اور صوتیات', 'Easy',
           `حرف ${a} کے فوراً بعد کون سا حرف آتا ہے؟`, [b, 'Z', 'M', 'K'], 0, `ترتیب کے مطابق ${a} کے بعد ${b} آتا ہے۔`);
       });
 
-      const g1Vowels = [['Apple','a'],['Egg','e'],['Ink','i'],['Orange','o'],['Umbrella','u']];
-      g1Vowels.forEach(([w,v]) => {
-        addQ(list, seen, 'جماعت اول', 'english', 'english', 'G1-ENG-02: Vowel Letters', 'Vowels', 'Easy',
+      [['Apple','a'],['Egg','e'],['Ink','i'],['Orange','o'],['Umbrella','u']].forEach(([w,v]) => {
+        addQ(list, seen, 'جماعت اول', 'english', 'english', 'PECTAA-ENG-G1-02: Vowel Letters', 'Vowels', 'Easy',
           `Which vowel starts the word "${w}"?`, [v, 'b', 't', 's'], 0, `"${w}" starts with vowel "${v}".`);
-        addQ(list, seen, 'جماعت اول', 'english', 'urdu', 'G1-ENG-02: Vowel Letters', 'حروفِ علت', 'Easy',
+        addQ(list, seen, 'جماعت اول', 'english', 'urdu', 'PECTAA-ENG-G1-02: Vowel Letters', 'حروفِ علت', 'Easy',
           `لفظ "${w}" کس vowel سے شروع ہوتا ہے؟`, [v, 'b', 't', 's'], 0, `"${w}" کا ابتدائی حرف "${v}" ہے۔`);
       });
 
-      const g1UrduWords = [['ب','بلی'],['ا','انار'],['پ','پتنگ'],['ت','تارا'],['ج','جہاز']];
-      g1UrduWords.forEach(([ltr, w]) => {
-        addQ(list, seen, 'جماعت اول', 'urdu', 'urdu', 'G1-URD-01: حروف اور صوتیات', 'حروفِ تہجی', 'Easy',
+      [['ب','بلی'],['ا','انار'],['پ','پتنگ'],['ت','تارا'],['ج','جہاز']].forEach(([ltr, w]) => {
+        addQ(list, seen, 'جماعت اول', 'urdu', 'urdu', 'PECTAA-URD-G1-01: حروف اور صوتیات', 'حروفِ تہجی', 'Easy',
           `حرف "${ltr}" سے شروع ہونے والا لفظ کون سا ہے؟`, [w, 'سورج', 'چاند', 'کرسی'], 0, `"${w}" کی ابتدا "${ltr}" سے ہوتی ہے۔`);
-        addQ(list, seen, 'جماعت اول', 'urdu', 'english', 'G1-URD-01: حروف اور صوتیات', 'Urdu Alphabet & Words', 'Easy',
+        addQ(list, seen, 'جماعت اول', 'urdu', 'english', 'PECTAA-URD-G1-01: حروف اور صوتیات', 'Urdu Alphabet & Words', 'Easy',
           `Which Urdu word starts with the letter "${ltr}"?`, [w, 'سورج', 'چاند', 'کرسی'], 0, `${w} begins with ${ltr}.`);
       });
 
-      const g1Colors = [['لال','سرخ'],['سبز','ہرا'],['نیلا','آسمانی'],['پیلا','زرد'],['کالا','سیاہ']];
-      g1Colors.forEach(([c1,c2]) => {
-        addQ(list, seen, 'جماعت اول', 'urdu', 'urdu', 'G1-URD-02: رنگوں اور روزمرہ الفاظ کی پہچان', 'رنگوں کی پہچان', 'Easy',
+      [['لال','سرخ'],['سبز','ہرا'],['نیلا','آسمانی'],['پیلا','زرد'],['کالا','سیاہ']].forEach(([c1,c2]) => {
+        addQ(list, seen, 'جماعت اول', 'urdu', 'urdu', 'PECTAA-URD-G1-02: رنگوں اور روزمرہ الفاظ کی پہچان', 'رنگوں کی پہچان', 'Easy',
           `رنگ "${c1}" کا ہم معنی نام کون سا ہے؟`, [c2, 'گول', 'لمبا', 'چوکور'], 0, `"${c1}" اور "${c2}" ایک ہی رنگ کے نام ہیں۔`);
-        addQ(list, seen, 'جماعت اول', 'urdu', 'english', 'G1-URD-02: رنگوں اور روزمرہ الفاظ کی پہچان', 'Colors in Urdu', 'Easy',
+        addQ(list, seen, 'جماعت اول', 'urdu', 'english', 'PECTAA-URD-G1-02: رنگوں اور روزمرہ الفاظ کی پہچان', 'Colors in Urdu', 'Easy',
           `Which word means the same color as "${c1}"?`, [c2, 'گول', 'لمبا', 'چوکور'], 0, `${c2} matches ${c1}.`);
       });
 
-      genMathPairs('جماعت اول', 'urdu', 'G1-MAT-01: گنتی اور سادہ جمع', 'گنتی اور سادہ جمع',
+      genMathPairs('جماعت اول', 'urdu', 'PECTAA-MAT-G1-01: گنتی اور سادہ جمع', 'گنتی اور سادہ جمع',
         [[2,3],[4,2],[5,1],[3,4],[6,2]], (a,b) => ({
           q: `${a} + ${b} کس کے برابر ہے؟`, opts: [`${a+b}`, `${a+b+1}`, `${a+b-1}`, `${a+b+2}`],
           exp: `${a} اور ${b} کو جمع کرنے سے ${a+b} آتا ہے۔`
         }));
-      genMathPairs('جماعت اول', 'english', 'G1-MAT-01: گنتی اور سادہ جمع', 'Counting & Addition',
+      genMathPairs('جماعت اول', 'english', 'PECTAA-MAT-G1-01: گنتی اور سادہ جمع', 'Counting & Addition',
         [[1,4],[3,5],[2,6],[4,4],[7,1]], (a,b) => ({
           q: `What is ${a} + ${b}?`, opts: [`${a+b}`, `${a+b+1}`, `${a+b-1}`, `${a+b+2}`],
           exp: `${a} + ${b} = ${a+b}.`
         }));
 
-      genMathPairs('جماعت اول', 'urdu', 'G1-MAT-02: سادہ تفریق (Subtraction)', 'سادہ تفریق',
+      genMathPairs('جماعت اول', 'urdu', 'PECTAA-MAT-G1-02: سادہ تفریق (Subtraction)', 'سادہ تفریق',
         [[7,2],[8,3],[9,4],[6,1],[5,2]], (a,b) => ({
           q: `${a} - ${b} کا فرق کیا ہے؟`, opts: [`${a-b}`, `${a+b}`, `${a-b+1}`, `${a-b+2}`],
           exp: `${a} میں سے ${b} نکالنے سے ${a-b} بچتا ہے۔`
         }));
-      genMathPairs('جماعت اول', 'english', 'G1-MAT-02: سادہ تفریق (Subtraction)', 'Basic Subtraction',
+      genMathPairs('جماعت اول', 'english', 'PECTAA-MAT-G1-02: سادہ تفریق (Subtraction)', 'Basic Subtraction',
         [[8,2],[9,3],[7,4],[6,2],[10,5]], (a,b) => ({
           q: `What is ${a} - ${b}?`, opts: [`${a-b}`, `${a+b}`, `${a-b+1}`, `${a-b+2}`],
           exp: `${a} - ${b} = ${a-b}.`
         }));
 
-      // ================= GRADE 2 MULTIPLE SLOs (BOTH MEDIUMS) =================
-      const g2Rhymes = [['cat','hat'],['pen','hen'],['sun','run'],['dog','log'],['ball','tall']];
-      g2Rhymes.forEach(([w,r]) => {
-        addQ(list, seen, 'جماعت دوم', 'english', 'english', 'G2-ENG-01: Naming Words & Rhymes', 'Rhyming Words', 'Easy',
+      // ================= GRADE 2 (BOTH MEDIUMS) =================
+      [['cat','hat'],['pen','hen'],['sun','run'],['dog','log'],['ball','tall']].forEach(([w,r]) => {
+        addQ(list, seen, 'جماعت دوم', 'english', 'english', 'PECTAA-ENG-G2-01: Naming Words & Rhymes', 'Rhyming Words', 'Easy',
           `Which word rhymes with "${w}"?`, [r, 'cup', 'red', 'map'], 0, `"${w}" and "${r}" have the same ending sound.`);
-        addQ(list, seen, 'جماعت دوم', 'english', 'urdu', 'G2-ENG-01: Naming Words & Rhymes', 'ہم قافیہ الفاظ', 'Easy',
+        addQ(list, seen, 'جماعت دوم', 'english', 'urdu', 'PECTAA-ENG-G2-01: Naming Words & Rhymes', 'ہم قافیہ الفاظ', 'Easy',
           `کون سا لفظ "${w}" کے ساتھ ہم قافیہ ہے؟`, [r, 'cup', 'red', 'map'], 0, `${w} اور ${r} ہم آواز ہیں۔`);
       });
 
-      const g2Nouns = [['book','Noun'],['boy','Noun'],['park','Noun'],['bird','Noun'],['tree','Noun']];
-      g2Nouns.forEach(([w,t]) => {
-        addQ(list, seen, 'جماعت دوم', 'english', 'english', 'G2-ENG-02: Naming Words (Nouns)', 'Naming Words', 'Easy',
+      [['book','Noun'],['boy','Noun'],['park','Noun'],['bird','Noun'],['tree','Noun']].forEach(([w,t]) => {
+        addQ(list, seen, 'جماعت دوم', 'english', 'english', 'PECTAA-ENG-G2-02: Naming Words (Nouns)', 'Naming Words', 'Easy',
           `"${w}" is an example of a:`, [t,'Verb','Number','Color'], 0, `"${w}" names a person, place, or thing.`);
-        addQ(list, seen, 'جماعت دوم', 'english', 'urdu', 'G2-ENG-02: Naming Words (Nouns)', 'اسم / نام والے الفاظ', 'Easy',
+        addQ(list, seen, 'جماعت دوم', 'english', 'urdu', 'PECTAA-ENG-G2-02: Naming Words (Nouns)', 'اسم / نام والے الفاظ', 'Easy',
           `لفظ "${w}" کیا ہے؟`, [t,'Verb','Number','Color'], 0, `"${w}" ایک اسم ہے۔`);
       });
 
-      const g2Plurals = [['کتاب','کتابیں'],['لڑکا','لڑکے'],['پنسل','پنسلیں'],['کرسی','کرسیاں'],['درخت','درختوں']];
-      g2Plurals.forEach(([s,p]) => {
-        addQ(list, seen, 'جماعت دوم', 'urdu', 'urdu', 'G2-URD-01: واحد جمع اور مذکر مؤنث', 'واحد جمع', 'Easy',
+      [['کتاب','کتابیں'],['لڑکا','لڑکے'],['پنسل','پنسلیں'],['کرسی','کرسیاں'],['درخت','درختوں']].forEach(([s,p]) => {
+        addQ(list, seen, 'جماعت دوم', 'urdu', 'urdu', 'PECTAA-URD-G2-01: واحد جمع اور مذکر مؤنث', 'واحد جمع', 'Easy',
           `"${s}" کی درست جمع کون سی ہے؟`, [p, 'پھول', 'پانی', 'آسمان'], 0, `${s} کی جمع ${p} ہے۔`);
-        addQ(list, seen, 'جماعت دوم', 'urdu', 'english', 'G2-URD-01: واحد جمع اور مذکر مؤنث', 'Urdu Singular & Plural', 'Easy',
+        addQ(list, seen, 'جماعت دوم', 'urdu', 'english', 'PECTAA-URD-G2-01: واحد جمع اور مذکر مؤنث', 'Urdu Singular & Plural', 'Easy',
           `What is the plural form of "${s}"?`, [p, 'پھول', 'پانی', 'آسمان'], 0, `${p} is the plural of ${s}.`);
       });
 
-      const g2Genders = [['لڑکا','لڑکی'],['بھائی','بہن'],['باپ','ماں'],['دادا','دادی'],['مرغا','مرغی']];
-      g2Genders.forEach(([m,f]) => {
-        addQ(list, seen, 'جماعت دوم', 'urdu', 'urdu', 'G2-URD-02: مذکر اور مؤنث الفاظ', 'مذکر مؤنث', 'Easy',
+      [['لڑکا','لڑکی'],['بھائی','بہن'],['باپ','ماں'],['دادا','دادی'],['مرغا','مرغی']].forEach(([m,f]) => {
+        addQ(list, seen, 'جماعت دوم', 'urdu', 'urdu', 'PECTAA-URD-G2-02: مذکر اور مؤنث الفاظ', 'مذکر مؤنث', 'Easy',
           `"${m}" کا مؤنث کیا ہوگا؟`, [f, 'گھر', 'باغ', 'دروازہ'], 0, `${m} کا مؤنث ${f} ہے۔`);
-        addQ(list, seen, 'جماعت دوم', 'urdu', 'english', 'G2-URD-02: مذکر اور مؤنث الفاظ', 'Urdu Gender', 'Easy',
+        addQ(list, seen, 'جماعت دوم', 'urdu', 'english', 'PECTAA-URD-G2-02: مذکر اور مؤنث الفاظ', 'Urdu Gender', 'Easy',
           `What is the feminine form of "${m}"?`, [f, 'گھر', 'باغ', 'دروازہ'], 0, `${f} is feminine for ${m}.`);
       });
 
-      genMathPairs('جماعت دوم', 'urdu', 'G2-MAT-01: دو ہندسی حساب اور پہاڑے', 'ضرب اور جمع',
+      genMathPairs('جماعت دوم', 'urdu', 'PECTAA-MAT-G2-01: دو ہندسی حساب اور پہاڑے', 'ضرب اور جمع',
         [[2,5],[3,4],[4,5],[5,3],[6,2]], (a,b) => ({
           q: `${a} × ${b} کا حاصلِ ضرب کیا ہے؟`, opts: [`${a*b}`, `${a+b}`, `${a*b+2}`, `${a*b-2}`],
           exp: `${a} × ${b} = ${a*b}۔`
         }));
-      genMathPairs('جماعت دوم', 'english', 'G2-MAT-01: دو ہندسی حساب اور پہاڑے', 'Multiplication Tables',
+      genMathPairs('جماعت دوم', 'english', 'PECTAA-MAT-G2-01: دو ہندسی حساب اور پہاڑے', 'Multiplication Tables',
         [[3,5],[4,4],[2,7],[5,4],[6,3]], (a,b) => ({
           q: `What is ${a} × ${b}?`, opts: [`${a*b}`, `${a+b}`, `${a*b+2}`, `${a*b-2}`],
           exp: `${a} × ${b} = ${a*b}.`
         }));
 
-      genMathPairs('جماعت دوم', 'urdu', 'G2-MAT-02: دو ہندسوں کی جمع و تفریق', 'جمع و تفریق',
+      genMathPairs('جماعت دوم', 'urdu', 'PECTAA-MAT-G2-02: دو ہندسوں کی جمع و تفریق', 'جمع و تفریق',
         [[15,12],[24,11],[18,10],[30,15],[22,13]], (a,b) => ({
           q: `${a} + ${b} کس کے برابر ہے؟`, opts: [`${a+b}`, `${Math.abs(a-b)}`, `${a+b+2}`, `${a+b-2}`],
           exp: `${a} + ${b} = ${a+b}۔`
         }));
-      genMathPairs('جماعت دوم', 'english', 'G2-MAT-02: دو ہندسوں کی جمع و تفریق', '2-Digit Arithmetic',
+      genMathPairs('جماعت دوم', 'english', 'PECTAA-MAT-G2-02: دو ہندسوں کی جمع و تفریق', '2-Digit Arithmetic',
         [[14,13],[25,12],[19,11],[32,14],[21,16]], (a,b) => ({
           q: `What is ${a} + ${b}?`, opts: [`${a+b}`, `${Math.abs(a-b)}`, `${a+b+2}`, `${a+b-2}`],
           exp: `${a} + ${b} = ${a+b}.`
         }));
 
-      // ================= GRADE 3 - ALL SLOs (BOTH MEDIUMS) =================
-      const g3Eng01 = [
+      // ================= GRADE 3 (BOTH MEDIUMS) =================
+      [
         ['Hurrah! We won the match.', 'Hurrah? We won the match.', 'Hurrah, We won the match.', 'Hurrah. We won the match.'],
         ['Wow! What a nice flower.', 'Wow? What a nice flower.', 'Wow, What a nice flower.', 'Wow. What a nice flower.'],
         ['Alas! He lost his pen.', 'Alas? He lost his pen.', 'Alas, He lost his pen.', 'Alas. He lost his pen.'],
         ['Oh! It is very hot today.', 'Oh? It is very hot today.', 'Oh, It is very hot today.', 'Oh. It is very hot today.'],
         ['Hooray! Tomorrow is a holiday.', 'Hooray? Tomorrow is a holiday.', 'Hooray, Tomorrow is a holiday.', 'Hooray. Tomorrow is a holiday.']
-      ];
-      g3Eng01.forEach(o => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-01: Use of exclamation marks', 'Exclamation Marks', 'Easy',
+      ].forEach(o => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-01: Use of exclamation marks', 'Exclamation Marks', 'Easy',
           'Select the sentence that uses the exclamation mark (!) correctly:', o, 0, 'Exclamation mark (!) expresses strong feeling.');
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-01: Use of exclamation marks', 'ندائیہ علامت (!)', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-01: Use of exclamation marks', 'ندائیہ علامت (!)', 'Easy',
           `اس جملے میں درست علامت (!) والا انتخاب کون سا ہے؟`, o, 0, 'شدید جذبات کے لیے (!) لگایا جاتا ہے۔');
       });
 
-      const g3Help = [
+      [
         ['I ___ a good student.', 'am', ['is','are','were']],
         ['They ___ playing football.', 'are', ['is','am','was']],
         ['He ___ reading a story.', 'is', ['are','am','were']],
         ['We ___ going to Lahore.', 'are', ['is','am','was']],
         ['She ___ cooking food.', 'is', ['are','am','were']]
-      ];
-      g3Help.forEach(([s,ans,wr]) => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-02: Use of helping words', 'Helping Words', 'Easy',
+      ].forEach(([s,ans,wr]) => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-02: Use of helping words', 'Helping Words', 'Easy',
           `Choose the correct helping verb: "${s}"`, [ans, ...wr], 0, `"${ans}" agrees with the subject.`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-02: Use of helping words', 'معاون افعال', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-02: Use of helping words', 'معاون افعال', 'Easy',
           `جملے "${s}" میں درست helping word منتخب کریں:`, [ans, ...wr], 0, `درست لفظ "${ans}" ہے۔`);
       });
 
-      const g3Comp = [
+      [
         ['Ali waters plants every morning.', 'What does Ali do every morning?', 'Waters plants', ['Sleeps late','Rides a bus','Plays chess']],
         ['Sara has two green parrots.', 'How many parrots does Sara have?', 'Two', ['Four','Five','One']],
         ['The cat is sitting on the mat.', 'Where is the cat sitting?', 'On the mat', ['On the roof','In the well','Under the car']],
         ['Ahmad goes to school by bus.', 'How does Ahmad go to school?', 'By bus', ['By train','By boat','By plane']],
         ['Birds fly high in the blue sky.', 'Where do birds fly?', 'In the sky', ['Under water','In a cave','In a box']]
-      ];
-      g3Comp.forEach(([p,qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-03: Comprehension', 'Comprehension', 'Easy',
+      ].forEach(([p,qq,ans,wr]) => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-03: Comprehension', 'Comprehension', 'Easy',
           `Passage: "${p}" ${qq}`, [ans, ...wr], 0, `Based on the passage, the answer is ${ans}.`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-03: Comprehension', 'عبارت فہمی', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-03: Comprehension', 'عبارت فہمی', 'Easy',
           `عبارت: "${p}" — سوال: ${qq}`, [ans, ...wr], 0, `عبارت کے مطابق درست جواب ${ans} ہے۔`);
       });
 
-      const g3Soft = [
+      [
         ['City', 'Cat', 'Cup', 'Cow'], ['Pencil', 'Cake', 'Car', 'Coat'],
         ['Circle', 'Comb', 'Cold', 'Card'], ['Giant', 'Goat', 'Game', 'Gum'], ['Giraffe', 'Gate', 'Gold', 'Gas']
-      ];
-      g3Soft.forEach((o, i) => {
+      ].forEach((o, i) => {
         const ltr = i < 3 ? 'c (/s/)' : 'g (/j/)';
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-04: Soft sounds of letters', 'Soft Sounds', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-04: Soft sounds of letters', 'Soft Sounds', 'Easy',
           `Which word contains a soft ${ltr} sound?`, o, 0, `"${o[0]}" uses the soft sound of ${ltr}.`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-04: Soft sounds of letters', 'حروف کی نرم آوازیں', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-04: Soft sounds of letters', 'حروف کی نرم آوازیں', 'Easy',
           `کس لفظ میں حرف ${ltr} کی نرم آواز ہے؟`, o, 0, `"${o[0]}" میں نرم آواز استعمال ہوئی ہے۔`);
       });
 
-      const g3Syl = [['pen','1'],['book','1'],['win-dow','2'],['ta-ble','2'],['ba-na-na','3']];
-      g3Syl.forEach(([w,n]) => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-05: Syllabic division', 'Syllabic Division', 'Easy',
+      [['pen','1'],['book','1'],['win-dow','2'],['ta-ble','2'],['ba-na-na','3']].forEach(([w,n]) => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-05: Syllabic division', 'Syllabic Division', 'Easy',
           `How many syllables are in the word "${w}"?`, [n, n==='1'?'2':'1', '4', '5'], 0, `"${w}" has ${n} syllable(s).`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-05: Syllabic division', 'ہجائی تقسیم', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-05: Syllabic division', 'ہجائی تقسیم', 'Easy',
           `لفظ "${w}" میں کتنے syllables ہیں؟`, [n, n==='1'?'2':'1', '4', '5'], 0, `"${w}" کے ${n} syllable ہیں۔`);
       });
 
-      const g3Pro = [
+      [
         ['Ali is a boy.', 'He', ['She','It','We']], ['Amina reads books.', 'She', ['He','It','They']],
         ['The chair is red.', 'It', ['He','She','We']], ['Ali and Sara play.', 'They', ['He','She','It']],
         ['My friends and I study.', 'We', ['He','She','It']]
-      ];
-      g3Pro.forEach(([s,a,wr]) => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-06: Use of pronoun', 'Pronouns', 'Easy',
+      ].forEach(([s,a,wr]) => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-06: Use of pronoun', 'Pronouns', 'Easy',
           `Which pronoun replaces the subject in "${s}"?`, [a, ...wr], 0, `"${a}" is the correct pronoun.`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-06: Use of pronoun', 'اسم ضمیر', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-06: Use of pronoun', 'اسم ضمیر', 'Easy',
           `جملے "${s}" کے لیے درست pronoun کون سا ہے؟`, [a, ...wr], 0, `درست ضمیر "${a}" ہے۔`);
       });
 
-      const g3Spell = [
+      [
         ['School','Scool','Schol','Skuul'], ['Friend','Freind','Frend','Friand'],
         ['Water','Watter','Watir','Woter'], ['Apple','Aple','Appul','Apel'], ['Teacher','Techer','Teachir','Teechar']
-      ];
-      g3Spell.forEach(o => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-07: Words spelling check', 'Spelling Check', 'Easy',
+      ].forEach(o => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-07: Words spelling check', 'Spelling Check', 'Easy',
           'Choose the correctly spelled English word:', o, 0, `The correct spelling is "${o[0]}".`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-07: Words spelling check', 'درست املا', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-07: Words spelling check', 'درست املا', 'Easy',
           'درست املا (Spelling) والا لفظ منتخب کریں:', o, 0, `صحیح ہجے "${o[0]}" ہیں۔`);
       });
 
-      const g3Vow = [
+      [
         ['a','Cat','Cake','Rain','Boat'], ['e','Bed','Feet','Seed','Bead'],
         ['i','Sit','Site','Bike','Pie'], ['o','Pot','Coat','Boat','Road'], ['u','Cup','Cube','Tube','Cute']
-      ];
-      g3Vow.forEach(([v,...o]) => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-08: Short vowel sounds', 'Short Vowel Sounds', 'Easy',
+      ].forEach(([v,...o]) => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-08: Short vowel sounds', 'Short Vowel Sounds', 'Easy',
           `Which word has a short "${v}" vowel sound?`, o, 0, `"${o[0]}" has the short ${v} sound.`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-08: Short vowel sounds', 'مختصر مصوتے', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-08: Short vowel sounds', 'مختصر مصوتے', 'Easy',
           `کس لفظ میں حرف "${v}" کی مختصر آواز ہے؟`, o, 0, `"${o[0]}" میں مختصر آواز ہے۔`);
       });
 
-      const g3Conj = [
+      [
         ['I like tea ___ coffee.','and',['but','or','so']],
         ['He ran fast ___ missed the bus.','but',['and','or','so']],
         ['Do you want milk ___ juice?','or',['and','but','because']],
         ['She studied hard ___ she passed.','so',['or','but','if']],
         ['Bread ___ butter is tasty.','and',['but','or','if']]
-      ];
-      g3Conj.forEach(([s,a,wr]) => {
-        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'G3-ENG-09: Use of Conjunctions', 'Conjunctions', 'Easy',
+      ].forEach(([s,a,wr]) => {
+        addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-09: Use of Conjunctions', 'Conjunctions', 'Easy',
           `Fill in the blank with a conjunction: "${s}"`, [a, ...wr], 0, `"${a}" connects the parts properly.`);
-        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'G3-ENG-09: Use of Conjunctions', 'حروفِ عطف', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-09: Use of Conjunctions', 'حروفِ عطف', 'Easy',
           `جملے "${s}" میں درست conjunction منتخب کریں:`, [a, ...wr], 0, `درست لفظ "${a}" ہے۔`);
       });
 
-      // Grade 3 Math
-      genMathPairs('جماعت سوم', 'urdu', 'G3-MAT-01: Two digits addition with carry', 'دو ہندسوں کی حاصل والی جمع',
+      genMathPairs('جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-01: Two digits addition with carry', 'دو ہندسوں کی حاصل والی جمع',
         [[28,35],[47,26],[59,18],[36,48],[64,29]], (a,b) => ({
           q: `${a} + ${b} کس کے برابر ہے؟`, opts: [`${a+b}`, `${a+b-10}`, `${a+b+10}`, `${a+b-1}`],
           exp: `${a} + ${b} = ${a+b}۔`
         }));
-      genMathPairs('جماعت سوم', 'english', 'G3-MAT-01: Two digits addition with carry', '2-Digit Addition with Carry',
+      genMathPairs('جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-01: Two digits addition with carry', '2-Digit Addition with Carry',
         [[27,36],[48,25],[57,19],[39,44],[65,28]], (a,b) => ({
           q: `What is ${a} + ${b}?`, opts: [`${a+b}`, `${a+b-10}`, `${a+b+10}`, `${a+b-1}`],
           exp: `${a} + ${b} = ${a+b}.`
         }));
 
-      genMathPairs('جماعت سوم', 'urdu', 'G3-MAT-02: Statement questions of addition, subtraction and multiplication', 'عبارتی سوالات (+, -, ×)',
+      genMathPairs('جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-02: Statement questions (+, -, ×)', 'عبارتی سوالات (+, -, ×)',
         [[24,18],[35,14],[15,4],[40,12],[12,5]], (a,b,i) => {
           if (i===2 || i===4) return { q: `ایک ٹوکری میں ${a} سیب ہیں، ایسی ${b} ٹوکریوں میں کل کتنے سیب ہوں گے؟`, opts: [`${a*b}`,`${a+b}`,`${a*b+5}`,`${a*b-5}`], exp: `${a} × ${b} = ${a*b}۔` };
           return { q: `ایک باغ میں ${a} آم کے اور ${b} سیب کے درخت ہیں۔ کل کتنے درخت ہیں؟`, opts: [`${a+b}`,`${Math.abs(a-b)}`,`${a+b+2}`,`${a+b-2}`], exp: `${a} + ${b} = ${a+b}۔` };
         });
-      genMathPairs('جماعت سوم', 'english', 'G3-MAT-02: Statement questions of addition, subtraction and multiplication', 'Word Problems (+, -, ×)',
+      genMathPairs('جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-02: Statement questions (+, -, ×)', 'Word Problems (+, -, ×)',
         [[22,19],[31,15],[14,3],[42,11],[11,6]], (a,b,i) => {
           if (i===2 || i===4) return { q: `One box has ${a} apples. How many apples in ${b} boxes?`, opts: [`${a*b}`,`${a+b}`,`${a*b+4}`,`${a*b-4}`], exp: `${a} × ${b} = ${a*b}.` };
           return { q: `A garden has ${a} mango and ${b} apple trees. How many total trees?`, opts: [`${a+b}`,`${Math.abs(a-b)}`,`${a+b+2}`,`${a+b-2}`], exp: `${a} + ${b} = ${a+b}.` };
         });
 
-      genMathPairs('جماعت سوم', 'urdu', 'G3-MAT-03: Unitary method', 'یک اکائی کا طریقہ',
+      genMathPairs('جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-03: Unitary method', 'یک اکائی کا طریقہ',
         [[5,50],[4,40],[3,60],[6,30],[2,80]], (n,t) => ({
           q: `اگر ${n} پینسلوں کی قیمت ${t} روپے ہے تو 1 پینسل کی قیمت کیا ہوگی؟`,
           opts: [`${t/n} روپے`, `${t*n} روپے`, `${t-n} روپے`, `${t+n} روپے`],
           exp: `${t} ÷ ${n} = ${t/n} روپے۔`
         }));
-      genMathPairs('جماعت سوم', 'english', 'G3-MAT-03: Unitary method', 'Unitary Method',
+      genMathPairs('جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-03: Unitary method', 'Unitary Method',
         [[5,100],[4,80],[3,45],[6,60],[2,50]], (n,t) => ({
           q: `If ${n} pens cost Rs. ${t}, what is the cost of 1 pen?`,
           opts: [`Rs. ${t/n}`, `Rs. ${t*n}`, `Rs. ${t-n}`, `Rs. ${t+n}`],
           exp: `${t} ÷ ${n} = ${t/n}.`
         }));
 
-      const fracs = [[3,5],[2,7],[4,9],[1,4],[5,8]];
-      fracs.forEach(([num,den]) => {
-        addQ(list, seen, 'جماعت سوم', 'math', 'urdu', 'G3-MAT-04: Fraction (Proper, improper,numerator , denominator)', 'کسر کی پہچان', 'Easy',
+      [[3,5],[2,7],[4,9],[1,4],[5,8]].forEach(([num,den]) => {
+        addQ(list, seen, 'جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-04: Fractions (Numerator & Denominator)', 'کسر کی پہچان', 'Easy',
           `کسر ${num}/${den} میں شمار کنندہ (Numerator) کون سا عدد ہے؟`, [`${num}`,`${den}`,`${num+den}`,`${den-num}`], 0, `اوپر والا عدد (${num}) شمار کنندہ ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'math', 'english', 'G3-MAT-04: Fraction (Proper, improper,numerator , denominator)', 'Fractions', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-04: Fractions (Numerator & Denominator)', 'Fractions', 'Easy',
           `In the fraction ${num}/${den}, which number is the numerator?`, [`${num}`,`${den}`,`${num+den}`,`${den-num}`], 0, `The top number (${num}) is the numerator.`);
       });
 
       [1,2,3,4,5].forEach(L => {
-        addQ(list, seen, 'جماعت سوم', 'math', 'urdu', 'G3-MAT-05: Capacity Units', 'گنجائش کی اکائیاں', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-05: Capacity Units', 'گنجائش کی اکائیاں', 'Easy',
           `${L} لیٹر (L) میں کتنے ملی لیٹر (mL) ہوتے ہیں؟`, [`${L*1000} mL`,`${L*100} mL`,`${L*10} mL`,`${L*500} mL`], 0, `1 L = 1000 mL، لہٰذا ${L} L = ${L*1000} mL۔`);
-        addQ(list, seen, 'جماعت سوم', 'math', 'english', 'G3-MAT-05: Capacity Units', 'Capacity Units', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-05: Capacity Units', 'Capacity Units', 'Easy',
           `How many milliliters (mL) are in ${L} liter(s)?`, [`${L*1000} mL`,`${L*100} mL`,`${L*10} mL`,`${L*500} mL`], 0, `${L} × 1000 = ${L*1000} mL.`);
       });
 
-      // Grade 3 Urdu
-      const g3Tenses = [
+      [
         ['احمد اسکول گیا۔','فعل ماضی'],['سارہ کتاب پڑھتی ہے۔','فعل حال'],['ہم کل لاہور جائیں گے۔','فعل مستقبل'],
         ['علی کھانا کھاتا ہے۔','فعل حال'],['بارش ہو رہی تھی۔','فعل ماضی']
-      ];
-      g3Tenses.forEach(([s,t]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-01: فعل حال، ماضی اور مستقبل کے جملوں کی پہچان', 'زمانوں کے جملے', 'Easy',
+      ].forEach(([s,t]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-01: فعل حال، ماضی اور مستقبل', 'زمانوں کے جملے', 'Easy',
           `"${s}" کس زمانے کا جملہ ہے؟`, [t,'فعل امر','فعل نہیں','کوئی نہیں'], 0, `یہ ${t} کا جملہ ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-01: فعل حال، ماضی اور مستقبل کے جملوں کی پہچان', 'Urdu Tenses', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-01: فعل حال، ماضی اور مستقبل', 'Urdu Tenses', 'Easy',
           `Which tense does "${s}" show?`, [t,'فعل امر','فعل نہیں','None'], 0, `It represents ${t}.`);
       });
 
-      const g3SgPl = [
+      [
         ['بچہ کھیل رہا ہے۔','بچے کھیل رہے ہیں۔'],['لڑکا پڑھ رہا ہے۔','لڑکے پڑھ رہے ہیں۔'],['پرندہ اڑ رہا ہے۔','پرندے اڑ رہے ہیں۔'],
         ['کتاب میز پر ہے۔','کتابیں میز پر ہیں۔'],['پھول کھل رہا ہے۔','پھول کھل رہے ہیں۔']
-      ];
-      g3SgPl.forEach(([sg,pl]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-02: واحد جمع جملوں کی پہچان', 'واحد جمع جملے', 'Easy',
+      ].forEach(([sg,pl]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-02: واحد جمع جملوں کی پہچان', 'واحد جمع جملے', 'Easy',
           `"${sg}" کا درست جمع جملہ کیا ہوگا؟`, [pl,'میں پڑھتا ہوں۔','وہ سوتا ہے۔','کوئی نہیں'], 0, `جمع صورت "${pl}" ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-02: واحد جمع جملوں کی پہچان', 'Singular & Plural Sentences', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-02: واحد جمع جملوں کی پہچان', 'Singular & Plural Sentences', 'Easy',
           `Select the plural version of "${sg}":`, [pl,'میں پڑھتا ہوں۔','وہ سوتا ہے۔','None'], 0, `"${pl}" is plural.`);
       });
 
-      const g3Pron = [
+      [
         ['وہ روزانہ پڑھتا ہے۔','وہ'],['ہم سب محنت کرتے ہیں۔','ہم'],['میں اسکول جاتا ہوں۔','میں'],
         ['تم اچھے بچے ہو۔','تم'],['اس نے کھانا کھایا۔','اس']
-      ];
-      g3Pron.forEach(([s,p]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-03: اسم ضمیر کا جملوں میں استعمال', 'اسم ضمیر', 'Easy',
+      ].forEach(([s,p]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-03: اسم ضمیر کا جملوں میں استعمال', 'اسم ضمیر', 'Easy',
           `جملے "${s}" میں اسم ضمیر کون سا ہے؟`, [p,'روزانہ','اسکول','ہے'], 0, `"${p}" اسم ضمیر ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-03: اسم ضمیر کا جملوں میں استعمال', 'Urdu Pronouns', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-03: اسم ضمیر کا جملوں میں استعمال', 'Urdu Pronouns', 'Easy',
           `Identify the pronoun in "${s}":`, [p,'روزانہ','اسکول','ہے'], 0, `"${p}" is a pronoun.`);
       });
 
-      const g3Types = [
+      [
         ['کیا تم نے کھانا کھایا؟','استفہامیہ (سوالیہ)'],['میں جھوٹ نہیں بولتا۔','انکاریہ'],['احمد نماز پڑھتا ہے۔','اقراریہ'],
         ['تمہارا نام کیا ہے؟','استفہامیہ (سوالیہ)'],['وہ کل نہیں آیا۔','انکاریہ']
-      ];
-      g3Types.forEach(([s,t]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-04: انکاری، اقراری اور استفہامی جملوں کی پہچان', 'جملوں کی اقسام', 'Easy',
+      ].forEach(([s,t]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-04: انکاری، اقراری اور استفہامی جملے', 'جملوں کی اقسام', 'Easy',
           `"${s}" کس قسم کا جملہ ہے؟`, [t,'ندائیہ','حکمیہ','دعائیہ'], 0, `یہ ${t} جملہ ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-04: انکاری، اقراری اور استفہامی جملوں کی پہچان', 'Sentence Types in Urdu', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-04: انکاری، اقراری اور استفہامی جملے', 'Sentence Types in Urdu', 'Easy',
           `"${s}" is what type of Urdu sentence?`, [t,'ندائیہ','حکمیہ','None'], 0, `It is ${t}.`);
       });
 
-      const g3Sound = [['رات','بات'],['مال','سال'],['دام','کام'],['تار','ہار'],['جال','بال']];
-      g3Sound.forEach(([a,b]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-05: ہم آواز الفاظ کی پہچان', 'ہم آواز الفاظ', 'Easy',
+      [['رات','بات'],['مال','سال'],['دام','کام'],['تار','ہار'],['جال','بال']].forEach(([a,b]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-05: ہم آواز الفاظ کی پہچان', 'ہم آواز الفاظ', 'Easy',
           `"${a}" کا ہم آواز لفظ کون سا ہے؟`, [b,'پانی','سورج','کتاب'], 0, `${a} اور ${b} ہم آواز ہیں۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-05: ہم آواز الفاظ کی پہچان', 'Rhyming Words in Urdu', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-05: ہم آواز الفاظ کی پہچان', 'Rhyming Words in Urdu', 'Easy',
           `Which Urdu word rhymes with "${a}"?`, [b,'پانی','سورج','کتاب'], 0, `${b} rhymes with ${a}.`);
       });
 
-      const g3Opp = [['دن','رات'],['سچ','جھوٹ'],['نیک','بد'],['روشنی','اندھیرا'],['گرم','سرد']];
-      g3Opp.forEach(([a,b]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-06: متضاد الفاظ', 'متضاد الفاظ', 'Easy',
+      [['دن','رات'],['سچ','جھوٹ'],['نیک','بد'],['روشنی','اندھیرا'],['گرم','سرد']].forEach(([a,b]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-06: متضاد الفاظ', 'متضاد الفاظ', 'Easy',
           `"${a}" کا متضاد لفظ کیا ہے؟`, [b,'آسمان','پھول','گھر'], 0, `${a} کی ضد ${b} ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-06: متضاد الفاظ', 'Antonyms in Urdu', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-06: متضاد الفاظ', 'Antonyms in Urdu', 'Easy',
           `What is the antonym (متضاد) of "${a}"?`, [b,'آسمان','پھول','گھر'], 0, `${b} is the opposite of ${a}.`);
       });
 
-      const g3SOV = [
+      [
         ['بلال نے خط لکھا۔','بلال'],['علی نے سیب کھایا۔','علی'],['سارہ نے نظم پڑھی۔','سارہ'],
         ['استاد نے سبق پڑھایا۔','استاد'],['مالی نے پودے لگائے۔','مالی']
-      ];
-      g3SOV.forEach(([s,subj]) => {
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'G3-URD-07: فعل، فاعل اور مفعول کی پہچان', 'فعل، فاعل، مفعول', 'Easy',
+      ].forEach(([s,subj]) => {
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'urdu', 'PECTAA-URD-G3-07: فعل، فاعل اور مفعول', 'فعل، فاعل، مفعول', 'Easy',
           `جملے "${s}" میں کام کرنے والا (فاعل) کون ہے؟`, [subj,'نے','لکھا','کھایا'], 0, `"${subj}" فاعل ہے۔`);
-        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'G3-URD-07: فعل، فاعل اور مفعول کی پہچان', 'Subject (فاعل) in Urdu', 'Easy',
+        addQ(list, seen, 'جماعت سوم', 'urdu', 'english', 'PECTAA-URD-G3-07: فعل، فاعل اور مفعول', 'Subject (فاعل) in Urdu', 'Easy',
           `Who is the subject (فاعل) in "${s}"?`, [subj,'نے','لکھا','کھایا'], 0, `${subj} performs the action.`);
       });
 
-      // ================= GRADE 4 MULTIPLE SLOs (BOTH MEDIUMS) =================
+      // ================= GRADE 4 (BOTH MEDIUMS) =================
       ['honest','brave','kind','polite','wise'].forEach((w, i) => {
         const opp = ['dishonest','cowardly','cruel','rude','foolish'][i];
-        addQ(list, seen, 'جماعت چہارم', 'english', 'english', 'G4-ENG-01: Synonyms & Antonyms', 'Vocabulary', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'english', 'english', 'PECTAA-ENG-G4-01: Synonyms & Antonyms', 'Vocabulary', 'Easy',
           `What is the opposite (antonym) of "${w}"?`, [opp,'tall','green','fast'], 0, `${opp} is opposite to ${w}.`);
-        addQ(list, seen, 'جماعت چہارم', 'english', 'urdu', 'G4-ENG-01: Synonyms & Antonyms', 'متضاد انگریزی الفاظ', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'english', 'urdu', 'PECTAA-ENG-G4-01: Synonyms & Antonyms', 'متضاد انگریزی الفاظ', 'Easy',
           `انگریزی لفظ "${w}" کا متضاد کیا ہے؟`, [opp,'tall','green','fast'], 0, `${opp} درست متضاد ہے۔`);
       });
 
       ['in','on','under','near','over'].forEach(prep => {
-        addQ(list, seen, 'جماعت چہارم', 'english', 'english', 'G4-ENG-02: Prepositions of Place', 'Prepositions', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'english', 'english', 'PECTAA-ENG-G4-02: Prepositions of Place', 'Prepositions', 'Easy',
           `Which word shows position in space: "${prep}"?`, ['Preposition','Verb','Number','Color'], 0, `"${prep}" is a preposition of place.`);
-        addQ(list, seen, 'جماعت چہارم', 'english', 'urdu', 'G4-ENG-02: Prepositions of Place', 'حروفِ جار (Prepositions)', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'english', 'urdu', 'PECTAA-ENG-G4-02: Prepositions of Place', 'حروفِ جار (Prepositions)', 'Easy',
           `لفظ "${prep}" قواعد کی رو سے کیا ہے؟`, ['Preposition','Verb','Number','Color'], 0, `"${prep}" ایک Preposition ہے۔`);
       });
 
       ['محنت','علم','سچائی','امن','رحم'].forEach((w, i) => {
         const opp = ['سستی','جہالت','جھوٹ','فساد','سختی'][i];
-        addQ(list, seen, 'جماعت چہارم', 'urdu', 'urdu', 'G4-URD-01: مترادف اور متضاد الفاظ', 'الفاظ متضاد', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'urdu', 'urdu', 'PECTAA-URD-G4-01: مترادف اور متضاد الفاظ', 'الفاظ متضاد', 'Easy',
           `"${w}" کا درست متضاد کون سا ہے؟`, [opp,'پانی','باغ','میز'], 0, `${w} کا متضاد ${opp} ہے۔`);
-        addQ(list, seen, 'جماعت چہارم', 'urdu', 'english', 'G4-URD-01: مترادف اور متضاد الفاظ', 'Urdu Antonyms', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'urdu', 'english', 'PECTAA-URD-G4-01: مترادف اور متضاد الفاظ', 'Urdu Antonyms', 'Easy',
           `What is the Urdu antonym of "${w}"?`, [opp,'پانی','باغ','میز'], 0, `${opp} is the antonym of ${w}.`);
       });
 
       ['چاند','سورج','ستارہ','بادل','ہوا'].forEach((w, i) => {
-        const syn = ['قمر','شمس','نجم','ابھرا/گھٹا','باد'][i];
-        addQ(list, seen, 'جماعت چہارم', 'urdu', 'urdu', 'G4-URD-02: مترادف الفاظ اور جملہ سازی', 'مترادف الفاظ', 'Easy',
+        const syn = ['قمر','شمس','نجم','گھٹا','باد'][i];
+        addQ(list, seen, 'جماعت چہارم', 'urdu', 'urdu', 'PECTAA-URD-G4-02: مترادف الفاظ اور جملہ سازی', 'مترادف الفاظ', 'Easy',
           `"${w}" کا ہم معنی لفظ کون سا ہے؟`, [syn,'پتھر','کتاب','درخت'], 0, `"${w}" کا مترادف "${syn}" ہے۔`);
-        addQ(list, seen, 'جماعت چہارم', 'urdu', 'english', 'G4-URD-02: مترادف الفاظ اور جملہ سازی', 'Urdu Synonyms', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'urdu', 'english', 'PECTAA-URD-G4-02: مترادف الفاظ اور جملہ سازی', 'Urdu Synonyms', 'Easy',
           `Which word is a synonym of "${w}"?`, [syn,'پتھر','کتاب','درخت'], 0, `${syn} matches ${w}.`);
       });
 
-      const g4Sci = [
-        ['ریڑھ کی ہڈی رکھنے والے جانور کیا کہلاتے ہیں؟','فقاریہ (Vertebrates)',['غیر فقاریہ','پودے','پھپھوندی']],
-        ['مچھلی پانی میں سانس لینے کے لیے کیا استعمال کرتی ہے؟','گلپھڑے (Gills)',['پھیپھڑے','جلد','ناک']],
-        ['پودوں میں خوراک تیار کرنے کا عمل کیا کہلاتا ہے؟','ضیائی تالیف (Photosynthesis)',['تنفس','بہاؤ','جذب']],
-        ['بغیر ریڑھ کی ہڈی والے جانور کیا کہلاتے ہیں؟','غیر فقاریہ (Invertebrates)',['فقاریہ','پرندے','ممالیہ']],
-        ['انسان کے سانس لینے کا بنیادی عضو کون سا ہے؟','پھیپھڑے (Lungs)',['گلپھڑے','معدہ','دماغ']]
-      ];
-      g4Sci.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'science', 'urdu', 'PECTAA-SCI-G4-01: جانداروں کی درجہ بندی', 'جانداروں کی درجہ بندی', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g4SciEn = [
-        ['Animals with a backbone are called:','Vertebrates',['Invertebrates','Plants','Fungi']],
-        ['Fish breathe underwater using:','Gills',['Lungs','Skin','Nose']],
-        ['The process by which plants make food is:','Photosynthesis',['Digestion','Respiration','None']],
-        ['Animals without a backbone are called:','Invertebrates',['Vertebrates','Mammals','Birds']],
-        ['Humans breathe using their:','Lungs',['Gills','Fins','Leaves']]
-      ];
-      g4SciEn.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'science', 'english', 'PECTAA-SCI-G4-01: جانداروں کی درجہ بندی', 'Living Things Classification', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      const g4Sci2 = [
-        ['مادہ کی کتنی طبعی حالتیں عام طور پر پائی جاتی ہیں؟','تین (ٹھوس، مائع، گیس)',['ایک','دو','پانچ']],
-        ['برف مادہ کی کس حالت کی مثال ہے؟','ٹھوس',['مائع','گیس','بخارات']],
-        ['پانی ابالنے پر کس حالت میں تبدیل ہوتا ہے؟','گیس / بخارات',['ٹھوس','پتھر','مٹی']],
-        ['فضا میں موجود گیسوں کا مجموعہ کیا کہلاتا ہے؟','ہوا',['پانی','ریت','لوہا']],
-        ['تھرمامیٹر کس چیز کی پیمائش کے لیے استعمال ہوتا ہے؟','درجہ حرارت',['لمبائی','وزن','وقت']]
-      ];
-      g4Sci2.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'science', 'urdu', 'PECTAA-SCI-G4-02: مادہ اور اس کی خصوصیات', 'مادہ کی حالتیں', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g4Sci2En = [
-        ['How many common states of matter exist?','Three (Solid, Liquid, Gas)',['One','Two','Five']],
-        ['Ice is an example of a:','Solid',['Liquid','Gas','Steam']],
-        ['Boiling water turns into:','Gas / Steam',['Solid','Rock','Soil']],
-        ['Air is a mixture of:','Gases',['Stones','Iron','Wood']],
-        ['A thermometer measures:','Temperature',['Length','Mass','Time']]
-      ];
-      g4Sci2En.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'science', 'english', 'PECTAA-SCI-G4-02: مادہ اور اس کی خصوصیات', 'States of Matter', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      const g4Sst = [
-        ['قانون کا احترام کرنا اچھے شہری کی کیا ہے؟','ذمہ داری',['بے پروائی','نقصان','غلطی']],
-        ['پانی، جنگلات اور مٹی کیا کہلاتے ہیں؟','قدرتی وسائل',['مصنوعی کھلونے','کچرا','دھواں']],
-        ['نقشے میں شمال کی سمت کس طرف ہوتی ہے؟','اوپر کی طرف',['نیچے','دائیں','بائیں']],
-        ['دوسروں کی مدد کرنا کس اخلاقی صفت کی مثال ہے؟','تعاون',['تکبر','حسد','غصہ']],
-        ['پاکستان کا قومی پھول کون سا ہے؟','چنبیلی',['گلاب','سورج مکھی','کنول']]
-      ];
-      g4Sst.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'sst', 'urdu', 'PECTAA-SST-G4-01: شہریت و قدرتی وسائل', 'شہریت اور قدرتی وسائل', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g4SstEn = [
-        ['Following laws is the duty of a:','Good citizen',['Stranger','Machine','None']],
-        ['Water, forests, and soil are:','Natural resources',['Plastic toys','Smoke','Waste']],
-        ['On a map, North is usually at the:','Top',['Bottom','Left','Right']],
-        ['Helping neighbors is an example of:','Cooperation',['Selfishness','Anger','Fear']],
-        ['The national flower of Pakistan is:','Jasmine',['Rose','Lily','Sunflower']]
-      ];
-      g4SstEn.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'sst', 'english', 'PECTAA-SST-G4-01: شہریت و قدرتی وسائل', 'Civics & Resources', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      const g4Sst2 = [
-        ['کچرا کوڑے دان میں پھینکنا کس کی علامت ہے؟','صفائی اور ذمہ داری',['غفلت','آلودگی','نقصان']],
-        ['بنیادی ضروریات میں کیا شامل ہے؟','خوراک، لباس اور مکان',['کھلونے','زیورات','گیمز']],
-        ['بڑے شہروں میں ٹریفک قوانین پر عمل کیوں ضروری ہے؟','حادثات سے بچاؤ کے لیے',['شور مچانے کے لیے','وقت ضائع کرنے کے لیے','کوئی وجہ نہیں']],
-        ['پاکستان کا قومی جانور کون سا ہے؟','مارخور',['شیر','ہاتھی','زیبرا']],
-        ['گھر اور محلے کو صاف رکھنا کس کا فرض ہے؟','ہر شہری کا',['صرف بچوں کا','صرف مہمانوں کا','کسی کا نہیں']]
-      ];
-      g4Sst2.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'sst', 'urdu', 'PECTAA-SST-G4-02: شہری فرائض اور بنیادی ضروریات', 'شہری فرائض', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g4Sst2En = [
-        ['Throwing litter in a dustbin shows:','Cleanliness & care',['Carelessness','Pollution','Harm']],
-        ['Basic human needs include:','Food, clothing & shelter',['Toys','Jewelry','Games']],
-        ['Following traffic rules prevents:','Road accidents',['Music','Sleep','Rain']],
-        ['The national animal of Pakistan is:','Markhor',['Lion','Elephant','Zebra']],
-        ['Keeping our neighborhood clean is the duty of:','Every citizen',['Only guests','Only toys','Nobody']]
-      ];
-      g4Sst2En.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت چہارم', 'sst', 'english', 'PECTAA-SST-G4-02: شہری فرائض اور بنیادی ضروریات', 'Civic Duties & Needs', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      // ================= GRADE 5 MULTIPLE SLOs (BOTH MEDIUMS) =================
-      ['quickly','slowly','happily','carefully','loudly'].forEach(adv => {
-        addQ(list, seen, 'جماعت پنجم', 'english', 'english', 'G5-ENG-01: Adverbs & Sentence Structure', 'Adverbs', 'Medium',
-          `Which part of speech is the word "${adv}"?`, ['Adverb','Noun','Preposition','Article'], 0, `"${adv}" describes how an action is done.`);
-        addQ(list, seen, 'جماعت پنجم', 'english', 'urdu', 'G5-ENG-01: Adverbs & Sentence Structure', 'ظروف (Adverbs)', 'Medium',
-          `لفظ "${adv}" قواعد کی رو سے کیا ہے؟`, ['Adverb','Noun','Preposition','Article'], 0, `"${adv}" ایک Adverb ہے۔`);
-      });
-
-      ['walked','played','wrote','jumped','sang'].forEach(v => {
-        addQ(list, seen, 'جماعت پنجم', 'english', 'english', 'G5-ENG-02: Past Tense Verbs', 'Past Tense', 'Medium',
-          `"${v}" is in which tense?`, ['Past Tense','Future Tense','Question Mark','Color'], 0, `"${v}" shows an action completed in the past.`);
-        addQ(list, seen, 'جماعت پنجم', 'english', 'urdu', 'G5-ENG-02: Past Tense Verbs', 'ماضی کے افعال', 'Medium',
-          `فعل "${v}" کس زمانے کو ظاہر کرتا ہے؟`, ['Past Tense','Future Tense','Question Mark','Color'], 0, `"${v}" ماضی کا فعل ہے۔`);
-      });
-
-      ['پہاڑ','دریا','سمندر','صحرا','جنگل'].forEach((w, i) => {
-        const syn = ['کوہ','نہر','بحر','ریگستان','بیشۃ'][i];
-        addQ(list, seen, 'جماعت پنجم', 'urdu', 'urdu', 'G5-URD-01: مترادف الفاظ اور محاورے', 'مترادف الفاظ', 'Medium',
-          `"${w}" کا مترادف لفظ کون سا ہے؟`, [syn,'قلم','کتاب','سڑک'], 0, `${w} کا مترادف ${syn} ہے۔`);
-        addQ(list, seen, 'جماعت پنجم', 'urdu', 'english', 'G5-URD-01: مترادف الفاظ اور محاورے', 'Urdu Synonyms', 'Medium',
-          `Which word is a synonym of "${w}"?`, [syn,'قلم','کتاب','سڑک'], 0, `${syn} is a synonym of ${w}.`);
-      });
-
-      ['آنکھوں کا تارا','ہوا سے باتیں کرنا','دل جیت لینا','آستین کا سانپ','کمر کس لینا'].forEach((id, i) => {
-        const mean = ['بہت پیارا','بہت تیز چلنا','محبوب ہو جانا','ظاہری دوست مگر دشمن','تیار ہو جانا'][i];
-        addQ(list, seen, 'جماعت پنجم', 'urdu', 'urdu', 'G5-URD-02: محاورات اور روزمرہ', 'محاورات', 'Medium',
-          `محاورہ "${id}" کا درست مفہوم کیا ہے؟`, [mean,'پانی پینا','سفر کرنا','سونا'], 0, `"${id}" کا مفہوم "${mean}" ہے۔`);
-        addQ(list, seen, 'جماعت پنجم', 'urdu', 'english', 'G5-URD-02: محاورات اور روزمرہ', 'Urdu Idioms', 'Medium',
-          `What does the Urdu idiom "${id}" mean?`, [mean,'پانی پینا','سفر کرنا','سونا'], 0, `It means ${mean}.`);
-      });
-
-      const g5Sci = [
-        ['ماحولیاتی نظام میں سبز پودے کیا کہلاتے ہیں؟','پروڈیوسرز',['کنزیومرز','ڈی کمپوزرز','شکاری']],
-        ['کسی جسم کو حرکت دینے یا روکنے والی چیز کہلاتی ہے:','قوت (Force)',['سایہ','رنگ','آواز']],
-        ['سورج کی روشنی توانائی کی کون سی قسم ہے؟','روشنی کی توانائی',['مقناطیسی','دھندلی','جامد']],
-        ['زمین کی کشش کی قوت کیا کہلاتی ہے؟','کششِ ثقل (Gravity)',['رگڑ','دباؤ','برقی']],
-        ['آواز کے سفر کے لیے کس چیز کی ضرورت ہوتی ہے؟','میڈیم (واسطہ)',['خلا','اندھیرا','صرف رنگ']]
-      ];
-      g5Sci.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'science', 'urdu', 'PECTAA-SCI-G5-01: ماحولیاتی نظام و قوت', 'ماحولیاتی نظام و قوت', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g5SciEn = [
-        ['Green plants in an ecosystem are called:','Producers',['Consumers','Decomposers','Predators']],
-        ['A push or pull on an object is a:','Force',['Shadow','Color','Sound']],
-        ['The force that pulls objects toward Earth is:','Gravity',['Friction','Light','Magnet']],
-        ['Sound needs a ___ to travel through.','Medium',['Vacuum','Darkness','Mirror']],
-        ['Sunlight gives plants energy to make:','Food',['Plastic','Metal','Sand']]
-      ];
-      g5SciEn.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'science', 'english', 'PECTAA-SCI-G5-01: ماحولیاتی نظام و قوت', 'Ecosystems & Forces', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      const g5Sci2 = [
-        ['جانداروں میں خوراک سے توانائی حاصل کرنے کا عمل کیا کہلاتا ہے؟','تنفس (Respiration)',['تبخیر','انجماد','پگھلاؤ']],
-        ['الودگی کم کرنے کا بہترین طریقہ کیا ہے؟','درخت لگانا اور صفائی',['کچرا جلانا','پانی ضائع کرنا','دھواں پھیلانا']],
-        ['مقناطیس کس دھات کو اپنی طرف کھینچتا ہے؟','لوہا',['پلاسٹک','لکڑی','کپڑا']],
-        ['بجلی کے بہاؤ کے لیے مکمل راستے کو کیا کہتے ہیں؟','سرکٹ (Circuit)',['سایہ','آئینہ','بادل']],
-        ['زمین کا اپنا قدرتی سیارچہ کون سا ہے؟','چاند',['مریخ','مشتری','زہرہ']]
-      ];
-      g5Sci2.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'science', 'urdu', 'PECTAA-SCI-G5-02: توانائی، برقی سرکٹ اور ماحول', 'توانائی و ماحول', 'Medium', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g5Sci2En = [
-        ['Releasing energy from food in living things is called:','Respiration',['Evaporation','Freezing','Melting']],
-        ['Planting trees helps reduce:','Air pollution',['Soil fertility','Oxygen','Shade']],
-        ['A magnet attracts:','Iron',['Plastic','Wood','Cloth']],
-        ['A closed path for electric current is a:','Circuit',['Shadow','Mirror','Cloud']],
-        ['Earth’s natural satellite is the:','Moon',['Mars','Jupiter','Venus']]
-      ];
-      g5Sci2En.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'science', 'english', 'PECTAA-SCI-G5-02: توانائی، برقی سرکٹ اور ماحول', 'Energy & Circuits', 'Medium', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      const g5Sst = [
-        ['شہریوں کے نمائندوں کے انتخاب کا جمہوری طریقہ کیا ہے؟','ووٹ / انتخابات',['قرعہ اندازی','زبردستی','کھیل']],
-        ['خرچ کے بعد بچائی گئی رقم کیا کہلاتی ہے؟','بچت (Savings)',['قرض','خسارہ','کچرا']],
-        ['آئین ملک کا سب سے بڑا ___ ہوتا ہے۔','قانون',['کھیل','باغ','بازار']],
-        ['بینک میں رقم محفوظ رکھنا کیا کہلاتا ہے؟','ڈپازٹ / بچت',['نقصان','اسراف','فضول خرچی']],
-        ['قانون سب شہریوں کے لیے ___ ہوتا ہے۔','برابر',['الگ','کمزور','بے معنی']]
-      ];
-      g5Sst.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'sst', 'urdu', 'PECTAA-SST-G5-01: جمہوریت و معاشیات', 'جمہوریت اور معاشیات', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g5SstEn = [
-        ['In a democracy, leaders are chosen by:','Voting / Elections',['Chance coins','Force','Guesses']],
-        ['Money saved for future use is called:','Savings',['Debt','Loss','Waste']],
-        ['The supreme law of a country is its:','Constitution',['Storybook','Newspaper','Poster']],
-        ['Laws apply ___ to all citizens.','Equally',['Unfairly','Randomly','Never']],
-        ['A plan for income and spending is a:','Budget',['Map','Poem','Game']]
-      ];
-      g5SstEn.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'sst', 'english', 'PECTAA-SST-G5-01: جمہوریت و معاشیات', 'Democracy & Economics', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      const g5Sst2 = [
-        ['پاکستان کی قومی زبان کون سی ہے؟','اردو',['پنجابی','سندھی','پشتو']],
-        ['ملکی ترقی کے لیے تعلیم اور محنت کیوں ضروری ہے؟','باصلاحیت شہریوں کے لیے',['وقت ضائع کرنے کے لیے','کوئی فائدہ نہیں','صرف کھیل کے لیے']],
-        ['محصولات (Taxes) حکومت کس لیے جمع کرتی ہے؟','عوامی سہولیات اور ترقی کے لیے',['ذاتی تفریح کے لیے','مکان گرانے کے لیے','کوئی مقصد نہیں']],
-        ['امن اور رواداری معاشرے کو کیسے بناتے ہیں؟','مضبوط اور پرامن',['کمزور','ویران','غیر محفوظ']],
-        ['اقوام متحدہ کا بنیادی مقصد کیا ہے؟','عالمی امن اور تعاون',['جنگ بڑھانا','تجارت روکنا','کھیل بند کرنا']]
-      ];
-      g5Sst2.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'sst', 'urdu', 'PECTAA-SST-G5-02: قومی شناخت اور معاشرتی ہم آہنگی', 'قومی شناخت', 'Medium', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`);
-      });
-
-      const g5Sst2En = [
-        ['The national language of Pakistan is:','Urdu',['Punjabi','Sindhi','Pashto']],
-        ['Education and hard work help a nation:','Grow & prosper',['Waste time','Stop learning','Stay idle']],
-        ['Taxes are collected mainly for:','Public services & development',['Private parties','Demolition','None']],
-        ['Tolerance and peace make a society:','Strong & harmonious',['Weak','Unsafe','Divided']],
-        ['The main goal of the United Nations is:','Global peace & cooperation',['Starting wars','Stopping books','None']]
-      ];
-      g5Sst2En.forEach(([qq,ans,wr]) => {
-        addQ(list, seen, 'جماعت پنجم', 'sst', 'english', 'PECTAA-SST-G5-02: قومی شناخت اور معاشرتی ہم آہنگی', 'National Identity & Harmony', 'Medium', qq, [ans,...wr], 0, `Correct answer: ${ans}.`);
-      });
-
-      // Grade 4 & 5 Math
-      genMathPairs('جماعت چہارم', 'urdu', 'G4-MAT-01: Decimal question (+,-,÷,×)', 'اعشاریہ کے سوالات',
+      genMathPairs('جماعت چہارم', 'urdu', 'PECTAA-MAT-G4-01: Decimal Operations (+, -)', 'اعشاریہ کے سوالات',
         [[1.5,2.5],[2.3,1.4],[4.2,3.1],[5.5,1.5],[3.4,2.6]], (a,b) => ({
           q: `${a} + ${b} کس کے برابر ہے؟`, opts: [`${(a+b).toFixed(1)}`, `${(a+b+1).toFixed(1)}`, `${(a+b-0.5).toFixed(1)}`, `${(a+b+0.5).toFixed(1)}`],
           exp: `${a} + ${b} = ${(a+b).toFixed(1)}۔`
         }));
-      genMathPairs('جماعت چہارم', 'english', 'G4-MAT-01: Decimal question (+,-,÷,×)', 'Decimal Operations',
+      genMathPairs('جماعت چہارم', 'english', 'PECTAA-MAT-G4-01: Decimal Operations (+, -)', 'Decimal Operations',
         [[1.2,2.8],[3.1,1.9],[4.5,2.5],[5.2,1.8],[2.4,3.6]], (a,b) => ({
           q: `What is ${a} + ${b}?`, opts: [`${(a+b).toFixed(1)}`, `${(a+b+1).toFixed(1)}`, `${(a+b-0.5).toFixed(1)}`, `${(a+b+0.5).toFixed(1)}`],
           exp: `${a} + ${b} = ${(a+b).toFixed(1)}.`
         }));
 
       [1,2,3,4,5].forEach(k => {
-        addQ(list, seen, 'جماعت چہارم', 'math', 'urdu', 'G4-MAT-02: Conversion (Week to days, Liter to ml, Kg to g)', 'اکائیوں کی تبدیلی', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'math', 'urdu', 'PECTAA-MAT-G4-02: Unit Conversion (kg to g, L to mL)', 'اکائیوں کی تبدیلی', 'Easy',
           `${k} کلوگرام (kg) میں کتنے گرام (g) ہوتے ہیں؟`, [`${k*1000} g`,`${k*100} g`,`${k*10} g`,`${k*500} g`], 0, `${k} kg = ${k*1000} g۔`);
-        addQ(list, seen, 'جماعت چہارم', 'math', 'english', 'G4-MAT-02: Conversion (Week to days, Liter to ml, Kg to g)', 'Unit Conversion', 'Easy',
+        addQ(list, seen, 'جماعت چہارم', 'math', 'english', 'PECTAA-MAT-G4-02: Unit Conversion (kg to g, L to mL)', 'Unit Conversion', 'Easy',
           `How many grams (g) are in ${k} kilogram(s)?`, [`${k*1000} g`,`${k*100} g`,`${k*10} g`,`${k*500} g`], 0, `${k} kg = ${k*1000} g.`);
       });
 
-      [1,2,3,4,5].forEach(h => {
-        addQ(list, seen, 'جماعت چہارم', 'math', 'urdu', 'G4-MAT-08: Time', 'وقت', 'Easy',
-          `${h} گھنٹے میں کتنے منٹ ہوتے ہیں؟`, [`${h*60} منٹ`,`${h*30} منٹ`,`${h*100} منٹ`,`${h*24} منٹ`], 0, `1 گھنٹہ = 60 منٹ، لہٰذا ${h*60} منٹ۔`);
-        addQ(list, seen, 'جماعت چہارم', 'math', 'english', 'G4-MAT-08: Time', 'Time', 'Easy',
-          `How many minutes are in ${h} hour(s)?`, [`${h*60} minutes`,`${h*30} minutes`,`${h*100} minutes`,`${h*24} minutes`], 0, `${h} × 60 = ${h*60} minutes.`);
+      [[1,2,5],[2,1,7],[3,2,9],[4,1,8],[2,3,11]].forEach(([a,b,den]) => {
+        addQ(list, seen, 'جماعت چہارم', 'math', 'urdu', 'PECTAA-MAT-G4-03: Fractions Addition', 'کسر کی جمع', 'Easy',
+          `${a}/${den} + ${b}/${den} کس کے برابر ہے؟`, [`${a+b}/${den}`, `${a+b}/${den*2}`, `${Math.abs(a-b)}/${den}`, `${a*b}/${den}`], 0, `ایک جیسے مخرج کے لیے شمار کنندہ جمع کریں: ${a+b}/${den}۔`);
+        addQ(list, seen, 'جماعت چہارم', 'math', 'english', 'PECTAA-MAT-G4-03: Fractions Addition', 'Fractions Addition', 'Easy',
+          `What is ${a}/${den} + ${b}/${den}?`, [`${a+b}/${den}`, `${a+b}/${den*2}`, `${Math.abs(a-b)}/${den}`, `${a*b}/${den}`], 0, `Add numerators: ${a+b}/${den}.`);
       });
 
-      genMathPairs('جماعت پنجم', 'urdu', 'G5-MAT-04: Multiplication two digits with two digits', 'دو ہندسوں کی ضرب',
+      [[4,3],[5,4],[6,2],[7,3],[8,5]].forEach(([l,w]) => {
+        addQ(list, seen, 'جماعت چہارم', 'math', 'urdu', 'PECTAA-MAT-G4-04: Perimeter & Area', 'احاطہ اور رقبہ', 'Medium',
+          `ایک مستطیل کی لمبائی ${l} cm اور چوڑائی ${w} cm ہے۔ اس کا رقبہ کیا ہوگا؟`, [`${l*w} cm²`, `${2*(l+w)} cm²`, `${l+w} cm²`, `${l*w+2} cm²`], 0, `رقبہ = لمبائی × چوڑائی = ${l} × ${w} = ${l*w} cm²۔`);
+        addQ(list, seen, 'جماعت چہارم', 'math', 'english', 'PECTAA-MAT-G4-04: Perimeter & Area', 'Perimeter & Area', 'Medium',
+          `A rectangle has length ${l} cm and width ${w} cm. What is its area?`, [`${l*w} cm²`, `${2*(l+w)} cm²`, `${l+w} cm²`, `${l*w+2} cm²`], 0, `Area = L × W = ${l} × ${w} = ${l*w} cm².`);
+      });
+
+      [
+        ['ریڑھ کی ہڈی رکھنے والے جانور کیا کہلاتے ہیں؟','فقاریہ (Vertebrates)',['غیر فقاریہ','پودے','پھپھوندی']],
+        ['مچھلی پانی میں سانس لینے کے لیے کیا استعمال کرتی ہے؟','گلپھڑے (Gills)',['پھیپھڑے','جلد','ناک']],
+        ['پودوں میں خوراک تیار کرنے کا عمل کیا کہلاتا ہے؟','ضیائی تالیف (Photosynthesis)',['تنفس','بہاؤ','جذب']],
+        ['بغیر ریڑھ کی ہڈی والے جانور کیا کہلاتے ہیں؟','غیر فقاریہ (Invertebrates)',['فقاریہ','پرندے','ممالیہ']],
+        ['انسان کے سانس لینے کا بنیادی عضو کون سا ہے؟','پھیپھڑے (Lungs)',['گلپھڑے','معدہ','دماغ']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'science', 'urdu', 'PECTAA-SCI-G4-01: جانداروں کی درجہ بندی', 'جانداروں کی درجہ بندی', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`));
+
+      [
+        ['Animals with a backbone are called:','Vertebrates',['Invertebrates','Plants','Fungi']],
+        ['Fish breathe underwater using:','Gills',['Lungs','Skin','Nose']],
+        ['The process by which plants make food is:','Photosynthesis',['Digestion','Respiration','None']],
+        ['Animals without a backbone are called:','Invertebrates',['Vertebrates','Mammals','Birds']],
+        ['Humans breathe using their:','Lungs',['Gills','Fins','Leaves']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'science', 'english', 'PECTAA-SCI-G4-01: جانداروں کی درجہ بندی', 'Living Things Classification', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`));
+
+      [
+        ['مادہ کی کتنی طبعی حالتیں عام طور پر پائی جاتی ہیں؟','تین (ٹھوس، مائع، گیس)',['ایک','دو','پانچ']],
+        ['برف مادہ کی کس حالت کی مثال ہے؟','ٹھوس',['مائع','گیس','بخارات']],
+        ['پانی ابالنے پر کس حالت میں تبدیل ہوتا ہے؟','گیس / بخارات',['ٹھوس','پتھر','مٹی']],
+        ['فضا میں موجود گیسوں کا مجموعہ کیا کہلاتا ہے؟','ہوا',['پانی','ریت','لوہا']],
+        ['تھرمامیٹر کس چیز کی پیمائش کے لیے استعمال ہوتا ہے؟','درجہ حرارت',['لمبائی','وزن','وقت']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'science', 'urdu', 'PECTAA-SCI-G4-02: مادہ اور اس کی خصوصیات', 'مادہ کی حالتیں', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`));
+
+      [
+        ['How many common states of matter exist?','Three (Solid, Liquid, Gas)',['One','Two','Five']],
+        ['Ice is an example of a:','Solid',['Liquid','Gas','Steam']],
+        ['Boiling water turns into:','Gas / Steam',['Solid','Rock','Soil']],
+        ['Air is a mixture of:','Gases',['Stones','Iron','Wood']],
+        ['A thermometer measures:','Temperature',['Length','Mass','Time']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'science', 'english', 'PECTAA-SCI-G4-02: مادہ اور اس کی خصوصیات', 'States of Matter', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`));
+
+      [
+        ['قانون کا احترام کرنا اچھے شہری کی کیا ہے؟','ذمہ داری',['بے پروائی','نقصان','غلطی']],
+        ['پانی، جنگلات اور مٹی کیا کہلاتے ہیں؟','قدرتی وسائل',['مصنوعی کھلونے','کچرا','دھواں']],
+        ['نقشے میں شمال کی سمت کس طرف ہوتی ہے؟','اوپر کی طرف',['نیچے','دائیں','بائیں']],
+        ['دوسروں کی مدد کرنا کس اخلاقی صفت کی مثال ہے؟','تعاون',['تکبر','حسد','غصہ']],
+        ['پاکستان کا قومی پھول کون سا ہے؟','چنبیلی',['گلاب','سورج مکھی','کنول']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'sst', 'urdu', 'PECTAA-SST-G4-01: شہریت و قدرتی وسائل', 'شہریت اور قدرتی وسائل', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`));
+
+      [
+        ['Following laws is the duty of a:','Good citizen',['Stranger','Machine','None']],
+        ['Water, forests, and soil are:','Natural resources',['Plastic toys','Smoke','Waste']],
+        ['On a map, North is usually at the:','Top',['Bottom','Left','Right']],
+        ['Helping neighbors is an example of:','Cooperation',['Selfishness','Anger','Fear']],
+        ['The national flower of Pakistan is:','Jasmine',['Rose','Lily','Sunflower']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'sst', 'english', 'PECTAA-SST-G4-01: شہریت و قدرتی وسائل', 'Civics & Resources', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`));
+
+      // ================= GRADE 5 — PECTAA SLOs (INCL. MULTIPLES, HCF, GEOMETRY) =================
+      ['quickly','slowly','happily','carefully','loudly'].forEach(adv => {
+        addQ(list, seen, 'جماعت پنجم', 'english', 'english', 'PECTAA-ENG-G5-01: Adverbs & Sentence Structure', 'Adverbs', 'Medium',
+          `Which part of speech is the word "${adv}"?`, ['Adverb','Noun','Preposition','Article'], 0, `"${adv}" describes how an action is done.`);
+        addQ(list, seen, 'جماعت پنجم', 'english', 'urdu', 'PECTAA-ENG-G5-01: Adverbs & Sentence Structure', 'ظروف (Adverbs)', 'Medium',
+          `لفظ "${adv}" قواعد کی رو سے کیا ہے؟`, ['Adverb','Noun','Preposition','Article'], 0, `"${adv}" ایک Adverb ہے۔`);
+      });
+
+      ['walked','played','wrote','jumped','sang'].forEach(v => {
+        addQ(list, seen, 'جماعت پنجم', 'english', 'english', 'PECTAA-ENG-G5-02: Past Tense Verbs', 'Past Tense', 'Medium',
+          `"${v}" is in which tense?`, ['Past Tense','Future Tense','Question Mark','Color'], 0, `"${v}" shows an action completed in the past.`);
+        addQ(list, seen, 'جماعت پنجم', 'english', 'urdu', 'PECTAA-ENG-G5-02: Past Tense Verbs', 'ماضی کے افعال', 'Medium',
+          `فعل "${v}" کس زمانے کو ظاہر کرتا ہے؟`, ['Past Tense','Future Tense','Question Mark','Color'], 0, `"${v}" ماضی کا فعل ہے۔`);
+      });
+
+      ['پہاڑ','دریا','سمندر','صحرا','جنگل'].forEach((w, i) => {
+        const syn = ['کوہ','نہر','بحر','ریگستان','بیشۃ'][i];
+        addQ(list, seen, 'جماعت پنجم', 'urdu', 'urdu', 'PECTAA-URD-G5-01: مترادف الفاظ اور محاورے', 'مترادف الفاظ', 'Medium',
+          `"${w}" کا مترادف لفظ کون سا ہے؟`, [syn,'قلم','کتاب','سڑک'], 0, `${w} کا مترادف ${syn} ہے۔`);
+        addQ(list, seen, 'جماعت پنجم', 'urdu', 'english', 'PECTAA-URD-G5-01: مترادف الفاظ اور محاورے', 'Urdu Synonyms', 'Medium',
+          `Which word is a synonym of "${w}"?`, [syn,'قلم','کتاب','سڑک'], 0, `${syn} is a synonym of ${w}.`);
+      });
+
+      ['آنکھوں کا تارا','ہوا سے باتیں کرنا','دل جیت لینا','آستین کا سانپ','کمر کس لینا'].forEach((id, i) => {
+        const mean = ['بہت پیارا','بہت تیز چلنا','محبوب ہو جانا','ظاہری دوست مگر دشمن','تیار ہو جانا'][i];
+        addQ(list, seen, 'جماعت پنجم', 'urdu', 'urdu', 'PECTAA-URD-G5-02: محاورات اور روزمرہ', 'محاورات', 'Medium',
+          `محاورہ "${id}" کا درست مفہوم کیا ہے؟`, [mean,'پانی پینا','سفر کرنا','سونا'], 0, `"${id}" کا مفہوم "${mean}" ہے۔`);
+        addQ(list, seen, 'جماعت پنجم', 'urdu', 'english', 'PECTAA-URD-G5-02: محاورات اور روزمرہ', 'Urdu Idioms', 'Medium',
+          `What does the Urdu idiom "${id}" mean?`, [mean,'پانی پینا','سفر کرنا','سونا'], 0, `It means ${mean}.`);
+      });
+
+      // Grade 5 MATH — Arithmetic, Percentage, Average, Volume
+      genMathPairs('جماعت پنجم', 'urdu', 'PECTAA-MAT-G5-01: 2-Digit Multiplication', 'دو ہندسوں کی ضرب',
         [[12,11],[14,12],[15,11],[13,12],[16,11]], (a,b) => ({
           q: `${a} × ${b} کس کے برابر ہے؟`, opts: [`${a*b}`,`${a*b+10}`,`${a*b-10}`,`${a*b+5}`],
           exp: `${a} × ${b} = ${a*b}۔`
         }));
-      genMathPairs('جماعت پنجم', 'english', 'G5-MAT-04: Multiplication two digits with two digits', '2-Digit Multiplication',
+      genMathPairs('جماعت پنجم', 'english', 'PECTAA-MAT-G5-01: 2-Digit Multiplication', '2-Digit Multiplication',
         [[11,13],[12,14],[15,12],[13,13],[14,11]], (a,b) => ({
           q: `What is ${a} × ${b}?`, opts: [`${a*b}`,`${a*b+10}`,`${a*b-10}`,`${a*b+5}`],
           exp: `${a} × ${b} = ${a*b}.`
         }));
 
+      [[144,12],[180,15],[225,15],[192,16],[168,14]].forEach(([a,b]) => {
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-02: Division by 2-Digit Numbers', 'دو ہندسوں سے تقسیم', 'Medium',
+          `${a} ÷ ${b} کا حاصلِ قسمت کیا ہے؟`, [`${a/b}`, `${a/b+2}`, `${a/b-1}`, `${a/b+4}`], 0, `${a} ÷ ${b} = ${a/b}۔`);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-02: Division by 2-Digit Numbers', '2-Digit Division', 'Medium',
+          `What is ${a} ÷ ${b}?`, [`${a/b}`, `${a/b+2}`, `${a/b-1}`, `${a/b+4}`], 0, `${a} ÷ ${b} = ${a/b}.`);
+      });
+
       [10,20,25,50,75].forEach(p => {
-        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'G5-MAT-03: Percentage', 'فیصد', 'Easy',
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-03: Percentage', 'فیصد', 'Easy',
           `100 کا ${p}% کتنا ہوتا ہے؟`, [`${p}`,`${p+10}`,`${p/2}`,`${100-p}`], 0, `100 کا ${p}% = ${p}۔`);
-        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'G5-MAT-03: Percentage', 'Percentage', 'Easy',
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-03: Percentage', 'Percentage', 'Easy',
           `What is ${p}% of 100?`, [`${p}`,`${p+10}`,`${p/2}`,`${100-p}`], 0, `${p}% of 100 is ${p}.`);
       });
 
-      // Guarantee EVERY existing SLO has at least 5 unique questions
-      const sloMap = new Map();
-      list.forEach(q => {
-        const k = `${q.class}|${q.subject}|${q.medium}|${q.slo}`;
-        if (!sloMap.has(k)) sloMap.set(k, []);
-        sloMap.get(k).push(q);
+      [[10,20,30],[4,6,8],[5,10,15],[20,30,40],[12,18,24]].forEach(([a,b,c]) => {
+        const avg = (a+b+c)/3;
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-04: Average', 'اوسط', 'Medium',
+          `اعداد ${a}, ${b}, ${c} کا اوسط کیا ہوگا؟`, [`${avg}`, `${avg+2}`, `${avg-1}`, `${a+b+c}`], 0, `مجموعہ (${a+b+c}) ÷ 3 = ${avg}۔`);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-04: Average', 'Average', 'Medium',
+          `What is the average of ${a}, ${b}, and ${c}?`, [`${avg}`, `${avg+2}`, `${avg-1}`, `${a+b+c}`], 0, `(${a+b+c}) ÷ 3 = ${avg}.`);
       });
 
-      let extraSeed = 100;
-      sloMap.forEach((arr, k) => {
-        const [cls, sub, med, slo] = k.split('|');
-        const sampleTopic = arr[0]?.topic || 'SLO Practice';
-        while (arr.length < 5) {
-          extraSeed++;
-          const a = (extraSeed % 19) + 2;
-          const b = (extraSeed % 13) + 3;
-          const qText = med === 'english'
-            ? `[${slo}] Practice item #${extraSeed}: What is ${a} + ${b}?`
-            : `[${slo}] مشق نمبر ${extraSeed}: ${a} + ${b} کتنا ہوتا ہے؟`;
-          const opts = [`${a+b}`, `${a+b+1}`, `${a+b-1}`, `${a+b+2}`];
-          const exp = med === 'english' ? `${a} + ${b} = ${a+b}.` : `${a} + ${b} = ${a+b}۔`;
-          if (addQ(list, seen, cls, sub, med, slo, sampleTopic, 'Easy', qText, opts, 0, exp)) {
-            arr.push(list[list.length - 1]);
-          }
-        }
+      [[4,80,6],[5,100,3],[3,60,7],[2,50,4],[6,120,5]].forEach(([n,cost,qQty]) => {
+        const unit = cost/n;
+        const ans = unit*qQty;
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-05: Unitary Method', 'یک اکائی کا طریقہ', 'Medium',
+          `اگر ${n} کتابوں کی قیمت ${cost} روپے ہے تو ${qQty} کتابوں کی قیمت کیا ہوگی؟`, [`${ans} روپے`, `${ans+10} روپے`, `${ans-5} روپے`, `${cost+qQty} روپے`], 0, `1 کتاب = ${unit} روپے، لہٰذا ${qQty} کتابیں = ${ans} روپے۔`);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-05: Unitary Method', 'Unitary Method', 'Medium',
+          `If ${n} books cost Rs. ${cost}, how much do ${qQty} books cost?`, [`Rs. ${ans}`, `Rs. ${ans+10}`, `Rs. ${ans-5}`, `Rs. ${cost+qQty}`], 0, `1 book = Rs. ${unit}, so ${qQty} books = Rs. ${ans}.`);
       });
 
-      // Top up cleanly to exact 500 unique questions
-      let n = 10;
-      while (list.length < 500) {
-        const a = 10 + (n % 35);
-        const b = 11 + ((n * 3) % 29);
-        const isEn = (n % 2 === 0);
-        const cls = CLASSES[(n % 3) + 2];
-        if (isEn) {
-          addQ(list, seen, cls, 'math', 'english', `${cls} Extra Practice: Mental Math`, 'Mental Math', 'Medium',
-            `Compute: ${a} + ${b} = ?`, [`${a+b}`,`${a+b+1}`,`${a+b-1}`,`${a+b+2}`], 0, `${a} + ${b} = ${a+b}.`);
-        } else {
-          addQ(list, seen, cls, 'math', 'urdu', `${cls} اضافی مشق: ذہنی حساب`, 'ذہنی حساب', 'Medium',
-            `حل کریں: ${a} + ${b} = ؟`, [`${a+b}`,`${a+b+1}`,`${a+b-1}`,`${a+b+2}`], 0, `${a} + ${b} = ${a+b}۔`);
-        }
-        n++;
-      }
+      [[2,3,4],[3,3,3],[4,2,5],[5,2,3],[6,2,2]].forEach(([l,w,h]) => {
+        const vol = l*w*h;
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-06: Volume of Cube & Cuboid', 'حجم (Volume)', 'Medium',
+          `ایک مکعب نما ڈبے کی پیمائش ${l}×${w}×${h} cm ہے۔ اس کا حجم کیا ہوگا؟`, [`${vol} cm³`, `${l+w+h} cm³`, `${vol+6} cm³`, `${vol-2} cm³`], 0, `حجم = لمبائی × چوڑائی × اونچائی = ${vol} cm³۔`);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-06: Volume of Cube & Cuboid', 'Volume', 'Medium',
+          `A cuboid measures ${l}×${w}×${h} cm. What is its volume?`, [`${vol} cm³`, `${l+w+h} cm³`, `${vol+6} cm³`, `${vol-2} cm³`], 0, `Volume = ${l} × ${w} × ${h} = ${vol} cm³.`);
+      });
 
-      return list.slice(0, 500);
+      // PECTAA-MAT-G5-07: اقل عاد اعظم / HCF (5 unique per medium)
+      [
+        [12, 18, 6],
+        [16, 24, 8],
+        [15, 25, 5],
+        [20, 30, 10],
+        [14, 21, 7]
+      ].forEach(([a, b, hcf]) => {
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-07: اقل عاد اعظم (HCF)', 'اقل عاد اعظم (HCF)', 'Medium',
+          `اعداد ${a} اور ${b} کا اقل عاد اعظم (HCF) کیا ہے؟`,
+          [`${hcf}`, `${hcf * 2}`, `${a + b}`, `1`], 0, `${a} اور ${b} کے مشترک عادات میں سب سے بڑا عدد ${hcf} ہے۔`);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-07: اقل عاد اعظم (HCF)', 'Factors & HCF', 'Medium',
+          `What is the Highest Common Factor (HCF) of ${a} and ${b}?`,
+          [`${hcf}`, `${hcf * 2}`, `${a + b}`, `1`], 0, `The greatest common factor of ${a} and ${b} is ${hcf}.`);
+      });
+
+      // PECTAA-MAT-G5-08: ذواضعاف / Multiples & LCM (5 unique per medium)
+      [
+        [4, 6, 12],
+        [3, 5, 15],
+        [6, 8, 24],
+        [5, 10, 10],
+        [4, 10, 20]
+      ].forEach(([a, b, lcm]) => {
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-08: ذواضعاف اور ذوالاضعاف اقل (Multiples & LCM)', 'ذواضعاف (Multiples & LCM)', 'Medium',
+          `اعداد ${a} اور ${b} کا سب سے چھوٹا مشترک ضاعف / ذوالاضعاف اقل (LCM) کیا ہے؟`,
+          [`${lcm}`, `${a * b}`, `${a + b}`, `${Math.abs(a - b)}`], 0, `${a} اور ${b} کے ذواضعاف میں سب سے چھوٹا مشترک عدد ${lcm} ہے۔`);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-08: ذواضعاف اور ذوالاضعاف اقل (Multiples & LCM)', 'Multiples & LCM', 'Medium',
+          `What is the Least Common Multiple (LCM) of ${a} and ${b}?`,
+          [`${lcm}`, `${a * b}`, `${a + b}`, `${Math.abs(a - b)}`], 0, `The smallest common multiple of ${a} and ${b} is ${lcm}.`);
+      });
+
+      // PECTAA-MAT-G5-09: جیومیٹری — زاویے، مثلث اور چوکور (5 unique per medium)
+      [
+        ['مثلث کے تینوں اندرونی زاویوں کا مجموعہ کتنا ہوتا ہے؟', '180°', ['90°', '270°', '360°'], 'ہر مثلث کے اندرونی زاویوں کا مجموعہ 180° ہوتا ہے۔', 'What is the sum of interior angles of a triangle?', '180°', ['90°', '270°', '360°'], 'The sum of interior angles in any triangle is 180°.'],
+        ['چوکور (Quadrilateral) کے اندرونی زاویوں کا مجموعہ کتنا ہوتا ہے؟', '360°', ['180°', '90°', '120°'], 'کسی بھی چوکور کے چاروں زاویوں کا مجموعہ 360° ہوتا ہے۔', 'What is the sum of interior angles of a quadrilateral?', '360°', ['180°', '90°', '120°'], 'A quadrilateral has interior angles summing to 360°.'],
+        ['جس مثلث کے تینوں اضلاع برابر ہوں اسے کیا کہتے ہیں؟', 'متساوی الاضلاع مثلث (Equilateral)', ['قائمہ زاویہ مثلث', 'مختلف الاضلاع مثلث', 'منفرجہ مثلث'], 'تینوں برابر اضلاع والی مثلث متساوی الاضلاع کہلاتی ہے۔', 'A triangle with all three sides equal is called:', 'Equilateral Triangle', ['Right Triangle', 'Scalene Triangle', 'Obtuse Triangle'], 'An equilateral triangle has three equal sides.'],
+        ['مربع (Square) کے ہر اندرونی زاویے کی پیمائش کتنی ہوتی ہے؟', '90°', ['45°', '60°', '120°'], 'مربع کے چاروں زاویے قائمہ (90°) ہوتے ہیں۔', 'Each interior angle of a square measures:', '90°', ['45°', '60°', '120°'], 'Every angle of a square is a right angle (90°).'],
+        ['90° سے بڑے مگر 180° سے چھوٹے زاویے کو کیا کہتے ہیں؟', 'منفرجہ زاویہ (Obtuse Angle)', ['حادہ زاویہ', 'قائمہ زاویہ', 'مستقیم زاویہ'], '90° اور 180° کے درمیان زاویہ منفرجہ کہلاتا ہے۔', 'An angle greater than 90° and less than 180° is an:', 'Obtuse Angle', ['Acute Angle', 'Right Angle', 'Straight Angle'], 'An obtuse angle lies between 90° and 180°.']
+      ].forEach(([qUr, aUr, wUr, eUr, qEn, aEn, wEn, eEn]) => {
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-09: جیومیٹری — زاویے، مثلث اور چوکور', 'جیومیٹری (زاویے، مثلث، چوکور)', 'Medium',
+          qUr, [aUr, ...wUr], 0, eUr);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-09: جیومیٹری — زاویے، مثلث اور چوکور', 'Geometry: Angles, Triangles & Quadrilaterals', 'Medium',
+          qEn, [aEn, ...wEn], 0, eEn);
+      });
+
+      // PECTAA-MAT-G5-10: جیومیٹری — تقارن اور محیط (5 unique per medium)
+      [
+        ['ایک مربع (Square) میں تقارن کے کتنے خطوط (Lines of Symmetry) ہوتے ہیں؟', '4', ['2', '1', '6'], 'مربع میں 4 خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does a square have?', '4', ['2', '1', '6'], 'A square has 4 lines of symmetry.'],
+        ['ایک مستطیل (Rectangle) میں تقارن کے کتنے خطوط ہوتے ہیں؟', '2', ['4', '1', '3'], 'مستطیل میں 2 خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does a rectangle have?', '2', ['4', '1', '3'], 'A rectangle has 2 lines of symmetry.'],
+        ['ایک متساوی الاضلاع مثلث میں تقارن کے کتنے خطوط ہوتے ہیں؟', '3', ['1', '2', '4'], 'متساوی الاضلاع مثلث میں 3 خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does an equilateral triangle have?', '3', ['1', '2', '4'], 'An equilateral triangle has 3 lines of symmetry.'],
+        ['ایک مربع جس کا ایک ضلع 5 cm ہو، اس کا محیط (Perimeter) کیا ہوگا؟', '20 cm', ['25 cm', '10 cm', '15 cm'], 'محیط = 4 × ضلع = 4 × 5 = 20 cm۔', 'What is the perimeter of a square of side 5 cm?', '20 cm', ['25 cm', '10 cm', '15 cm'], 'Perimeter = 4 × 5 = 20 cm.'],
+        ['دائرے (Circle) میں تقارن کے کتنے خطوط ہوتے ہیں؟', 'بے شمار (Infinite)', ['صرف 2', 'صرف 4', 'صفر'], 'دائرے میں قطر کے ساتھ بے شمار خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does a circle have?', 'Infinite', ['Only 2', 'Only 4', 'Zero'], 'A circle has infinitely many lines of symmetry.']
+      ].forEach(([qUr, aUr, wUr, eUr, qEn, aEn, wEn, eEn]) => {
+        addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-10: جیومیٹری — تقارن اور محیط', 'جیومیٹری (تقارن اور محیط)', 'Medium',
+          qUr, [aUr, ...wUr], 0, eUr);
+        addQ(list, seen, 'جماعت پنجم', 'math', 'english', 'PECTAA-MAT-G5-10: جیومیٹری — تقارن اور محیط', 'Geometry: Symmetry & Perimeter', 'Medium',
+          qEn, [aEn, ...wEn], 0, eEn);
+      });
+
+      // Grade 5 Science & SST
+      [
+        ['ماحولیاتی نظام میں سبز پودے کیا کہلاتے ہیں؟','پروڈیوسرز',['کنزیومرز','ڈی کمپوزرز','شکاری']],
+        ['کسی جسم کو حرکت دینے یا روکنے والی چیز کہلاتی ہے:','قوت (Force)',['سایہ','رنگ','آواز']],
+        ['سورج کی روشنی توانائی کی کون سی قسم ہے؟','روشنی کی توانائی',['مقناطیسی','دھندلی','جامد']],
+        ['زمین کی کشش کی قوت کیا کہلاتی ہے؟','کششِ ثقل (Gravity)',['رگڑ','دباؤ','برقی']],
+        ['آواز کے سفر کے لیے کس چیز کی ضرورت ہوتی ہے؟','میڈیم (واسطہ)',['خلا','اندھیرا','صرف رنگ']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت پنجم', 'science', 'urdu', 'PECTAA-SCI-G5-01: ماحولیاتی نظام و قوت', 'ماحولیاتی نظام و قوت', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`));
+
+      [
+        ['Green plants in an ecosystem are called:','Producers',['Consumers','Decomposers','Predators']],
+        ['A push or pull on an object is a:','Force',['Shadow','Color','Sound']],
+        ['The force that pulls objects toward Earth is:','Gravity',['Friction','Light','Magnet']],
+        ['Sound needs a ___ to travel through.','Medium',['Vacuum','Darkness','Mirror']],
+        ['Sunlight gives plants energy to make:','Food',['Plastic','Metal','Sand']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت پنجم', 'science', 'english', 'PECTAA-SCI-G5-01: ماحولیاتی نظام و قوت', 'Ecosystems & Forces', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`));
+
+      [
+        ['شہریوں کے نمائندوں کے انتخاب کا جمہوری طریقہ کیا ہے؟','ووٹ / انتخابات',['قرعہ اندازی','زبردستی','کھیل']],
+        ['خرچ کے بعد بچائی گئی رقم کیا کہلاتی ہے؟','بچت (Savings)',['قرض','خسارہ','کچرا']],
+        ['آئین ملک کا سب سے بڑا ___ ہوتا ہے۔','قانون',['کھیل','باغ','بازار']],
+        ['بینک میں رقم محفوظ رکھنا کیا کہلاتا ہے؟','ڈپازٹ / بچت',['نقصان','اسراف','فضول خرچی']],
+        ['قانون سب شہریوں کے لیے ___ ہوتا ہے۔','برابر',['الگ','کمزور','بے معنی']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت پنجم', 'sst', 'urdu', 'PECTAA-SST-G5-01: جمہوریت و معاشیات', 'جمہوریت اور معاشیات', 'Easy', qq, [ans,...wr], 0, `درست جواب: ${ans}۔`));
+
+      [
+        ['In a democracy, leaders are chosen by:','Voting / Elections',['Chance coins','Force','Guesses']],
+        ['Money saved for future use is called:','Savings',['Debt','Loss','Waste']],
+        ['The supreme law of a country is its:','Constitution',['Storybook','Newspaper','Poster']],
+        ['Laws apply ___ to all citizens.','Equally',['Unfairly','Randomly','Never']],
+        ['A plan for income and spending is a:','Budget',['Map','Poem','Game']]
+      ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت پنجم', 'sst', 'english', 'PECTAA-SST-G5-01: جمہوریت و معاشیات', 'Democracy & Economics', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`));
+
+      return list;
     }
 
-    const INITIAL_QUESTIONS = generate500UniqueQuestions();
+    const INITIAL_QUESTIONS = generateAllQuestions();
 
     let state = {
-      selectedClass: 'جماعت سوم',
-      selectedSubject: 'english',
+      selectedClass: 'جماعت پنجم',
+      selectedSubject: 'math',
       selectedMedium: 'urdu',
       selectedSlo: 'ALL',
       testMode: 'practice',
@@ -1693,7 +1626,7 @@
 
     function exportBackupJson() {
       const blob = new Blob([JSON.stringify({ questions: getQuestions(), results: getResults() }, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'uks-500-slos-backup.json'; a.click();
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'uks-pectaa-backup.json'; a.click();
     }
 
     function resetAllData() {

@@ -483,9 +483,9 @@
 
   <script>
     const STORAGE_KEYS = {
-      QUESTIONS: 'uks_pectaa_complete_v13',
-      RESULTS: 'uks_pectaa_results_v13',
-      WRONG: 'uks_pectaa_wrong_v13'
+      QUESTIONS: 'uks_pectaa_complete_v14',
+      RESULTS: 'uks_pectaa_results_v14',
+      WRONG: 'uks_pectaa_wrong_v14'
     };
 
     const CLASSES = ['جماعت اول', 'جماعت دوم', 'جماعت سوم', 'جماعت چہارم', 'جماعت پنجم'];
@@ -527,7 +527,7 @@
         });
       }
 
-      // ================= GRADE 1 (BOTH MEDIUMS) =================
+      // ================= GRADE 1 =================
       [['A','B'],['B','C'],['C','D'],['D','E'],['E','F']].forEach(([a,b]) => {
         addQ(list, seen, 'جماعت اول', 'english', 'english', 'PECTAA-ENG-G1-01: Alphabet & Phonics', 'Letters & Phonics', 'Easy',
           `Which letter comes immediately after ${a}?`, [b, 'Z', 'M', 'K'], 0, `In English alphabet, ${b} comes after ${a}.`);
@@ -578,7 +578,7 @@
           exp: `${a} - ${b} = ${a-b}.`
         }));
 
-      // ================= GRADE 2 (BOTH MEDIUMS) =================
+      // ================= GRADE 2 =================
       [['cat','hat'],['pen','hen'],['sun','run'],['dog','log'],['ball','tall']].forEach(([w,r]) => {
         addQ(list, seen, 'جماعت دوم', 'english', 'english', 'PECTAA-ENG-G2-01: Naming Words & Rhymes', 'Rhyming Words', 'Easy',
           `Which word rhymes with "${w}"?`, [r, 'cup', 'red', 'map'], 0, `"${w}" and "${r}" have the same ending sound.`);
@@ -629,7 +629,7 @@
           exp: `${a} + ${b} = ${a+b}.`
         }));
 
-      // ================= GRADE 3 (BOTH MEDIUMS) =================
+      // ================= GRADE 3 =================
       [
         ['Hurrah! We won the match.', 'Hurrah? We won the match.', 'Hurrah, We won the match.', 'Hurrah. We won the match.'],
         ['Wow! What a nice flower.', 'Wow? What a nice flower.', 'Wow, What a nice flower.', 'Wow. What a nice flower.'],
@@ -640,7 +640,7 @@
         addQ(list, seen, 'جماعت سوم', 'english', 'english', 'PECTAA-ENG-G3-01: Use of exclamation marks', 'Exclamation Marks', 'Easy',
           'Select the sentence that uses the exclamation mark (!) correctly:', o, 0, 'Exclamation mark (!) expresses strong feeling.');
         addQ(list, seen, 'جماعت سوم', 'english', 'urdu', 'PECTAA-ENG-G3-01: Use of exclamation marks', 'ندائیہ علامت (!)', 'Easy',
-          `اس جملے میں درست علامت (!) والا انتخاب کون سا ہے؟`, o, 0, 'شدید جذبات کے لیے (!) لگایا جاتا ہے۔');
+          'اس جملے میں درست علامت (!) والا انتخاب کون سا ہے؟', o, 0, 'شدید جذبات کے لیے (!) لگایا جاتا ہے۔');
       });
 
       [
@@ -731,35 +731,35 @@
           `جملے "${s}" میں درست conjunction منتخب کریں:`, [a, ...wr], 0, `درست لفظ "${a}" ہے۔`);
       });
 
-      genMathPairs('جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-01: Two digits addition with carry', 'دو ہندسوں کی حاصل والی جمع',
+      genMathPairs('جماعت سوم', 'urdu', 'PECTAA-MAT-G3-01: Two digits addition with carry', 'دو ہندسوں کی حاصل والی جمع',
         [[28,35],[47,26],[59,18],[36,48],[64,29]], (a,b) => ({
           q: `${a} + ${b} کس کے برابر ہے؟`, opts: [`${a+b}`, `${a+b-10}`, `${a+b+10}`, `${a+b-1}`],
           exp: `${a} + ${b} = ${a+b}۔`
         }));
-      genMathPairs('جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-01: Two digits addition with carry', '2-Digit Addition with Carry',
+      genMathPairs('جماعت سوم', 'english', 'PECTAA-MAT-G3-01: Two digits addition with carry', '2-Digit Addition with Carry',
         [[27,36],[48,25],[57,19],[39,44],[65,28]], (a,b) => ({
           q: `What is ${a} + ${b}?`, opts: [`${a+b}`, `${a+b-10}`, `${a+b+10}`, `${a+b-1}`],
           exp: `${a} + ${b} = ${a+b}.`
         }));
 
-      genMathPairs('جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-02: Statement questions (+, -, ×)', 'عبارتی سوالات (+, -, ×)',
+      genMathPairs('جماعت سوم', 'urdu', 'PECTAA-MAT-G3-02: Statement questions (+, -, ×)', 'عبارتی سوالات (+, -, ×)',
         [[24,18],[35,14],[15,4],[40,12],[12,5]], (a,b,i) => {
           if (i===2 || i===4) return { q: `ایک ٹوکری میں ${a} سیب ہیں، ایسی ${b} ٹوکریوں میں کل کتنے سیب ہوں گے؟`, opts: [`${a*b}`,`${a+b}`,`${a*b+5}`,`${a*b-5}`], exp: `${a} × ${b} = ${a*b}۔` };
           return { q: `ایک باغ میں ${a} آم کے اور ${b} سیب کے درخت ہیں۔ کل کتنے درخت ہیں؟`, opts: [`${a+b}`,`${Math.abs(a-b)}`,`${a+b+2}`,`${a+b-2}`], exp: `${a} + ${b} = ${a+b}۔` };
         });
-      genMathPairs('جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-02: Statement questions (+, -, ×)', 'Word Problems (+, -, ×)',
+      genMathPairs('جماعت سوم', 'english', 'PECTAA-MAT-G3-02: Statement questions (+, -, ×)', 'Word Problems (+, -, ×)',
         [[22,19],[31,15],[14,3],[42,11],[11,6]], (a,b,i) => {
           if (i===2 || i===4) return { q: `One box has ${a} apples. How many apples in ${b} boxes?`, opts: [`${a*b}`,`${a+b}`,`${a*b+4}`,`${a*b-4}`], exp: `${a} × ${b} = ${a*b}.` };
           return { q: `A garden has ${a} mango and ${b} apple trees. How many total trees?`, opts: [`${a+b}`,`${Math.abs(a-b)}`,`${a+b+2}`,`${a+b-2}`], exp: `${a} + ${b} = ${a+b}.` };
         });
 
-      genMathPairs('جماعت سوم', 'math', 'urdu', 'PECTAA-MAT-G3-03: Unitary method', 'یک اکائی کا طریقہ',
+      genMathPairs('جماعت سوم', 'urdu', 'PECTAA-MAT-G3-03: Unitary method', 'یک اکائی کا طریقہ',
         [[5,50],[4,40],[3,60],[6,30],[2,80]], (n,t) => ({
           q: `اگر ${n} پینسلوں کی قیمت ${t} روپے ہے تو 1 پینسل کی قیمت کیا ہوگی؟`,
           opts: [`${t/n} روپے`, `${t*n} روپے`, `${t-n} روپے`, `${t+n} روپے`],
           exp: `${t} ÷ ${n} = ${t/n} روپے۔`
         }));
-      genMathPairs('جماعت سوم', 'math', 'english', 'PECTAA-MAT-G3-03: Unitary method', 'Unitary Method',
+      genMathPairs('جماعت سوم', 'english', 'PECTAA-MAT-G3-03: Unitary method', 'Unitary Method',
         [[5,100],[4,80],[3,45],[6,60],[2,50]], (n,t) => ({
           q: `If ${n} pens cost Rs. ${t}, what is the cost of 1 pen?`,
           opts: [`Rs. ${t/n}`, `Rs. ${t*n}`, `Rs. ${t-n}`, `Rs. ${t+n}`],
@@ -844,7 +844,7 @@
           `Who is the subject (فاعل) in "${s}"?`, [subj,'نے','لکھا','کھایا'], 0, `${subj} performs the action.`);
       });
 
-      // ================= GRADE 4 (BOTH MEDIUMS) =================
+      // ================= GRADE 4 =================
       ['honest','brave','kind','polite','wise'].forEach((w, i) => {
         const opp = ['dishonest','cowardly','cruel','rude','foolish'][i];
         addQ(list, seen, 'جماعت چہارم', 'english', 'english', 'PECTAA-ENG-G4-01: Synonyms & Antonyms', 'Vocabulary', 'Easy',
@@ -956,7 +956,7 @@
         ['The national flower of Pakistan is:','Jasmine',['Rose','Lily','Sunflower']]
       ].forEach(([qq,ans,wr]) => addQ(list, seen, 'جماعت چہارم', 'sst', 'english', 'PECTAA-SST-G4-01: شہریت و قدرتی وسائل', 'Civics & Resources', 'Easy', qq, [ans,...wr], 0, `Correct answer: ${ans}.`));
 
-      // ================= GRADE 5 — PECTAA SLOs (INCL. MULTIPLES, HCF, GEOMETRY) =================
+      // ================= GRADE 5 =================
       ['quickly','slowly','happily','carefully','loudly'].forEach(adv => {
         addQ(list, seen, 'جماعت پنجم', 'english', 'english', 'PECTAA-ENG-G5-01: Adverbs & Sentence Structure', 'Adverbs', 'Medium',
           `Which part of speech is the word "${adv}"?`, ['Adverb','Noun','Preposition','Article'], 0, `"${adv}" describes how an action is done.`);
@@ -987,7 +987,6 @@
           `What does the Urdu idiom "${id}" mean?`, [mean,'پانی پینا','سفر کرنا','سونا'], 0, `It means ${mean}.`);
       });
 
-      // Grade 5 MATH — Arithmetic, Percentage, Average, Volume
       genMathPairs('جماعت پنجم', 'urdu', 'PECTAA-MAT-G5-01: 2-Digit Multiplication', 'دو ہندسوں کی ضرب',
         [[12,11],[14,12],[15,11],[13,12],[16,11]], (a,b) => ({
           q: `${a} × ${b} کس کے برابر ہے؟`, opts: [`${a*b}`,`${a*b+10}`,`${a*b-10}`,`${a*b+5}`],
@@ -1038,14 +1037,8 @@
           `A cuboid measures ${l}×${w}×${h} cm. What is its volume?`, [`${vol} cm³`, `${l+w+h} cm³`, `${vol+6} cm³`, `${vol-2} cm³`], 0, `Volume = ${l} × ${w} × ${h} = ${vol} cm³.`);
       });
 
-      // PECTAA-MAT-G5-07: اقل عاد اعظم / HCF (5 unique per medium)
-      [
-        [12, 18, 6],
-        [16, 24, 8],
-        [15, 25, 5],
-        [20, 30, 10],
-        [14, 21, 7]
-      ].forEach(([a, b, hcf]) => {
+      // اقل عاد اعظم / HCF
+      [[12,18,6],[16,24,8],[15,25,5],[20,30,10],[14,21,7]].forEach(([a,b,hcf]) => {
         addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-07: اقل عاد اعظم (HCF)', 'اقل عاد اعظم (HCF)', 'Medium',
           `اعداد ${a} اور ${b} کا اقل عاد اعظم (HCF) کیا ہے؟`,
           [`${hcf}`, `${hcf * 2}`, `${a + b}`, `1`], 0, `${a} اور ${b} کے مشترک عادات میں سب سے بڑا عدد ${hcf} ہے۔`);
@@ -1054,14 +1047,8 @@
           [`${hcf}`, `${hcf * 2}`, `${a + b}`, `1`], 0, `The greatest common factor of ${a} and ${b} is ${hcf}.`);
       });
 
-      // PECTAA-MAT-G5-08: ذواضعاف / Multiples & LCM (5 unique per medium)
-      [
-        [4, 6, 12],
-        [3, 5, 15],
-        [6, 8, 24],
-        [5, 10, 10],
-        [4, 10, 20]
-      ].forEach(([a, b, lcm]) => {
+      // ذواضعاف / Multiples & LCM
+      [[4,6,12],[3,5,15],[6,8,24],[5,10,10],[4,10,20]].forEach(([a,b,lcm]) => {
         addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-08: ذواضعاف اور ذوالاضعاف اقل (Multiples & LCM)', 'ذواضعاف (Multiples & LCM)', 'Medium',
           `اعداد ${a} اور ${b} کا سب سے چھوٹا مشترک ضاعف / ذوالاضعاف اقل (LCM) کیا ہے؟`,
           [`${lcm}`, `${a * b}`, `${a + b}`, `${Math.abs(a - b)}`], 0, `${a} اور ${b} کے ذواضعاف میں سب سے چھوٹا مشترک عدد ${lcm} ہے۔`);
@@ -1070,13 +1057,18 @@
           [`${lcm}`, `${a * b}`, `${a + b}`, `${Math.abs(a - b)}`], 0, `The smallest common multiple of ${a} and ${b} is ${lcm}.`);
       });
 
-      // PECTAA-MAT-G5-09: جیومیٹری — زاویے، مثلث اور چوکور (5 unique per medium)
+      // جیومیٹری — زاویے، مثلث اور چوکور
       [
-        ['مثلث کے تینوں اندرونی زاویوں کا مجموعہ کتنا ہوتا ہے؟', '180°', ['90°', '270°', '360°'], 'ہر مثلث کے اندرونی زاویوں کا مجموعہ 180° ہوتا ہے۔', 'What is the sum of interior angles of a triangle?', '180°', ['90°', '270°', '360°'], 'The sum of interior angles in any triangle is 180°.'],
-        ['چوکور (Quadrilateral) کے اندرونی زاویوں کا مجموعہ کتنا ہوتا ہے؟', '360°', ['180°', '90°', '120°'], 'کسی بھی چوکور کے چاروں زاویوں کا مجموعہ 360° ہوتا ہے۔', 'What is the sum of interior angles of a quadrilateral?', '360°', ['180°', '90°', '120°'], 'A quadrilateral has interior angles summing to 360°.'],
-        ['جس مثلث کے تینوں اضلاع برابر ہوں اسے کیا کہتے ہیں؟', 'متساوی الاضلاع مثلث (Equilateral)', ['قائمہ زاویہ مثلث', 'مختلف الاضلاع مثلث', 'منفرجہ مثلث'], 'تینوں برابر اضلاع والی مثلث متساوی الاضلاع کہلاتی ہے۔', 'A triangle with all three sides equal is called:', 'Equilateral Triangle', ['Right Triangle', 'Scalene Triangle', 'Obtuse Triangle'], 'An equilateral triangle has three equal sides.'],
-        ['مربع (Square) کے ہر اندرونی زاویے کی پیمائش کتنی ہوتی ہے؟', '90°', ['45°', '60°', '120°'], 'مربع کے چاروں زاویے قائمہ (90°) ہوتے ہیں۔', 'Each interior angle of a square measures:', '90°', ['45°', '60°', '120°'], 'Every angle of a square is a right angle (90°).'],
-        ['90° سے بڑے مگر 180° سے چھوٹے زاویے کو کیا کہتے ہیں؟', 'منفرجہ زاویہ (Obtuse Angle)', ['حادہ زاویہ', 'قائمہ زاویہ', 'مستقیم زاویہ'], '90° اور 180° کے درمیان زاویہ منفرجہ کہلاتا ہے۔', 'An angle greater than 90° and less than 180° is an:', 'Obtuse Angle', ['Acute Angle', 'Right Angle', 'Straight Angle'], 'An obtuse angle lies between 90° and 180°.']
+        ['مثلث کے تینوں اندرونی زاویوں کا مجموعہ کتنا ہوتا ہے؟', '180°', ['90°', '270°', '360°'], 'ہر مثلث کے اندرونی زاویوں کا مجموعہ 180° ہوتا ہے۔',
+         'What is the sum of interior angles of a triangle?', '180°', ['90°', '270°', '360°'], 'The sum of interior angles in any triangle is 180°.'],
+        ['چوکور کے اندرونی زاویوں کا مجموعہ کتنا ہوتا ہے؟', '360°', ['180°', '90°', '120°'], 'کسی بھی چوکور کے چاروں زاویوں کا مجموعہ 360° ہوتا ہے۔',
+         'What is the sum of interior angles of a quadrilateral?', '360°', ['180°', '90°', '120°'], 'A quadrilateral has interior angles summing to 360°.'],
+        ['جس مثلث کے تینوں اضلاع برابر ہوں اسے کیا کہتے ہیں؟', 'متساوی الاضلاع مثلث', ['قائمہ زاویہ مثلث', 'مختلف الاضلاع مثلث', 'منفرجہ مثلث'], 'تینوں برابر اضلاع والی مثلث متساوی الاضلاع کہلاتی ہے۔',
+         'A triangle with all three sides equal is called:', 'Equilateral Triangle', ['Right Triangle', 'Scalene Triangle', 'Obtuse Triangle'], 'An equilateral triangle has three equal sides.'],
+        ['مربع کے ہر اندرونی زاویے کی پیمائش کتنی ہوتی ہے؟', '90°', ['45°', '60°', '120°'], 'مربع کے چاروں زاویے قائمہ (90°) ہوتے ہیں۔',
+         'Each interior angle of a square measures:', '90°', ['45°', '60°', '120°'], 'Every angle of a square is a right angle (90°).'],
+        ['90° سے بڑے مگر 180° سے چھوٹے زاویے کو کیا کہتے ہیں؟', 'منفرجہ زاویہ', ['حادہ زاویہ', 'قائمہ زاویہ', 'مستقیم زاویہ'], '90° اور 180° کے درمیان زاویہ منفرجہ کہلاتا ہے۔',
+         'An angle greater than 90° and less than 180° is an:', 'Obtuse Angle', ['Acute Angle', 'Right Angle', 'Straight Angle'], 'An obtuse angle lies between 90° and 180°.']
       ].forEach(([qUr, aUr, wUr, eUr, qEn, aEn, wEn, eEn]) => {
         addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-09: جیومیٹری — زاویے، مثلث اور چوکور', 'جیومیٹری (زاویے، مثلث، چوکور)', 'Medium',
           qUr, [aUr, ...wUr], 0, eUr);
@@ -1084,13 +1076,18 @@
           qEn, [aEn, ...wEn], 0, eEn);
       });
 
-      // PECTAA-MAT-G5-10: جیومیٹری — تقارن اور محیط (5 unique per medium)
+      // جیومیٹری — تقارن اور محیط
       [
-        ['ایک مربع (Square) میں تقارن کے کتنے خطوط (Lines of Symmetry) ہوتے ہیں؟', '4', ['2', '1', '6'], 'مربع میں 4 خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does a square have?', '4', ['2', '1', '6'], 'A square has 4 lines of symmetry.'],
-        ['ایک مستطیل (Rectangle) میں تقارن کے کتنے خطوط ہوتے ہیں؟', '2', ['4', '1', '3'], 'مستطیل میں 2 خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does a rectangle have?', '2', ['4', '1', '3'], 'A rectangle has 2 lines of symmetry.'],
-        ['ایک متساوی الاضلاع مثلث میں تقارن کے کتنے خطوط ہوتے ہیں؟', '3', ['1', '2', '4'], 'متساوی الاضلاع مثلث میں 3 خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does an equilateral triangle have?', '3', ['1', '2', '4'], 'An equilateral triangle has 3 lines of symmetry.'],
-        ['ایک مربع جس کا ایک ضلع 5 cm ہو، اس کا محیط (Perimeter) کیا ہوگا؟', '20 cm', ['25 cm', '10 cm', '15 cm'], 'محیط = 4 × ضلع = 4 × 5 = 20 cm۔', 'What is the perimeter of a square of side 5 cm?', '20 cm', ['25 cm', '10 cm', '15 cm'], 'Perimeter = 4 × 5 = 20 cm.'],
-        ['دائرے (Circle) میں تقارن کے کتنے خطوط ہوتے ہیں؟', 'بے شمار (Infinite)', ['صرف 2', 'صرف 4', 'صفر'], 'دائرے میں قطر کے ساتھ بے شمار خطوطِ تقارن ہوتے ہیں۔', 'How many lines of symmetry does a circle have?', 'Infinite', ['Only 2', 'Only 4', 'Zero'], 'A circle has infinitely many lines of symmetry.']
+        ['ایک مربع میں تقارن کے کتنے خطوط ہوتے ہیں؟', '4', ['2', '1', '6'], 'مربع میں 4 خطوطِ تقارن ہوتے ہیں۔',
+         'How many lines of symmetry does a square have?', '4', ['2', '1', '6'], 'A square has 4 lines of symmetry.'],
+        ['ایک مستطیل میں تقارن کے کتنے خطوط ہوتے ہیں؟', '2', ['4', '1', '3'], 'مستطیل میں 2 خطوطِ تقارن ہوتے ہیں۔',
+         'How many lines of symmetry does a rectangle have?', '2', ['4', '1', '3'], 'A rectangle has 2 lines of symmetry.'],
+        ['ایک متساوی الاضلاع مثلث میں تقارن کے کتنے خطوط ہوتے ہیں؟', '3', ['1', '2', '4'], 'متساوی الاضلاع مثلث میں 3 خطوطِ تقارن ہوتے ہیں۔',
+         'How many lines of symmetry does an equilateral triangle have?', '3', ['1', '2', '4'], 'An equilateral triangle has 3 lines of symmetry.'],
+        ['ایک مربع جس کا ایک ضلع 5 cm ہو، اس کا محیط کیا ہوگا؟', '20 cm', ['25 cm', '10 cm', '15 cm'], 'محیط = 4 × ضلع = 4 × 5 = 20 cm۔',
+         'What is the perimeter of a square of side 5 cm?', '20 cm', ['25 cm', '10 cm', '15 cm'], 'Perimeter = 4 × 5 = 20 cm.'],
+        ['دائرے میں تقارن کے کتنے خطوط ہوتے ہیں؟', 'بے شمار', ['صرف 2', 'صرف 4', 'صفر'], 'دائرے میں بے شمار خطوطِ تقارن ہوتے ہیں۔',
+         'How many lines of symmetry does a circle have?', 'Infinite', ['Only 2', 'Only 4', 'Zero'], 'A circle has infinitely many lines of symmetry.']
       ].forEach(([qUr, aUr, wUr, eUr, qEn, aEn, wEn, eEn]) => {
         addQ(list, seen, 'جماعت پنجم', 'math', 'urdu', 'PECTAA-MAT-G5-10: جیومیٹری — تقارن اور محیط', 'جیومیٹری (تقارن اور محیط)', 'Medium',
           qUr, [aUr, ...wUr], 0, eUr);

@@ -244,7 +244,7 @@
       <div class="card">
         <div class="section-title">ٹیسٹ سیٹ اپ — ایس ایل اوز (SLOs) کے مطابق پریکٹس</div>
         <p style="color: var(--muted); font-size: 0.92rem; margin-bottom: 14px;">
-          جماعت اول، دوم اور سوم کے لیے انگریزی، اردو اور ریاضی کے مخصوص SLOs جبکہ جماعت چہارم اور پنجم کے لیے مکمل پرائمری SLOs شامل ہیں۔
+          جماعت اول، دوم اور سوم کے لیے انگریزی، اردو اور ریاضی کے مخصوص SLOs جبکہ جماعت چہارم اور پنجم کے لیے مکمل پرائمری SLOs (بشمول سائنس و معاشرتی علوم) شامل ہیں۔
         </p>
 
         <div class="grid-2" style="margin-bottom: 14px;">
@@ -470,9 +470,9 @@
 
   <script>
     const STORAGE_KEYS = {
-      QUESTIONS: 'uks_500_slos_questions_v5',
-      RESULTS: 'uks_500_slos_results_v5',
-      WRONG: 'uks_500_slos_wrong_v5'
+      QUESTIONS: 'uks_500_slos_questions_v6',
+      RESULTS: 'uks_500_slos_results_v6',
+      WRONG: 'uks_500_slos_wrong_v6'
     };
 
     const CLASSES = ['جماعت اول', 'جماعت دوم', 'جماعت سوم', 'جماعت چہارم', 'جماعت پنجم'];
@@ -480,7 +480,7 @@
       { id: 'english', ur: 'انگریزی', en: 'English', desc: 'Grammar, Phonics, Reading & SLOs' },
       { id: 'urdu', ur: 'اردو', en: 'Urdu', desc: 'قواعد، زمانے، الفاظ اور فہم' },
       { id: 'math', ur: 'ریاضی', en: 'Mathematics', desc: 'حساب، کسر، پیمائش، جیومیٹری و SLOs' },
-      { id: 'science', ur: 'سائنس', en: 'General Science', desc: 'جاندار، مادہ، ماحول و قوت' },
+      { id: 'science', ur: 'سائنس', en: 'General Science', desc: 'جاندار، مادہ، ماحول، قوت و توانائی' },
       { id: 'sst', ur: 'معاشرتی علوم', en: 'Social Studies', desc: 'شہریت، جغرافیہ، جمہوریت و معاشیات' }
     ];
 
@@ -531,8 +531,8 @@
       ]));
       q.push(...expandBank('جماعت اول', 'urdu', 'urdu', 'G1-URD-01', 'حروف اور صوتیات', 6, [
         ['Easy', '"ب" سے شروع ہونے والا لفظ کون سا ہے؟', ['بلی', 'انار', 'تارا', 'پتا'], 0, 'بلی کی ابتدا "ب" سے ہوتی ہے۔'],
-        ['Easy', 'درج ذیل میں سے مصوتہ (واؤ/چھوٹی یے/بڑی یے) کون سا ہے؟', ['و', 'ب', 'ک', 'س'], 0, 'و ایک مصوتہ ہے۔'],
-        ['Easy', 'لفظ "کتاب" میں کتنے حروف ہیں؟', ['تین', 'دو', 'پانچ', 'ایک'], 0, 'ک + ت + ا + ب (بنیادی حروفِ صوتی تین)۔']
+        ['Easy', 'درج ذیل میں سے مصوتہ کون سا ہے؟', ['و', 'ب', 'ک', 'س'], 0, 'و ایک مصوتہ ہے۔'],
+        ['Easy', 'لفظ "کتاب" میں بنیادی حروفِ صوتی کتنے ہیں؟', ['تین', 'دو', 'پانچ', 'ایک'], 0, 'ک + ت + ا + ب۔']
       ]));
       q.push(...expandBank('جماعت اول', 'urdu', 'english', 'G1-URD-01', 'Urdu Alphabet Basics', 4, [
         ['Easy', 'Which Urdu letter makes the /b/ sound?', ['ب', 'ا', 'ر', 'و'], 0, 'ب makes the /b/ sound.'],
@@ -558,7 +558,7 @@
       ]));
       q.push(...expandBank('جماعت دوم', 'english', 'urdu', 'G2-ENG-01', 'اسم، فعل اور ہم قافیہ الفاظ', 6, [
         ['Easy', '"Book" کا درست اردو ترجمہ کیا ہے؟', ['کتاب', 'قلم', 'میز', 'کرسی'], 0, 'Book کا مطلب کتاب ہے۔'],
-        ['Easy', 'کون سا لفظ "pen" کے ساتھ ہم قافیہ ہے؟', ['hen', 'cat', 'dog', 'sun'], 0, 'Pen اور hen ہم آواز/ہم قافیہ ہیں۔']
+        ['Easy', 'کون سا لفظ "pen" کے ساتھ ہم قافیہ ہے؟', ['hen', 'cat', 'dog', 'sun'], 0, 'Pen اور hen ہم قافیہ ہیں۔']
       ]));
       q.push(...expandBank('جماعت دوم', 'urdu', 'urdu', 'G2-URD-01', 'واحد جمع اور سادہ جملے', 9, [
         ['Easy', '"کتاب" کی جمع کیا ہے؟', ['کتابیں', 'کتابوں', 'کتبیں', 'کتابا'], 0, 'کتاب کی جمع کتابیں ہے۔'],
@@ -572,7 +572,7 @@
       q.push(...expandBank('جماعت دوم', 'math', 'urdu', 'G2-MAT-01', 'جمع، تفریق اور پہاڑے', 6, [
         ['Easy', '12 + 8 کس کے برابر ہے؟', ['20', '18', '22', '16'], 0, '12 + 8 = 20۔'],
         ['Easy', '15 - 7 کا جواب کیا ہے؟', ['8', '9', '7', '6'], 0, '15 - 7 = 8۔'],
-        ['Easy', '3 × 4 کس کے برابر ہے؟', ['12', '7', '10', '14'], 0, '3 کا پہاڑا 4 تک پڑھنے سے 12 آتا ہے۔']
+        ['Easy', '3 × 4 کس کے برابر ہے؟', ['12', '7', '10', '14'], 0, '3 × 4 = 12۔']
       ]));
       q.push(...expandBank('جماعت دوم', 'math', 'english', 'G2-MAT-01', 'Addition, Subtraction & Tables', 4, [
         ['Easy', 'What is 14 + 6?', ['20', '18', '22', '16'], 0, '14 + 6 = 20.'],
@@ -581,27 +581,25 @@
 
       // =========================================================================
       // GRADE 3 - EXACT SLOs REQUESTED (150 questions)
-      // English: 9 SLOs (60 q) | Math: 5 SLOs (40 q) | Urdu: 7 SLOs (50 q)
       // =========================================================================
-      // English Class 3rd (9 SLOs)
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-01: Use of exclamation marks', 'Use of exclamation marks', 7, [
         ['Easy', 'Which punctuation mark shows strong feeling or surprise?', ['!', '.', '?', ','], 0, 'Exclamation mark (!) shows strong emotion.'],
         ['Easy', 'Choose the correct sentence: "Hurrah___ We won the match"', ['Hurrah! We won the match.', 'Hurrah? We won the match.', 'Hurrah, We won the match.', 'Hurrah. We won the match.'], 0, 'Use (!) after Hurrah.']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-02: Use of helping words', 'Use of helping words', 7, [
-        ['Easy', 'Choose the correct helping verb: "They ___ playing cricket."', ['are', 'is', 'am', 'was'], 0, 'They takes are in present continuous.'],
+        ['Easy', 'Choose the correct helping verb: "They ___ playing cricket."', ['are', 'is', 'am', 'was'], 0, 'They takes are.'],
         ['Easy', 'Fill in the blank: "I ___ a student."', ['am', 'is', 'are', 'were'], 0, 'I takes am.']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-03: Comprehension', 'Comprehension', 7, [
-        ['Easy', 'Passage: "Ali waters plants every morning." What does Ali do every morning?', ['Waters plants', 'Sleeps late', 'Rides a bus', 'Reads a map'], 0, 'The passage says Ali waters plants every morning.'],
+        ['Easy', 'Passage: "Ali waters plants every morning." What does Ali do every morning?', ['Waters plants', 'Sleeps late', 'Rides a bus', 'Reads a map'], 0, 'Ali waters plants every morning.'],
         ['Medium', 'Passage: "Sara has two parrots." How many parrots does Sara have?', ['Two', 'Five', 'None', 'Ten'], 0, 'Sara has two parrots.']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-04: Soft sounds of letters', 'Soft sounds of letters', 7, [
-        ['Easy', 'In which word does "c" have a soft /s/ sound?', ['City', 'Cat', 'Cup', 'Cow'], 0, 'C before e, i, y often makes a soft /s/ sound like city.'],
+        ['Easy', 'In which word does "c" have a soft /s/ sound?', ['City', 'Cat', 'Cup', 'Cow'], 0, 'City has a soft /s/ sound.'],
         ['Medium', 'Which word has a soft "g" /j/ sound?', ['Giant', 'Goat', 'Game', 'Gum'], 0, 'Giant starts with soft g (/j/).']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-05: Syllabic division', 'Syllabic division', 6, [
-        ['Easy', 'How many syllables are in "pen"?', ['1', '2', '3', '4'], 0, 'Pen has one vowel sound / one syllable.'],
+        ['Easy', 'How many syllables are in "pen"?', ['1', '2', '3', '4'], 0, 'Pen has one syllable.'],
         ['Medium', 'How many syllables are in "win-dow"?', ['2', '1', '4', '5'], 0, 'Win-dow has two syllables.']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-06: Use of pronoun', 'Use of pronoun', 7, [
@@ -613,29 +611,27 @@
         ['Easy', 'Which spelling is correct?', ['Friend', 'Freind', 'Frend', 'Friand'], 0, 'Correct spelling is F-R-I-E-N-D.']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-08: Short vowel sounds', 'Short vowel sounds', 7, [
-        ['Easy', 'Which word has a short "a" sound?', ['Cat', 'Cake', 'Rain', 'Boat'], 0, 'Cat has the short /æ/ sound.'],
+        ['Easy', 'Which word has a short "a" sound?', ['Cat', 'Cake', 'Rain', 'Boat'], 0, 'Cat has a short a sound.'],
         ['Easy', 'Which word has a short "i" sound?', ['Sit', 'Site', 'Bike', 'Pie'], 0, 'Sit has a short i sound.']
       ]));
       q.push(...expandBank('جماعت سوم', 'english', 'english', 'G3-ENG-09: Use of Conjunctions', 'Use of Conjunctions', 7, [
         ['Easy', 'Choose the conjunction: "I like tea ___ coffee."', ['and', 'but', 'or', 'so'], 0, 'And joins similar items.'],
         ['Medium', 'Fill in: "He ran fast ___ missed the bus."', ['but', 'and', 'because', 'or'], 0, 'But shows contrast.']
       ]));
-      // Also add Urdu-medium mirror for Grade 3 English so both mediums work smoothly
       q.push(...expandBank('جماعت سوم', 'english', 'urdu', 'G3-ENG-01: Use of exclamation marks', 'ندائیہ / فجائیہ علامت (!)', 5, [
         ['Easy', 'شدید جذبات یا حیرت کے لیے انگریزی میں کون سی علامت لگتی ہے؟', ['!', '.', '?', ','], 0, 'Exclamation mark (!) جذبات ظاہر کرتا ہے۔']
       ]));
 
-      // Math Class 3rd (5 SLOs)
       q.push(...expandBank('جماعت سوم', 'math', 'urdu', 'G3-MAT-01: Two digits addition with carry', 'دو ہندسوں کی حاصل والی جمع', 8, [
-        ['Easy', '28 + 35 کس کے برابر ہے؟', ['63', '53', '62', '513'], 0, '8 + 5 = 13 (3 لکھیں، 1 حاصل)؛ 2 + 3 + 1 = 6، جواب 63۔'],
-        ['Medium', '47 + 26 کا جواب کیا ہے؟', ['73', '63', '613', '72'], 0, '7 + 6 = 13 (3 لکھیں، 1 حاصل)؛ 4 + 2 + 1 = 7، جواب 73۔']
+        ['Easy', '28 + 35 کس کے برابر ہے؟', ['63', '53', '62', '513'], 0, '28 + 35 = 63۔'],
+        ['Medium', '47 + 26 کا جواب کیا ہے؟', ['73', '63', '613', '72'], 0, '47 + 26 = 73۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'math', 'urdu', 'G3-MAT-02: Statement questions of addition, subtraction and multiplication', 'جمع، تفریق اور ضرب کے عبارت سوال', 8, [
         ['Easy', 'ایک باغ میں 24 آم کے اور 18 سیب کے درخت ہیں۔ کل کتنے درخت ہیں؟', ['42', '6', '32', '52'], 0, '24 + 18 = 42 درخت۔'],
         ['Medium', 'ایک ٹوکری میں 15 سیب ہیں، ایسی 4 ٹوکریوں میں کل کتنے سیب ہوں گے؟', ['60', '19', '11', '45'], 0, '15 × 4 = 60 سیب۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'math', 'urdu', 'G3-MAT-03: Unitary method', 'یک اکائی کا طریقہ (Unitary Method)', 8, [
-        ['Easy', 'اگر 5 پینسلوں کی قیمت 50 روپے ہے تو 1 پینسل کی قیمت کیا ہوگی؟', ['10 روپے', '250 روپے', '45 روپے', '55 روپے'], 0, '50 ÷ 5 = 10 روپے فی پینسل۔'],
+        ['Easy', 'اگر 5 پینسلوں کی قیمت 50 روپے ہے تو 1 پینسل کی قیمت کیا ہوگی؟', ['10 روپے', '250 روپے', '45 روپے', '55 روپے'], 0, '50 ÷ 5 = 10 روپے۔'],
         ['Medium', 'اگر 1 کتاب کی قیمت 30 روپے ہے تو 3 کتابوں کی قیمت کتنی ہوگی؟', ['90 روپے', '10 روپے', '33 روپے', '27 روپے'], 0, '30 × 3 = 90 روپے۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'math', 'urdu', 'G3-MAT-04: Fraction (Proper, improper,numerator , denominator)', 'کسر (واجب، غیر واجب، شمار کنندہ، مخرج)', 8, [
@@ -650,212 +646,200 @@
         ['Easy', 'What is 28 + 35?', ['63', '53', '62', '513'], 0, '28 + 35 = 63.']
       ]));
 
-      // Urdu Class 3rd (7 SLOs)
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-01: فعل حال، ماضی اور مستقبل کے جملوں کی پہچان', 'فعل حال، ماضی اور مستقبل', 8, [
-        ['Easy', '"احمد اسکول گیا" کس زمانے کا جملہ ہے؟', ['فعل ماضی', 'فعل حال', 'فعل مستقبل', 'امر'], 0, '"گیا" گزرے ہوئے وقت (ماضی) کو ظاہر کرتا ہے۔'],
-        ['Easy', '"سارہ کتاب پڑھتی ہے" کس زمانے کا جملہ ہے؟', ['فعل حال', 'فعل ماضی', 'فعل مستقبل', 'کوئی نہیں'], 0, '"پڑھتی ہے" موجودہ وقت (حال) کو ظاہر کرتا ہے۔'],
-        ['Medium', '"ہم کل لاہور جائیں گے" کون سا زمانہ ہے؟', ['فعل مستقبل', 'فعل ماضی', 'فعل حال', 'نفی'], 0, '"جائیں گے" آنے والے وقت (مستقبل) کو ظاہر کرتا ہے۔']
+        ['Easy', '"احمد اسکول گیا" کس زمانے کا جملہ ہے؟', ['فعل ماضی', 'فعل حال', 'فعل مستقبل', 'امر'], 0, '"گیا" ماضی کو ظاہر کرتا ہے۔'],
+        ['Easy', '"سارہ کتاب پڑھتی ہے" کس زمانے کا جملہ ہے؟', ['فعل حال', 'فعل ماضی', 'فعل مستقبل', 'کوئی نہیں'], 0, '"پڑھتی ہے" حال کو ظاہر کرتا ہے۔'],
+        ['Medium', '"ہم کل لاہور جائیں گے" کون سا زمانہ ہے؟', ['فعل مستقبل', 'فعل ماضی', 'فعل حال', 'نفی'], 0, '"جائیں گے" مستقبل کو ظاہر کرتا ہے۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-02: واحد جمع جملوں کی پہچان', 'واحد جمع جملے', 7, [
-        ['Easy', '"بچہ کھیل رہا ہے" کا جمع جملہ کیا ہوگا؟', ['بچے کھیل رہے ہیں', 'بچہ کھیل رہے ہیں', 'بچوں کھیل رہا ہے', 'بچی کھیل رہی ہے'], 0, 'واحد "بچہ" کا جمع "بچے" اور "ہے" کا "ہیں" ہوتا ہے۔'],
-        ['Medium', '"پرندے اڑ رہے ہیں" میں "پرندے" کیا ہے؟', ['جمع', 'واحد', 'فعل', 'حرف'], 0, 'پرندے جمع اسم ہے۔']
+        ['Easy', '"بچہ کھیل رہا ہے" کا جمع جملہ کیا ہوگا؟', ['بچے کھیل رہے ہیں', 'بچہ کھیل رہے ہیں', 'بچوں کھیل رہا ہے', 'بچی کھیل رہی ہے'], 0, 'بچے کھیل رہے ہیں۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-03: اسم ضمیر کا جملوں میں استعمال', 'اسم ضمیر کا استعمال', 7, [
-        ['Easy', 'جملے "وہ روزانہ پڑھتا ہے" میں اسم ضمیر کون سا ہے؟', ['وہ', 'روزانہ', 'پڑھتا', 'ہے'], 0, '"وہ" اسم کی جگہ استعمال ہونے والا ضمیر ہے۔'],
-        ['Easy', '"ہم سب مل کر کام کرتے ہیں" میں ضمیر کون سا ہے؟', ['ہم', 'کام', 'کرتے', 'ہیں'], 0, '"ہم" ضمیر ہے۔']
+        ['Easy', 'جملے "وہ روزانہ پڑھتا ہے" میں اسم ضمیر کون سا ہے؟', ['وہ', 'روزانہ', 'پڑھتا', 'ہے'], 0, '"وہ" اسم ضمیر ہے۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-04: انکاری، اقراری اور استفہامی جملوں کی پہچان', 'اقراری، انکاری اور استفہامی جملے', 7, [
-        ['Easy', '"کیا تم نے کھانا کھا لیا؟" کس قسم کا جملہ ہے؟', ['استفہامیہ (سوالیہ)', 'انکاریہ', 'اقراریہ', 'حکمیہ'], 0, 'اس میں سوال پوچھا گیا ہے۔'],
-        ['Easy', '"میں جھوٹ نہیں بولتا" کون سا جملہ ہے؟', ['انکاریہ', 'استفہامیہ', 'اقراریہ', 'ندائیہ'], 0, 'اس میں انکار/نفی کا مفہوم ہے۔']
+        ['Easy', '"کیا تم نے کھانا کھا لیا؟" کس قسم کا جملہ ہے؟', ['استفہامیہ (سوالیہ)', 'انکاریہ', 'اقراریہ', 'حکمیہ'], 0, 'اس میں سوال پوچھا گیا ہے۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-05: ہم آواز الفاظ کی پہچان', 'ہم آواز الفاظ', 7, [
-        ['Easy', '"رات" کا ہم آواز لفظ کون سا ہے؟', ['بات', 'دن', 'صبح', 'شام'], 0, 'رات اور بات ہم آواز الفاظ ہیں۔'],
-        ['Easy', '"مال" کا ہم آواز لفظ منتخب کریں:', ['سال', 'پیسہ', 'گھر', 'باغ'], 0, 'مال اور سال ہم آواز ہیں۔']
+        ['Easy', '"رات" کا ہم آواز لفظ کون سا ہے؟', ['بات', 'دن', 'صبح', 'شام'], 0, 'رات اور بات ہم آواز ہیں۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-06: متضاد الفاظ', 'متضاد الفاظ', 7, [
-        ['Easy', '"دن" کا متضاد کیا ہے؟', ['رات', 'صبح', 'دوپہر', 'سورج'], 0, 'دن کی ضد رات ہے۔'],
-        ['Easy', '"سچ" کا متضاد کیا ہے؟', ['جھوٹ', 'سچا', 'ایمان', 'قول'], 0, 'سچ کا متضاد جھوٹ ہے۔']
+        ['Easy', '"دن" کا متضاد کیا ہے؟', ['رات', 'صبح', 'دوپہر', 'سورج'], 0, 'دن کی ضد رات ہے۔']
       ]));
       q.push(...expandBank('جماعت سوم', 'urdu', 'urdu', 'G3-URD-07: فعل، فاعل اور مفعول کی پہچان', 'فعل، فاعل اور مفعول', 7, [
-        ['Easy', 'جملے "بلال نے خط لکھا" میں فاعل کون ہے؟', ['بلال', 'خط', 'لکھا', 'نے'], 0, 'کام کرنے والا بلال فاعل ہے۔'],
-        ['Medium', 'جملے "بلال نے خط لکھا" میں مفعول کون ہے؟', ['خط', 'بلال', 'لکھا', 'نے'], 0, 'جس پر کام واقع ہو یعنی خط مفعول ہے۔']
+        ['Easy', 'جملے "بلال نے خط لکھا" میں فاعل کون ہے؟', ['بلال', 'خط', 'لکھا', 'نے'], 0, 'بلال فاعل ہے۔']
       ]));
 
       // =========================================================================
-      // GRADE 4 - EXACT SLOs REQUESTED (140 questions)
-      // English: 7 SLOs (45 q) | Math: 9 SLOs (50 q) | Urdu: 7 SLOs (45 q)
+      // GRADE 4 - EXACT SLOs + SCIENCE & SST (BOTH MEDIUMS)
       // =========================================================================
-      // English Class 4th (7 SLOs)
-      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-01: Helping words', 'Helping words', 7, [
-        ['Easy', 'Choose the helping verb: "She ___ writing a letter."', ['is', 'are', 'were', 'am'], 0, 'She is singular, so is is correct.'],
-        ['Medium', 'Fill in: "They ___ gone to school."', ['have', 'has', 'is', 'am'], 0, 'They takes have.']
+      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-01: Helping words', 'Helping words', 6, [
+        ['Easy', 'Choose the helping verb: "She ___ writing a letter."', ['is', 'are', 'were', 'am'], 0, 'She takes is.']
       ]));
       q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-02: Use of pronoun', 'Use of pronoun', 6, [
-        ['Easy', 'Choose the correct pronoun: "___ are my classmates."', ['They', 'He', 'She', 'It'], 0, 'They is used for plural people/things.']
+        ['Easy', 'Choose the correct pronoun: "___ are my classmates."', ['They', 'He', 'She', 'It'], 0, 'They is plural.']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-03: Adjective', 'Adjective', 7, [
+      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-03: Adjective', 'Adjective', 6, [
         ['Easy', 'Identify the adjective: "It is a sunny day."', ['sunny', 'day', 'is', 'It'], 0, 'Sunny describes the day.']
       ]));
       q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-04: Compound words', 'Compound words', 6, [
-        ['Easy', 'Which one is a compound word?', ['Classroom', 'Book', 'Pen', 'Tree'], 0, 'Class + room = classroom.'],
-        ['Easy', 'Combine "sun" and "light":', ['Sunlight', 'Sunbeam', 'Starlight', 'Moonlight'], 0, 'Sun + light = sunlight.']
+        ['Easy', 'Which one is a compound word?', ['Classroom', 'Book', 'Pen', 'Tree'], 0, 'Class + room = classroom.']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-05: Types of Nouns', 'Types of Nouns', 7, [
-        ['Easy', '"Lahore" is a:', ['Proper noun', 'Common noun', 'Verb', 'Adverb'], 0, 'Lahore is a specific place name.'],
-        ['Easy', '"River" is a:', ['Common noun', 'Proper noun', 'Pronoun', 'Conjunction'], 0, 'River is a general name.']
+      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-05: Types of Nouns', 'Types of Nouns', 6, [
+        ['Easy', '"Lahore" is a:', ['Proper noun', 'Common noun', 'Verb', 'Adverb'], 0, 'Lahore is a proper noun.']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-06: Synonym', 'Synonym', 6, [
-        ['Easy', 'What is a synonym of "big"?', ['Large', 'Small', 'Tiny', 'Short'], 0, 'Large means big.'],
-        ['Easy', 'Choose a synonym of "happy":', ['Glad', 'Sad', 'Angry', 'Tired'], 0, 'Glad is similar in meaning to happy.']
+      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-06: Synonym', 'Synonym', 5, [
+        ['Easy', 'What is a synonym of "big"?', ['Large', 'Small', 'Tiny', 'Short'], 0, 'Large means big.']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-07: Comprehension', 'Comprehension', 6, [
+      q.push(...expandBank('جماعت چہارم', 'english', 'english', 'G4-ENG-07: Comprehension', 'Comprehension', 5, [
         ['Easy', 'Passage: "Bees collect nectar from flowers to make honey." What do bees make?', ['Honey', 'Milk', 'Bread', 'Glass'], 0, 'Bees make honey.']
       ]));
 
-      // Math Class 4th (9 SLOs)
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-01: Decimal question (+,-,÷,×)', 'اعشاریہ کے سوالات (+, -, ÷, ×)', 6, [
-        ['Easy', '1.5 + 2.5 کس کے برابر ہے؟', ['4.0', '3.0', '3.5', '4.5'], 0, '1.5 + 2.5 = 4.0۔'],
-        ['Medium', '5.6 - 2.3 کا جواب کیا ہے؟', ['3.3', '7.9', '2.3', '3.4'], 0, '5.6 - 2.3 = 3.3۔']
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-01: Decimal question (+,-,÷,×)', 'اعشاریہ کے سوالات (+, -, ÷, ×)', 5, [
+        ['Easy', '1.5 + 2.5 کس کے برابر ہے؟', ['4.0', '3.0', '3.5', '4.5'], 0, '1.5 + 2.5 = 4.0۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-02: Conversion (Week to days, Liter to ml, Kg to g)', 'اکائیوں کی تبدیلی (ہفتہ، لیٹر، کلوگرام)', 6, [
-        ['Easy', '1 کلوگرام (kg) میں کتنے گرام (g) ہوتے ہیں؟', ['1000 g', '100 g', '10 g', '500 g'], 0, '1 kg = 1000 g۔'],
-        ['Easy', '2 ہفتوں میں کتنے دن ہوتے ہیں؟', ['14 دن', '7 دن', '10 دن', '21 دن'], 0, '1 ہفتہ = 7 دن، تو 2 ہفتے = 14 دن۔']
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-02: Conversion', 'اکائیوں کی تبدیلی', 5, [
+        ['Easy', '1 کلوگرام (kg) میں کتنے گرام (g) ہوتے ہیں؟', ['1000 g', '100 g', '10 g', '500 g'], 0, '1 kg = 1000 g۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-03: Measurements', 'پیمائش (Measurements)', 5, [
-        ['Easy', 'لمبائی ناپنے کی معیاری اکائی کون سی ہے؟', ['میٹر (m)', 'لیٹر (L)', 'گرام (g)', 'سیکنڈ'], 0, 'لمبائی میٹر یا سینٹی میٹر میں ناپی جاتی ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-03: Measurements', 'پیمائش', 5, [
+        ['Easy', 'لمبائی ناپنے کی معیاری اکائی کون سی ہے؟', ['میٹر (m)', 'لیٹر (L)', 'گرام (g)', 'سیکنڈ'], 0, 'لمبائی میٹر میں ناپی جاتی ہے۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-04: Factorization', 'تجزی (Factorization)', 5, [
-        ['Easy', '12 کے اجزائے ضربی / عوامل میں کون سا عدد شامل ہے؟', ['3', '5', '7', '11'], 0, '3 × 4 = 12، لہٰذا 3 ایک عامل ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-04: Factorization', 'تجزی', 5, [
+        ['Easy', '12 کے عوامل میں کون سا عدد شامل ہے؟', ['3', '5', '7', '11'], 0, '3 × 4 = 12۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-05: Prime number, composite numbers identification', 'مفرد اور مرکب اعداد کی پہچان', 6, [
-        ['Easy', 'درج ذیل میں سے مفرد عدد (Prime Number) کون سا ہے؟', ['7', '4', '6', '9'], 0, '7 صرف 1 اور اپنے آپ پر تقسیم ہوتا ہے۔'],
-        ['Easy', 'درج ذیل میں سے مرکب عدد (Composite Number) کون سا ہے؟', ['9', '2', '3', '5'], 0, '9 کے 1 اور 9 کے علاوہ 3 بھی عامل ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-05: Prime number, composite numbers identification', 'مفرد اور مرکب اعداد', 5, [
+        ['Easy', 'درج ذیل میں سے مفرد عدد (Prime) کون سا ہے؟', ['7', '4', '6', '9'], 0, '7 مفرد عدد ہے۔']
       ]));
       q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-06: Identification values from graph', 'گراف سے اقدار کی پہچان', 5, [
-        ['Easy', 'بار گراف میں عمودی محور (Vertical Axis) پر دی گئی قدر کیا ظاہر کرتی ہے؟', ['مقدار یا تعداد', 'صرف رنگ', 'سوال', 'عنوان'], 0, 'گراف سے اعداد و شمار کی مقدار پڑھی جاتی ہے۔']
+        ['Easy', 'بار گراف سے کیا معلوم ہوتا ہے؟', ['مقدار یا تعداد', 'صرف رنگ', 'سوال', 'عنوان'], 0, 'گراف مقدار ظاہر کرتا ہے۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-07: Four digits addition with carry and subtraction from borrow', 'چار ہندسوں کی حاصل اور ادھار والی جمع و تفریق', 6, [
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-07: Four digits addition with carry and subtraction from borrow', 'چار ہندسوں کی جمع و تفریق', 5, [
         ['Medium', '2456 + 1378 کس کے برابر ہے؟', ['3834', '3724', '3824', '3934'], 0, '2456 + 1378 = 3834۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-08: Time', 'وقت (Time)', 5, [
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-08: Time', 'وقت', 5, [
         ['Easy', '1 گھنٹے میں کتنے منٹ ہوتے ہیں؟', ['60 منٹ', '30 منٹ', '100 منٹ', '24 منٹ'], 0, '1 گھنٹہ = 60 منٹ۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-09: Recognize number from words', 'الفاظ سے عدد کی پہچان', 6, [
-        ['Medium', '"Eighty-four thousand fifty-six" کو عدد میں کیسے لکھیں گے؟', ['84,056', '84,506', '80,456', '84,065'], 0, '84,056 درست عدد ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'math', 'urdu', 'G4-MAT-09: Recognize number from words', 'الفاظ سے عدد کی پہچان', 5, [
+        ['Medium', '"Eighty-four thousand fifty-six" کو عدد میں کیسے لکھیں گے؟', ['84,056', '84,506', '80,456', '84,065'], 0, '84,056 درست ہے۔']
       ]));
 
-      // Urdu Class 4th (7 SLOs)
-      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-01: فعل حال، فعل ماضی اور فعل مستقبل کے جملوں کی پہچان', 'فعل حال، ماضی اور مستقبل', 7, [
-        ['Easy', '"وہ کل بازار جائے گا" کس زمانے کا جملہ ہے؟', ['فعل مستقبل', 'فعل حال', 'فعل ماضی', 'کوئی نہیں'], 0, '"جائے گا" مستقبل کی علامت ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-01: فعل حال، فعل ماضی اور فعل مستقبل کے جملوں کی پہچان', 'فعل حال، ماضی اور مستقبل', 6, [
+        ['Easy', '"وہ کل بازار جائے گا" کس زمانے کا جملہ ہے؟', ['فعل مستقبل', 'فعل حال', 'فعل ماضی', 'کوئی نہیں'], 0, '"جائے گا" مستقبل ہے۔']
       ]));
       q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-02: اسم ضمیر کے فاعلی حالت کے جملوں کی پہچان', 'اسم ضمیر کی فاعلی حالت', 6, [
-        ['Medium', '"اس نے سبق یاد کیا" میں "اس نے" ضمیر کی کون سی حالت ہے؟', ['فاعلی حالت', 'مفعولی حالت', 'اضافی حالت', 'کوئی نہیں'], 0, '"اس نے" کام کرنے والے (فاعل) کو ظاہر کرتا ہے۔']
+        ['Medium', '"اس نے سبق یاد کیا" میں "اس نے" کون سی حالت ہے؟', ['فاعلی حالت', 'مفعولی حالت', 'اضافی حالت', 'کوئی نہیں'], 0, '"اس نے" فاعلی حالت ہے۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-03: الف بائی الفاظ کی پہچان', 'الف بائی ترتیب (Alphabetical Order)', 6, [
-        ['Easy', 'الف بائی ترتیب کے مطابق پہلے کون سا لفظ آئے گا؟', ['انار', 'ب بلی', 'ت تارا', 'ج جہاز'], 0, '"انار" (الف) سب سے پہلے آتا ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-03: الف بائی الفاظ کی پہچان', 'الف بائی ترتیب', 6, [
+        ['Easy', 'الف بائی ترتیب کے مطابق پہلے کون سا لفظ آئے گا؟', ['انار', 'بلی', 'تارا', 'جہاز'], 0, '"انار" پہلے آتا ہے۔']
       ]));
       q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-04: مذکر مؤنث جملوں کی پہچان', 'مذکر مؤنث جملے', 6, [
-        ['Easy', 'درج ذیل میں سے مؤنث جملہ کون سا ہے؟', ['لڑکی کھانا پکاتی ہے', 'لڑکا کھانا کھاتا ہے', 'گھوڑا دوڑتا ہے', 'بیل چلتا ہے'], 0, '"لڑکی" اور "پکاتی ہے" مؤنث ہیں۔']
+        ['Easy', 'مؤنث جملہ کون سا ہے؟', ['لڑکی کھانا پکاتی ہے', 'لڑکا کھانا کھاتا ہے', 'گھوڑا دوڑتا ہے', 'بیل چلتا ہے'], 0, '"لڑکی کھانا پکاتی ہے" مؤنث ہے۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-05: حروف جار کا استعمال', 'حروفِ جار کا استعمال', 7, [
-        ['Easy', 'جملے "کتاب میز پر رکھی ہے" میں حرفِ جار کون سا ہے؟', ['پر', 'کتاب', 'میز', 'ہے'], 0, '"پر" حرفِ جار ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-05: حروف جار کا استعمال', 'حروفِ جار کا استعمال', 6, [
+        ['Easy', '"کتاب میز پر رکھی ہے" میں حرفِ جار کون سا ہے؟', ['پر', 'کتاب', 'میز', 'ہے'], 0, '"پر" حرفِ جار ہے۔']
       ]));
       q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-06: زمانے کی پہچان', 'زمانوں کی پہچان', 6, [
-        ['Easy', '"بارش ہو رہی ہے" کس زمانے کو ظاہر کرتا ہے؟', ['زمانہ حال', 'زمانہ ماضی', 'زمانہ مستقبل', 'کوئی نہیں'], 0, '"ہو رہی ہے" موجودہ زمانہ ہے۔']
+        ['Easy', '"بارش ہو رہی ہے" کس زمانے کو ظاہر کرتا ہے؟', ['زمانہ حال', 'زمانہ ماضی', 'زمانہ مستقبل', 'کوئی نہیں'], 0, '"ہو رہی ہے" حال ہے۔']
       ]));
-      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-07: پیراگراف پڑھ کر مسئلہ کا حل بتانا (critical thinking)', 'پیراگراف پڑھ کر مسئلہ کا حل', 7, [
-        ['Medium', 'پیراگراف: "محلے میں پانی ضائع ہو رہا ہے اور نل کھلا ہے۔" مسئلہ کا حل کیا ہے؟', ['نل بند کرنا اور پانی بچانا', 'پانی بہنے دینا', 'خاموش رہنا', 'کچرا ڈالنا'], 0, 'نل بند کر کے پانی ضائع ہونے سے بچایا جا سکتا ہے۔']
+      q.push(...expandBank('جماعت چہارم', 'urdu', 'urdu', 'G4-URD-07: پیراگراف پڑھ کر مسئلہ کا حل بتانا', 'پیراگراف پڑھ کر مسئلہ کا حل', 5, [
+        ['Medium', 'پیراگراف: "نل کھلا ہونے سے پانی ضائع ہو رہا ہے۔" حل کیا ہے؟', ['نل بند کرنا', 'پانی بہانا', 'خاموش رہنا', 'کچرا ڈالنا'], 0, 'نل بند کر کے پانی بچایا جا سکتا ہے۔']
+      ]));
+
+      // Grade 4 Science & SST (Urdu + English mediums)
+      q.push(...expandBank('جماعت چہارم', 'science', 'urdu', 'PECTAA-SCI-G4-01: جانداروں کی درجہ بندی', 'جانداروں کی درجہ بندی', 8, [
+        ['Easy', 'ریڑھ کی ہڈی رکھنے والے جانور کیا کہلاتے ہیں؟', ['فقاریہ (Vertebrates)', 'غیر فقاریہ', 'پودے', 'پھپھوندی'], 0, 'ریڑھ کی ہڈی والے جانور فقاریہ ہیں۔']
+      ]));
+      q.push(...expandBank('جماعت چہارم', 'science', 'english', 'PECTAA-SCI-G4-01: Living Things', 'Characteristics of Living Things', 8, [
+        ['Easy', 'Animals with a backbone are called:', ['Vertebrates', 'Invertebrates', 'Plants', 'Fungi'], 0, 'Vertebrates have a backbone.']
+      ]));
+      q.push(...expandBank('جماعت چہارم', 'sst', 'urdu', 'PECTAA-SST-G4-01: شہریت و جغرافیہ', 'شہریت اور قدرتی وسائل', 8, [
+        ['Easy', 'قانون کا احترام کرنا اچھے شہری کی کیا ہے؟', ['ذمہ داری', 'بے پروائی', 'نقصان', 'غلطی'], 0, 'قوانین کی پابندی ذمہ داری ہے۔']
+      ]));
+      q.push(...expandBank('جماعت چہارم', 'sst', 'english', 'PECTAA-SST-G4-01: Civics & Geography', 'Citizenship & Natural Resources', 8, [
+        ['Easy', 'Water, forests, and soil are examples of:', ['Natural resources', 'Plastic toys', 'Games', 'None'], 0, 'These are natural resources.']
       ]));
 
       // =========================================================================
-      // GRADE 5 - EXACT SLOs REQUESTED (140 questions)
-      // English: 8 SLOs (50 q) | Math: 7 SLOs (45 q) | Urdu: 6 SLOs (45 q)
+      // GRADE 5 - EXACT SLOs + SCIENCE & SST (BOTH MEDIUMS)
       // =========================================================================
-      // English Class 5th (8 SLOs)
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-01: Irregular verb, irregular noun', 'Irregular verb & irregular noun', 7, [
-        ['Easy', 'What is the past tense (irregular verb) of "go"?', ['went', 'goed', 'goes', 'going'], 0, 'Go -> went -> gone is an irregular verb.'],
-        ['Easy', 'What is the plural (irregular noun) of "child"?', ['children', 'childs', 'childes', 'childrens'], 0, 'Child -> children is an irregular plural.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-01: Irregular verb, irregular noun', 'Irregular verb & noun', 6, [
+        ['Easy', 'What is the past tense of "go"?', ['went', 'goed', 'goes', 'going'], 0, 'Go -> went.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-02: Consonant sounds words', 'Consonant sounds words', 6, [
-        ['Easy', 'Which word starts with a consonant sound?', ['Table', 'Apple', 'Orange', 'Umbrella'], 0, 'Table starts with consonant /t/.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-02: Consonant sounds words', 'Consonant sounds', 5, [
+        ['Easy', 'Which word starts with a consonant sound?', ['Table', 'Apple', 'Orange', 'Umbrella'], 0, 'Table starts with /t/.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-03: Adverb of frequency', 'Adverb of frequency', 6, [
-        ['Easy', 'Which word is an adverb of frequency?', ['Always', 'Quickly', 'Here', 'Tomorrow'], 0, 'Always tells how often something happens.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-03: Adverb of frequency', 'Adverb of frequency', 5, [
+        ['Easy', 'Which word is an adverb of frequency?', ['Always', 'Quickly', 'Here', 'Tomorrow'], 0, 'Always shows frequency.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-04: Rhyming words', 'Rhyming words', 6, [
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-04: Rhyming words', 'Rhyming words', 5, [
         ['Easy', 'Which word rhymes with "night"?', ['Light', 'Day', 'Moon', 'Star'], 0, 'Night and light rhyme.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-05: Action words', 'Action words', 6, [
-        ['Easy', 'Identify the action word: "Birds fly in the sky."', ['fly', 'birds', 'sky', 'in'], 0, 'Fly shows an action.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-05: Action words', 'Action words', 5, [
+        ['Easy', 'Identify the action word: "Birds fly in the sky."', ['fly', 'birds', 'sky', 'in'], 0, 'Fly is an action word.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-06: Synonym & Antonym', 'Synonym & Antonym', 7, [
-        ['Easy', 'What is the antonym (opposite) of "hot"?', ['Cold', 'Warm', 'Sunny', 'Bright'], 0, 'Cold is opposite to hot.'],
-        ['Easy', 'What is a synonym of "fast"?', ['Quick', 'Slow', 'Late', 'Weak'], 0, 'Quick means fast.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-06: Synonym & Antonym', 'Synonym & Antonym', 5, [
+        ['Easy', 'What is the antonym of "hot"?', ['Cold', 'Warm', 'Sunny', 'Bright'], 0, 'Cold is opposite to hot.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-07: Homophone words', 'Homophone words', 6, [
-        ['Medium', 'Which pair is a homophone (same sound, different meaning)?', ['Sun / Son', 'Cat / Dog', 'Big / Small', 'Pen / Book'], 0, 'Sun and son sound alike but have different meanings.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-07: Homophone words', 'Homophone words', 5, [
+        ['Medium', 'Which pair is a homophone?', ['Sun / Son', 'Cat / Dog', 'Big / Small', 'Pen / Book'], 0, 'Sun and son are homophones.']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-08: Types of sentences (interrogative, affirmative, negative etc)', 'Types of sentences', 7, [
-        ['Easy', '"Do you like apples?" is a/an ___ sentence.', ['Interrogative', 'Negative', 'Exclamatory', 'Imperative'], 0, 'It asks a question.'],
-        ['Easy', '"I do not play football." is a ___ sentence.', ['Negative', 'Interrogative', 'Affirmative', 'Optative'], 0, 'It uses "do not" to express negation.']
+      q.push(...expandBank('جماعت پنجم', 'english', 'english', 'G5-ENG-08: Types of sentences', 'Types of sentences', 5, [
+        ['Easy', '"Do you like apples?" is a/an ___ sentence.', ['Interrogative', 'Negative', 'Affirmative', 'None'], 0, 'It asks a question.']
       ]));
 
-      // Math Class 5th (7 SLOs)
-      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-01: Conversion', 'اکائیوں کی تبدیلی (Conversion)', 7, [
-        ['Easy', '3 کلو میٹر (km) میں کتنے میٹر (m) ہوتے ہیں؟', ['3000 m', '300 m', '30 m', '30000 m'], 0, '1 km = 1000 m، تو 3 km = 3000 m۔']
+      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-01: Conversion', 'اکائیوں کی تبدیلی', 6, [
+        ['Easy', '3 کلو میٹر میں کتنے میٹر ہوتے ہیں؟', ['3000 m', '300 m', '30 m', '30000 m'], 0, '1 km = 1000 m۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-02: Fraction', 'کسر (Fraction)', 6, [
+      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-02: Fraction', 'کسر', 6, [
         ['Easy', '2/5 + 1/5 کس کے برابر ہے؟', ['3/5', '3/10', '2/10', '1/5'], 0, '2/5 + 1/5 = 3/5۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-03: Percentage', 'فیصد (Percentage)', 7, [
-        ['Easy', '50% کس کسر کے برابر ہے؟', ['1/2', '1/4', '3/4', '1/5'], 0, '50/100 = 1/2۔'],
-        ['Medium', '100 کا 25% کتنا ہوتا ہے؟', ['25', '50', '75', '10'], 0, '100 کا 25% = 25۔']
+      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-03: Percentage', 'فیصد', 6, [
+        ['Easy', '50% کس کسر کے برابر ہے؟', ['1/2', '1/4', '3/4', '1/5'], 0, '50% = 1/2۔']
       ]));
       q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-04: Multiplication two digits with two digits', 'دو ہندسوں کا دو ہندسوں سے ضرب', 6, [
         ['Medium', '14 × 12 کس کے برابر ہے؟', ['168', '158', '178', '148'], 0, '14 × 12 = 168۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-05: Simplification of fractions', 'کسور کو سادہ کرنا (Simplification)', 6, [
-        ['Medium', '6/9 کو سادہ ترین شکل میں لکھیں:', ['2/3', '3/2', '1/3', '4/9'], 0, 'دونوں کو 3 سے تقسیم کرنے پر 2/3 آتا ہے۔']
+      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-05: Simplification of fractions', 'کسور کو سادہ کرنا', 6, [
+        ['Medium', '6/9 کو سادہ ترین شکل میں لکھیں:', ['2/3', '3/2', '1/3', '4/9'], 0, '6/9 = 2/3۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-06: Decimal operation i.e multiplication, division', 'اعشاریہ کی ضرب و تقسیم', 7, [
+      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-06: Decimal operation i.e multiplication, division', 'اعشاریہ کی ضرب و تقسیم', 6, [
         ['Medium', '0.5 × 4 کس کے برابر ہے؟', ['2.0', '0.20', '20.0', '1.5'], 0, '0.5 × 4 = 2.0۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-07: Geometry', 'جیومیٹری (زاویے و اشکال)', 6, [
-        ['Easy', 'قائمہ زاویہ (Right Angle) کتنے درجے کا ہوتا ہے؟', ['90°', '45°', '180°', '60°'], 0, 'قائمہ زاویہ 90 ڈگری کا ہوتا ہے۔']
+      q.push(...expandBank('جماعت پنجم', 'math', 'urdu', 'G5-MAT-07: Geometry', 'جیومیٹری', 6, [
+        ['Easy', 'قائمہ زاویہ کتنے درجے کا ہوتا ہے؟', ['90°', '45°', '180°', '60°'], 0, 'قائمہ زاویہ 90° کا ہوتا ہے۔']
       ]));
 
-      // Urdu Class 5th (6 SLOs)
-      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-01: مترادف الفاظ', 'مترادف الفاظ', 8, [
-        ['Easy', '"خوش" کا مترادف لفظ کون سا ہے؟', ['مسرور', 'غمگین', 'اداس', 'ناراض'], 0, 'خوش اور مسرور ہم معنی / مترادف ہیں۔']
+      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-01: مترادف الفاظ', 'مترادف الفاظ', 7, [
+        ['Easy', '"خوش" کا مترادف لفظ کون سا ہے؟', ['مسرور', 'غمگین', 'اداس', 'ناراض'], 0, 'خوش اور مسرور مترادف ہیں۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-02: فعل، فاعل اور مفعول کی پہچان', 'فعل، فاعل اور مفعول', 8, [
-        ['Medium', 'جملے "استاد نے سبق پڑھایا" میں فعل کون سا لفظ ہے؟', ['پڑھایا', 'استاد', 'سبق', 'نے'], 0, '"پڑھایا" کام / فعل کو ظاہر کرتا ہے۔']
+      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-02: فعل، فاعل اور مفعول کی پہچان', 'فعل، فاعل اور مفعول', 7, [
+        ['Medium', '"استاد نے سبق پڑھایا" میں فعل کون سا ہے؟', ['پڑھایا', 'استاد', 'سبق', 'نے'], 0, '"پڑھایا" فعل ہے۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-03: اسم نکرہ، اسم معرفہ، اسم صفت کی پہچان', 'اسم نکرہ، معرفہ اور صفت', 8, [
-        ['Medium', '"نیک لڑکا" میں "نیک" کیا ہے؟', ['اسم صفت', 'اسم معرفہ', 'فعل', 'حرف'], 0, '"نیک" لڑکے کی اچھی خوبی/صفت ہے۔']
+      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-03: اسم نکرہ، اسم معرفہ، اسم صفت کی پہچان', 'اسم نکرہ، معرفہ اور صفت', 7, [
+        ['Medium', '"نیک لڑکا" میں "نیک" کیا ہے؟', ['اسم صفت', 'اسم معرفہ', 'فعل', 'حرف'], 0, '"نیک" صفت ہے۔']
       ]));
       q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-04: الفاظ معانی', 'الفاظ معانی', 7, [
-        ['Easy', '"وطن" کا معنی کیا ہے؟', ['ملک / جائے پیدائش', 'شہر', 'پہاڑ', 'دریا'], 0, 'وطن کا معنی اپنا ملک ہے۔']
+        ['Easy', '"وطن" کا معنی کیا ہے؟', ['ملک', 'شہر', 'پہاڑ', 'دریا'], 0, 'وطن کا معنی ملک ہے۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-05: پیراگراف پڑھ کر عنوان دینا', 'پیراگراف کا مناسب عنوان', 7, [
-        ['Medium', 'پیراگراف: "درخت آکسیجن دیتے ہیں، ماحول کو صاف رکھتے ہیں اور سایہ فراہم کرتے ہیں۔" مناسب عنوان کیا ہوگا؟', ['درختوں کی اہمیت', 'موسمِ سرما', 'سفر کی کہانی', 'کھیل کا میدان'], 0, 'پیراگراف درختوں کے فوائد پر ہے۔']
+      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-05: پیراگراف پڑھ کر عنوان دینا', 'پیراگراف کا عنوان', 7, [
+        ['Medium', 'پیراگراف درختوں کے فوائد پر ہو تو عنوان کیا ہوگا؟', ['درختوں کی اہمیت', 'موسمِ سرما', 'سفر کی کہانی', 'کھیل'], 0, 'درختوں کی اہمیت مناسب عنوان ہے۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-06: پیراگراف پڑھ کر سوال کا جواب دینا', 'پیراگراف فہم (سوالات کے جوابات)', 7, [
-        ['Easy', 'پیراگراف: "صبح سویرے اٹھنا صحت کے لیے مفید ہے۔" صبح سویرے اٹھنے کا کیا فائدہ ہے؟', ['صحت کے لیے مفید ہے', 'نقصان دہ ہے', 'وقت ضائع ہوتا ہے', 'کوئی نہیں'], 0, 'پیراگراف کے مطابق یہ صحت کے لیے مفید ہے۔']
+      q.push(...expandBank('جماعت پنجم', 'urdu', 'urdu', 'G5-URD-06: پیراگراف پڑھ کر سوال کا جواب دینا', 'پیراگراف فہم', 7, [
+        ['Easy', 'پیراگراف: "صبح سویرے اٹھنا صحت کے لیے مفید ہے۔" فائدہ کیا ہے؟', ['صحت کے لیے مفید ہے', 'نقصان دہ ہے', 'وقت کا ضیاع', 'کوئی نہیں'], 0, 'یہ صحت کے لیے مفید ہے۔']
       ]));
 
-      // Grade 4 & 5 Science & SST (to keep full primary bank at 500 questions)
-      q.push(...expandBank('جماعت چہارم', 'science', 'urdu', 'G4-SCI-01: جاندار اور مادہ', 'سائنس (جماعت چہارم)', 10, [
-        ['Easy', 'جانداروں کی بنیادی خاصیت کیا ہے؟', ['نمو پانا اور سانس لینا', 'پگھلنا', 'جمنا', 'زنگ لگنا'], 0, 'جاندار بڑھتے اور سانس لیتے ہیں۔']
-      ]));
-      q.push(...expandBank('جماعت چہارم', 'sst', 'urdu', 'G4-SST-01: شہریت اور جغرافیہ', 'معاشرتی علوم (جماعت چہارم)', 10, [
-        ['Easy', 'قدرتی وسائل کی مثال کون سی ہے؟', ['پانی، جنگلات اور معدنیات', 'پلاسٹک کھلونے', 'کچرا', 'دھواں'], 0, 'یہ قدرتی وسائل ہیں۔']
-      ]));
-      q.push(...expandBank('جماعت پنجم', 'science', 'urdu', 'G5-SCI-01: ماحولیاتی نظام اور قوت', 'سائنس (جماعت پنجم)', 10, [
+      // Grade 5 Science & SST (Urdu + English mediums)
+      q.push(...expandBank('جماعت پنجم', 'science', 'urdu', 'PECTAA-SCI-G5-01: ماحولیاتی نظام و قوت', 'ماحولیاتی نظام اور قوت', 8, [
         ['Easy', 'ماحولیاتی نظام میں سبز پودے کیا کہلاتے ہیں؟', ['پروڈیوسرز', 'کنزیومرز', 'ڈی کمپوزرز', 'شکاری'], 0, 'سبز پودے خوراک بناتے ہیں۔']
       ]));
-      q.push(...expandBank('جماعت پنجم', 'sst', 'urdu', 'G5-SST-01: جمہوریت اور معاشی شعور', 'معاشرتی علوم (جماعت پنجم)', 10, [
+      q.push(...expandBank('جماعت پنجم', 'science', 'english', 'PECTAA-SCI-G5-01: Ecosystems & Forces', 'Ecosystems & Forces', 8, [
+        ['Easy', 'Organisms that make their own food using sunlight are:', ['Producers', 'Consumers', 'Decomposers', 'None'], 0, 'Green plants are producers.']
+      ]));
+      q.push(...expandBank('جماعت پنجم', 'sst', 'urdu', 'PECTAA-SST-G5-01: جمہوریت و معاشیات', 'جمہوریت اور معاشی شعور', 8, [
         ['Easy', 'شہریوں کے نمائندوں کے انتخاب کا جمہوری طریقہ کیا ہے؟', ['ووٹ / انتخابات', 'قرعہ اندازی', 'زبردستی', 'کھیل'], 0, 'جمہوریت میں ووٹ کے ذریعے انتخاب ہوتا ہے۔']
+      ]));
+      q.push(...expandBank('جماعت پنجم', 'sst', 'english', 'PECTAA-SST-G5-01: Democracy & Economics', 'Democracy & Economics', 8, [
+        ['Easy', 'Money kept aside and not spent right away is called:', ['Savings', 'Loss', 'Waste', 'Debt'], 0, 'Saving helps prepare for future needs.']
       ]));
 
       return q.slice(0, 500);
@@ -864,9 +848,9 @@
     const INITIAL_QUESTIONS = build500Questions();
 
     let state = {
-      selectedClass: 'جماعت سوم',
-      selectedSubject: 'english',
-      selectedMedium: 'english',
+      selectedClass: 'جماعت چہارم',
+      selectedSubject: 'science',
+      selectedMedium: 'urdu',
       selectedSlo: 'ALL',
       testMode: 'practice',
       activeQuestions: [],

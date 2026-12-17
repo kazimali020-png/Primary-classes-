@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>اردو کا شجرہ | Urdu Ka Shajra — جماعت چہارم و پنجم (سائنس و معاشرتی علوم)</title>
+  <title>اردو کا شجرہ | Urdu Ka Shajra — جماعت چہارم و پنجم (مکمل 5 مضامین)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -43,7 +43,7 @@
       line-height: 1.65;
     }
 
-    .container { max-width: 1060px; margin: 0 auto; padding: 16px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 16px; }
 
     header {
       background: linear-gradient(135deg, var(--primary), var(--primary-light));
@@ -108,7 +108,7 @@
     .badge-danger { background: var(--danger-soft); color: var(--danger); }
 
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
 
     .choice-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 
@@ -124,7 +124,7 @@
     }
 
     .subject-card {
-      border: 1.5px solid var(--border); border-radius: 12px; padding: 16px;
+      border: 1.5px solid var(--border); border-radius: 12px; padding: 14px;
       background: #fafafa; cursor: pointer; transition: all 0.2s ease;
     }
 
@@ -222,7 +222,7 @@
           <div class="logo-box">UKS</div>
           <div>
             <div class="brand-title">اردو کا شجرہ (Urdu Ka Shajra)</div>
-            <div class="brand-tagline">پیکٹا (PECTAA) سلیبس — جماعت چہارم و پنجم (سائنس، معاشرتی علوم، اردو، انگریزی، ریاضی)</div>
+            <div class="brand-tagline">پیکٹا (PECTAA) سلیبس — جماعت چہارم و پنجم (اردو، انگریزی، ریاضی، سائنس، معاشرتی علوم)</div>
           </div>
         </div>
         <div>
@@ -243,7 +243,7 @@
       <div class="card">
         <div class="section-title">ٹیسٹ سیٹ اپ — پیکٹا ایس ایل اوز (PECTAA SLOs)</div>
         <p style="color: var(--muted); font-size: 0.93rem; margin-bottom: 14px;">
-          جماعت چہارم اور پنجم کے لیے سائنس اور معاشرتی علوم سمیت دیگر مضامین کے SLOs پر مبنی انٹرایکٹو پریکٹس اور موک ٹیسٹ۔
+          جماعت چہارم اور پنجم کے تمام 5 مضامین کے SLOs پر مبنی انٹرایکٹو پریکٹس اور موک ٹیسٹ۔
         </p>
 
         <div class="grid-2" style="margin-bottom: 14px;">
@@ -276,7 +276,7 @@
 
         <div style="margin-bottom: 14px;">
           <label><strong>مضمون منتخب کریں:</strong></label>
-          <div class="grid-4" id="subjectCards" style="margin-top: 8px;"></div>
+          <div class="grid-5" id="subjectCards" style="margin-top: 8px;"></div>
         </div>
 
         <div style="margin-bottom: 16px;">
@@ -379,7 +379,7 @@
     <section id="view-student" class="hidden">
       <div class="card">
         <div class="section-title">طالب علم ڈیش بورڈ (Student Dashboard)</div>
-        <div class="grid-4" id="studentStatsCards" style="margin-bottom: 16px;"></div>
+        <div class="grid-5" id="studentStatsCards" style="margin-bottom: 16px;"></div>
         <div class="section-title">سابقہ ٹیسٹوں کی تاریخ</div>
         <div style="overflow-x:auto;">
           <table>
@@ -429,7 +429,7 @@
           </div>
           <div class="grid-2" style="margin-top:8px;">
             <input type="text" id="admTopic" placeholder="موضوع / باب" />
-            <input type="text" id="admSlo" placeholder="پیکٹا SLO کوڈ (مثلاً: PECTAA-SCI-G4-01)" />
+            <input type="text" id="admSlo" placeholder="پیکٹا SLO کوڈ (مثلاً: PECTAA-ENG-G4-01)" />
           </div>
           <input type="text" id="admQuestion" placeholder="سوال کا متن..." style="margin-top:8px;" />
           <div class="grid-2" style="margin-top:8px;">
@@ -452,7 +452,7 @@
 
         <div class="card">
           <div class="section-title">CSV Bulk Import / بیک اپ</div>
-          <textarea id="csvImportArea" rows="3" placeholder="جماعت چہارم,science,urdu,مادہ کی حالتیں,PECTAA-SCI-G4-01,Easy,سوال؟,A,B,C,D,0,وضاحت"></textarea>
+          <textarea id="csvImportArea" rows="3" placeholder="جماعت چہارم,english,english,Adjectives,PECTAA-ENG-G4-01,Easy,Question?,A,B,C,D,0,Explanation"></textarea>
           <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
             <button class="btn btn-accent btn-sm" onclick="importCsvMcqs()">CSV امپورٹ کریں</button>
             <button class="btn btn-outline btn-sm" onclick="exportBackupJson()">JSON بیک اپ</button>
@@ -463,24 +463,24 @@
     </section>
 
     <footer class="disclaimer">
-      <strong>اردو کا شجرہ (Urdu Ka Shajra)</strong> — پیکٹا (PECTAA) پرائمری سلیبس (سائنس، معاشرتی علوم، اردو، انگریزی، ریاضی) پر مبنی تعلیمی پریکٹس پلیٹ فارم۔
+      <strong>اردو کا شجرہ (Urdu Ka Shajra)</strong> — پیکٹا (PECTAA) پرائمری سلیبس (اردو، انگریزی، ریاضی، سائنس، معاشرتی علوم)۔
     </footer>
   </div>
 
   <script>
     const STORAGE_KEYS = {
-      QUESTIONS: 'uks_pectaa_sci_sst_v3',
-      RESULTS: 'uks_pectaa_results_v3',
-      WRONG: 'uks_pectaa_wrong_v3'
+      QUESTIONS: 'uks_pectaa_all5_questions_v4',
+      RESULTS: 'uks_pectaa_all5_results_v4',
+      WRONG: 'uks_pectaa_all5_wrong_v4'
     };
 
     const CLASSES = ['جماعت چہارم', 'جماعت پنجم'];
-    // "واقفیت عامہ" replaced with "سائنس" and "معاشرتی علوم" per PECTAA curriculum
     const SUBJECTS = [
-      { id: 'science', ur: 'سائنس', en: 'General Science', desc: 'جانداروں کے خصائص، مادہ، توانائی، قوت اور ماحول (PECTAA SLOs)' },
-      { id: 'sst', ur: 'معاشرتی علوم', en: 'Social Studies', desc: 'شہریت، جغرافیہ، قدرتی وسائل، تاریخ اور معاشی شعور (PECTAA SLOs)' },
       { id: 'urdu', ur: 'اردو', en: 'Urdu', desc: 'اسم کی اقسام، محاورات، رموزِ اوقاف اور فعل' },
-      { id: 'math', ur: 'ریاضی', en: 'Mathematics', desc: 'کسر، تقسیم، اعشاریہ اور محیط' }
+      { id: 'english', ur: 'انگریزی', en: 'English', desc: 'Adjectives, Tenses, Adverbs & Degrees' },
+      { id: 'math', ur: 'ریاضی', en: 'Mathematics', desc: 'کسر، تقسیم، اعشاریہ اور محیط' },
+      { id: 'science', ur: 'سائنس', en: 'General Science', desc: 'جاندار، مادہ، ماحولیاتی نظام، قوت اور توانائی' },
+      { id: 'sst', ur: 'معاشرتی علوم', en: 'Social Studies', desc: 'شہریت، جغرافیہ، جمہوریت اور معاشی شعور' }
     ];
 
     function mk(cls, sub, med, topic, slo, rows) {
@@ -492,212 +492,184 @@
     }
 
     const INITIAL_QUESTIONS = [
-      // ================== GRADE 4 - SCIENCE (URDU MEDIUM) - PECTAA SLOs ==================
-      ...mk('جماعت چہارم', 'science', 'urdu', 'جانداروں کی درجہ بندی و خصائص', 'PECTAA-SCI-G4-01', [
-        ['Easy', 'ریڑھ کی ہڈی رکھنے والے جانور کیا کہلاتے ہیں؟', ['فقاریہ (Vertebrates)', 'غیر فقاریہ (Invertebrates)', 'پودے', 'پھپھوندی'], 0, 'ریڑھ کی ہڈی والے جانوروں کو فقاریہ کہتے ہیں۔'],
-        ['Easy', 'کون سا جانور غیر فقاریہ (بغیر ریڑھ کی ہڈی) ہے؟', ['گائے', 'تتلی', 'مرغی', 'مچھلی'], 1, 'تتلی میں ریڑھ کی ہڈی نہیں ہوتی۔'],
-        ['Easy', 'مچھلی پانی میں سانس لینے کے لیے کس عضو کا استعمال کرتی ہے؟', ['پھیپھڑے', 'گلپھڑے (Gills)', 'جلد', 'ناک'], 1, 'مچھلی گلپھڑوں سے پانی میں حل شدہ آکسیجن لیتی ہے۔'],
-        ['Medium', 'پرندوں کے جسم کا کون سا حصہ انہیں اڑنے میں مدد دیتا ہے؟', ['پر اور کھوکھلی ہڈیاں', 'دم اور دانت', 'گلپھڑے', 'پہیے'], 0, 'پر اور ہلکی/کھوکھلی ہڈیاں پرندوں کو اڑنے میں مدد دیتی ہیں۔'],
-        ['Easy', 'جانداروں کی وہ خصوصیت کیا ہے جس سے وہ نئے جاندار پیدا کرتے ہیں؟', ['تولیدِ نسل', 'پگھلنا', 'جمنا', 'زنگ لگنا'], 0, 'تولیدِ نسل جانداروں کی بنیادی خاصیت ہے۔'],
-        ['Medium', 'پودے اور جانور دونوں میں مشترک خاصیت کون سی ہے؟', ['نمو پانا اور سانس لینا', 'خود خوراک بنانا', 'چل پھر سکنا', 'پتھر بننا'], 0, 'پودے اور جانور دونوں بڑھتے اور سانس لیتے ہیں۔'],
-        ['Easy', 'رینگنے والے جانور (Reptiles) کی جلد عام طور پر کیسی ہوتی ہے؟', ['خشک اور چھلکوں والی', 'گیلی اور چپچپی', 'پروں والی', 'اون والی'], 0, 'چھپکلی اور مگرمچھ کی جلد خشک اور چھلکوں والی ہوتی ہے۔'],
-        ['Medium', 'دودھ پلانے والے جانور (Mammals) اپنے بچوں کو کس چیز سے غذا دیتے ہیں؟', ['دودھ', 'پتے', 'کیڑے', 'پانی'], 0, 'پستانیہ جانور اپنے بچوں کو دودھ پلاتے ہیں۔'],
-        ['Easy', 'پودے اپنی خوراک کس عمل سے تیار کرتے ہیں؟', ['ضیائی تالیف (Photosynthesis)', 'تبخیر', 'انجماد', 'تجزیہ'], 0, 'پودے سورج کی روشنی، پانی اور کاربن ڈائی آکسائیڈ سے خوراک بناتے ہیں۔'],
-        ['Medium', 'مینڈک پانی اور خشکی دونوں پر رہ سکتا ہے، یہ کس گروہ سے ہے؟', ['برمائیہ (Amphibians)', 'پرندے', 'مچھلیاں', 'حشرات'], 0, 'برمائیہ جانور خشکی اور پانی دونوں میں زندہ رہ سکتے ہیں۔']
+      // ================== GRADE 4 - URDU ==================
+      ...mk('جماعت چہارم', 'urdu', 'urdu', 'اسم کی اقسام', 'PECTAA-URD-G4-01', [
+        ['Easy', 'وہ اسم جو کسی خاص شخص، جگہ یا چیز کے نام کو ظاہر کرے؟', ['اسم نکرہ', 'اسم معرفہ', 'فعل', 'حرف'], 1, 'خاص نام کو اسم معرفہ کہتے ہیں۔'],
+        ['Easy', 'وہ اسم جو کسی عام شخص، جگہ یا چیز کے لیے بولا جائے؟', ['اسم نکرہ', 'اسم معرفہ', 'ضمیر', 'صفت'], 0, 'عام نام کو اسم نکرہ کہتے ہیں۔'],
+        ['Easy', 'درج ذیل میں سے کون سا لفظ اسم معرفہ ہے؟', ['شہر', 'دریا', 'لاہور', 'پہاڑ'], 2, 'لاہور ایک خاص شہر کا نام ہے۔'],
+        ['Easy', 'درج ذیل میں سے کون سا لفظ اسم نکرہ ہے؟', ['قائداعظم', 'کتاب', 'قرآن پاک', 'مینارِ پاکستان'], 1, 'کتاب ایک عام چیز کا نام ہے۔'],
+        ['Medium', '"دریائے سندھ" گرامر کی رو سے کیا ہے؟', ['اسم معرفہ', 'اسم نکرہ', 'فعل', 'متضاد'], 0, 'دریائے سندھ ایک خاص دریا کا نام ہے۔'],
+        ['Medium', '"علامہ اقبال" کس قسم کا اسم ہے؟', ['اسم نکرہ', 'اسم معرفہ', 'فعل', 'حرف'], 1, 'یہ ایک خاص شخصیت کا نام ہے۔'],
+        ['Easy', 'درج ذیل میں سے خاص جگہ کا نام منتخب کریں:', ['اسکول', 'بادشاہی مسجد', 'بازار', 'باغ'], 1, 'بادشاہی مسجد ایک مخصوص جگہ ہے۔'],
+        ['Medium', 'جملے "علی نے ایک سیب کھایا" میں اسم معرفہ کون سا ہے؟', ['علی', 'سیب', 'کھایا', 'نے'], 0, 'علی ایک خاص شخص کا نام ہے۔'],
+        ['Easy', '"لڑکا" کون سا اسم ہے؟', ['اسم نکرہ', 'اسم معرفہ', 'فعل', 'حرف'], 0, 'لڑکا ایک عام نام ہے اس لیے اسم نکرہ ہے۔'],
+        ['Medium', 'کون سا جوڑا صرف اسم معرفہ پر مشتمل ہے؟', ['پاکستان، کراچی', 'ملک، شہر', 'پھول، پتا', 'لڑکا، لڑکی'], 0, 'پاکستان اور کراچی دونوں خاص نام ہیں۔']
       ]),
-      ...mk('جماعت چہارم', 'science', 'urdu', 'مادہ اور اس کی حالتیں', 'PECTAA-SCI-G4-02', [
-        ['Easy', 'ہر وہ چیز جو جگہ گھیرے اور وزن رکھے کہلاتی ہے:', ['مادہ (Matter)', 'توانائی', 'روشنی', 'آواز'], 0, 'مادہ وزن اور حجم رکھتا ہے۔'],
-        ['Easy', 'ٹھوس حالت کی خاصیت کیا ہے؟', ['مقرر شکل اور مقرر حجم', 'بے ترتیب شکل', 'ہوا میں اڑنا', 'پگھل کر غائب ہونا'], 0, 'ٹھوس کی شکل اور حجم مقرر ہوتے ہیں۔'],
-        ['Medium', 'مایع حالت کی خاصیت کون سی ہے؟', ['مقرر حجم مگر برتن کی شکل اختیار کرنا', 'مقرر شکل اور حجم', 'کوئی حجم نہیں', 'صرف سرد ہونا'], 1, 'مایع کا حجم مقرر ہوتا ہے مگر شکل برتن جیسی ہوتی ہے۔'],
-        ['Easy', 'برف کا پانی میں بدلنا کیا کہلاتا ہے؟', ['پگھلنا (Melting)', 'جمنے کا عمل', 'بخارات بننا', 'تکثیف'], 0, 'ٹھوس کا مایع میں بدلنا پگھلنا کہلاتا ہے۔'],
-        ['Medium', 'پانی کو ابالنے پر بھاپ بننے کا عمل کیا کہلاتا ہے؟', ['تبخیر (Evaporation)', 'انجماد', 'پگھلنا', 'کثافت'], 0, 'مایع کا گیس میں بدلنا تبخیر ہے۔'],
-        ['Medium', 'ٹھنڈے گلاس کے باہر پانی کے قطروں کا آنا کس عمل کی مثال ہے؟', ['تکثیف (Condensation)', 'پگھلنا', 'جلنا', 'زنگ لگنا'], 0, 'ہوا میں موجود آبی بخارات ٹھنڈی سطح پر لگ کر قطرے بناتے ہیں۔'],
-        ['Easy', 'پانی کو فریزر میں رکھنے سے وہ برف بنتا ہے، یہ عمل ہے:', ['انجماد (Freezing)', 'تبخیر', 'تکثیف', 'تحلیل'], 0, 'مایع کا ٹھوس میں بدلنا انجماد ہے۔'],
-        ['Medium', 'گیس حالت کی درست پہچان کیا ہے؟', ['نہ مقرر شکل نہ مقرر حجم', 'مقرر شکل و حجم', 'ہمیشہ ٹھنڈی', 'ہمیشہ سرخ'], 0, 'گیس پورے دستیاب حجم کو گھیر لیتی ہے۔'],
-        ['Easy', 'درج ذیل میں سے کون سی چیز مادہ نہیں ہے؟', ['روشنی', 'پتھر', 'پانی', 'ہوا'], 0, 'روشنی توانائی کی ایک قسم ہے، مادہ نہیں۔'],
-        ['Medium', 'چینی کو پانی میں گھولنے سے کیا بنتا ہے؟', ['محلول (Solution)', 'ٹھوس پتھر', 'گیس', 'برف'], 0, 'چینی پانی میں یکساں حل ہو کر محلول بناتی ہے۔']
+      ...mk('جماعت چہارم', 'urdu', 'english', 'Urdu Grammar (معرفہ و نکرہ)', 'PECTAA-URD-G4-01', [
+        ['Easy', 'What is a proper noun (اسم معرفہ) called in Urdu?', ['اسم معرفہ', 'اسم نکرہ', 'فعل', 'حرف'], 0, 'اسم معرفہ refers to a specific person, place, or thing.'],
+        ['Easy', 'Which of the following is an example of اسم معرفہ?', ['لاہور (Lahore)', 'شہر (City)', 'کتاب (Book)', 'لڑکا (Boy)'], 0, 'Lahore is a specific city name.'],
+        ['Easy', 'What is a common noun called in Urdu?', ['اسم نکرہ', 'اسم معرفہ', 'فعل', 'ضمیر'], 0, 'اسم نکرہ is used for general names.'],
+        ['Medium', 'Choose the common noun (اسم نکرہ):', ['دریا (River)', 'دریائے راوی', 'پاکستان', 'قرآن پاک'], 0, 'دریا is a general name for rivers.'],
+        ['Easy', '"قائداعظم" is an example of:', ['اسم معرفہ', 'اسم نکرہ', 'فعل', 'حرف'], 0, 'It is a specific title/name.']
       ]),
 
-      // ================== GRADE 4 - SCIENCE (ENGLISH MEDIUM) - PECTAA SLOs ==================
-      ...mk('جماعت چہارم', 'science', 'english', 'Characteristics & Classification of Living Things', 'PECTAA-SCI-G4-01', [
-        ['Easy', 'Animals with a backbone are called:', ['Vertebrates', 'Invertebrates', 'Plants', 'Fungi'], 0, 'Vertebrates have a backbone (vertebral column).'],
-        ['Easy', 'Which animal is an invertebrate?', ['Earthworm', 'Cow', 'Eagle', 'Frog'], 0, 'An earthworm does not have a backbone.'],
-        ['Easy', 'Fish breathe underwater using:', ['Gills', 'Lungs', 'Skin', 'Nose'], 0, 'Gills extract dissolved oxygen from water.'],
-        ['Medium', 'Which group of animals has feathers and lays eggs?', ['Birds', 'Fish', 'Mammals', 'Amphibians'], 0, 'Birds have feathers and wings.'],
-        ['Easy', 'The process by which living things produce young ones is:', ['Reproduction', 'Melting', 'Evaporation', 'Shadow'], 0, 'Reproduction ensures continuity of species.'],
-        ['Medium', 'Amphibians can live:', ['Both in water and on land', 'Only in deserts', 'Only in air', 'Inside rocks'], 0, 'Frogs and toads are amphibians.'],
-        ['Easy', 'Green plants make their own food through:', ['Photosynthesis', 'Respiration', 'Freezing', 'Condensation'], 0, 'Leaves use sunlight, water, and carbon dioxide to make food.'],
-        ['Medium', 'Reptiles usually have:', ['Dry scaly skin', 'Feathers', 'Gills for life', 'Fur on all parts'], 0, 'Snakes and lizards are reptiles with scaly skin.'],
-        ['Easy', 'Which is a common feature of all living things?', ['Growth', 'Rusting', 'Melting', 'Floating'], 0, 'All living organisms grow over time.'],
-        ['Medium', 'Mammals feed their young with:', ['Milk', 'Nectar', 'Soil', 'Sand'], 0, 'Mammals produce milk for their babies.']
+      // ================== GRADE 4 - ENGLISH ==================
+      ...mk('جماعت چہارم', 'english', 'english', 'Adjectives', 'PECTAA-ENG-G4-01', [
+        ['Easy', 'Identify the adjective: "Sana bought a red bag."', ['Sana', 'bought', 'red', 'bag'], 2, 'Red describes the color of the bag.'],
+        ['Easy', 'Which word is an adjective?', ['run', 'happy', 'boy', 'table'], 1, 'Happy describes a state/feeling.'],
+        ['Easy', 'Find the adjective: "The elephant is very big."', ['elephant', 'is', 'big', 'the'], 2, 'Big describes the size.'],
+        ['Medium', 'Choose the adjective in: "It is a cold morning."', ['It', 'cold', 'morning', 'is'], 1, 'Cold describes the morning.'],
+        ['Easy', 'Which word describes taste?', ['sweet', 'chair', 'sing', 'fast'], 0, 'Sweet is an adjective of taste.'],
+        ['Medium', 'Pick the adjective: "He is an honest boy."', ['He', 'is', 'honest', 'boy'], 2, 'Honest describes the quality.'],
+        ['Easy', 'Which of these is a color adjective?', ['blue', 'jump', 'pen', 'on'], 0, 'Blue describes color.'],
+        ['Medium', 'Find the adjective: "She wore a clean shirt."', ['She', 'wore', 'clean', 'shirt'], 2, 'Clean describes the shirt.'],
+        ['Easy', 'Choose the opposite adjective of "hot":', ['cold', 'big', 'tall', 'soft'], 0, 'Cold is the opposite of hot.'],
+        ['Medium', 'Identify the adjective: "The tall tree gave shade."', ['tall', 'tree', 'gave', 'shade'], 0, 'Tall describes the tree’s height.']
+      ]),
+      ...mk('جماعت چہارم', 'english', 'urdu', 'Adjectives (صفت)', 'PECTAA-ENG-G4-01', [
+        ['Easy', 'جملے "It is a cold morning." میں Adjective کون سا لفظ ہے؟', ['It', 'cold', 'morning', 'is'], 1, 'cold صبح کی کیفیت بیان کر رہا ہے۔'],
+        ['Easy', 'درج ذیل میں سے کون سا لفظ Adjective (صفت) ہے؟', ['red', 'boy', 'run', 'table'], 0, 'red رنگ کو ظاہر کرتا ہے اس لیے Adjective ہے۔'],
+        ['Easy', '"Sana bought a new bag." میں Adjective کون سا ہے؟', ['Sana', 'bought', 'new', 'bag'], 2, 'new بیگ کی خاصیت ہے۔'],
+        ['Medium', '"He is an honest boy." میں honest کا کیا مطلب ہے؟', ['ایماندار', 'چالاک', 'لمبا', 'سست'], 0, 'honest ایک مثبت صفت ہے۔'],
+        ['Easy', 'لفظ "big" کی ضد (Opposite Adjective) کیا ہے؟', ['small', 'tall', 'hot', 'fast'], 0, 'big کا متضاد small ہے۔']
+      ]),
+
+      // ================== GRADE 4 - MATH ==================
+      ...mk('جماعت چہارم', 'math', 'urdu', 'کسر (Fractions)', 'PECTAA-MAT-G4-01', [
+        ['Easy', 'ایک روٹی کے 4 برابر حصے کیے جائیں اور 1 حصہ کھا لیا جائے تو باقی کسر کیا ہوگی؟', ['1/4', '3/4', '2/4', '4/4'], 1, '4 میں سے 3 حصے باقی ہیں۔'],
+        ['Easy', 'نصف (آدھا) کو کسر میں کیسے لکھتے ہیں؟', ['1/2', '1/3', '1/4', '2/3'], 0, 'دو میں سے ایک حصہ آدھا کہلاتا ہے۔'],
+        ['Easy', 'کسر 3/5 میں شمار کنندہ (Numerator) کون سا ہے؟', ['3', '5', '8', '2'], 0, 'اوپر والا عدد شمار کنندہ ہوتا ہے۔'],
+        ['Easy', 'کسر 4/7 میں مخرج (Denominator) کون سا ہے؟', ['4', '7', '11', '3'], 1, 'نیچے والا عدد مخرج ہوتا ہے۔'],
+        ['Medium', '1/4 + 2/4 کا جواب کیا ہے؟', ['3/4', '3/8', '2/4', '1/4'], 0, 'یکساں مخرج ہونے پر شمار کنندہ جمع ہوتے ہیں۔'],
+        ['Medium', '5/6 - 2/6 کس کے برابر ہے؟', ['3/6', '3/12', '7/6', '2/6'], 0, '5 - 2 = 3، لہٰذا جواب 3/6 ہے۔'],
+        ['Easy', 'ایک چوتھائی کو کسر میں کیا لکھیں گے؟', ['1/4', '1/2', '1/3', '3/4'], 0, '4 برابر حصوں میں سے 1 حصہ۔'],
+        ['Medium', 'کسر 2/4 کی سادہ ترین شکل کیا ہے؟', ['1/2', '1/4', '2/2', '1/3'], 0, 'دونوں کو 2 سے تقسیم کرنے پر 1/2 آتا ہے۔'],
+        ['Easy', 'کون سی کسر بڑی ہے: 1/2 یا 1/4؟', ['1/2', '1/4', 'برابر ہیں', 'معلوم نہیں'], 0, 'آدھا، چوتھائی سے بڑا ہوتا ہے۔'],
+        ['Medium', 'اگر کسی چیز کے 8 برابر حصے ہوں اور 5 رنگدار ہوں تو کسر کیا ہوگی؟', ['5/8', '3/8', '8/5', '5/3'], 0, 'رنگدار حصے 5 اور کل 8 ہیں۔']
+      ]),
+      ...mk('جماعت چہارم', 'math', 'english', 'Division', 'PECTAA-MAT-G4-02', [
+        ['Easy', 'What is 72 ÷ 8?', ['7', '8', '9', '6'], 2, '8 × 9 = 72.'],
+        ['Easy', 'What is 45 ÷ 5?', ['8', '9', '10', '7'], 1, '5 × 9 = 45.'],
+        ['Easy', 'What is 36 ÷ 6?', ['5', '6', '7', '8'], 1, '6 × 6 = 36.'],
+        ['Easy', 'What is 24 ÷ 4?', ['4', '5', '6', '8'], 2, '4 × 6 = 24.'],
+        ['Medium', 'What is 81 ÷ 9?', ['8', '9', '10', '7'], 1, '9 × 9 = 81.'],
+        ['Easy', 'What is 100 ÷ 10?', ['5', '10', '20', '100'], 1, '10 × 10 = 100.'],
+        ['Medium', 'If 28 candies are shared equally among 4 kids, each gets:', ['6', '7', '8', '5'], 1, '28 ÷ 4 = 7.'],
+        ['Medium', 'What is 63 ÷ 7?', ['7', '8', '9', '6'], 2, '7 × 9 = 63.'],
+        ['Easy', 'What is 15 ÷ 3?', ['3', '4', '5', '6'], 2, '3 × 5 = 15.'],
+        ['Medium', 'What is 56 ÷ 8?', ['6', '7', '8', '9'], 1, '8 × 7 = 56.']
+      ]),
+
+      // ================== GRADE 4 - SCIENCE ==================
+      ...mk('جماعت چہارم', 'science', 'urdu', 'جانداروں کی درجہ بندی و خصائص', 'PECTAA-SCI-G4-01', [
+        ['Easy', 'ریڑھ کی ہڈی رکھنے والے جانور کیا کہلاتے ہیں؟', ['فقاریہ (Vertebrates)', 'غیر فقاریہ', 'پودے', 'پھپھوندی'], 0, 'ریڑھ کی ہڈی والے جانوروں کو فقاریہ کہتے ہیں۔'],
+        ['Easy', 'کون سا جانور غیر فقاریہ (بغیر ریڑھ کی ہڈی) ہے؟', ['گائے', 'تتلی', 'مرغی', 'مچھلی'], 1, 'تتلی میں ریڑھ کی ہڈی نہیں ہوتی۔'],
+        ['Easy', 'مچھلی پانی میں سانس لینے کے لیے کس عضو کا استعمال کرتی ہے؟', ['پھیپھڑے', 'گلپھڑے (Gills)', 'جلد', 'ناک'], 1, 'مچھلی گلپھڑوں سے آکسیجن لیتی ہے۔'],
+        ['Medium', 'پرندوں کے جسم کا کون سا حصہ انہیں اڑنے میں مدد دیتا ہے؟', ['پر اور کھوکھلی ہڈیاں', 'دم اور دانت', 'گلپھڑے', 'پہیے'], 0, 'پر اور ہلکی ہڈیاں اڑنے میں مدد دیتی ہیں۔'],
+        ['Easy', 'پودے اپنی خوراک کس عمل سے تیار کرتے ہیں؟', ['ضیائی تالیف (Photosynthesis)', 'تبخیر', 'انجماد', 'تجزیہ'], 0, 'پودے سورج کی روشنی سے خوراک بناتے ہیں۔']
       ]),
       ...mk('جماعت چہارم', 'science', 'english', 'Matter and Changes of State', 'PECTAA-SCI-G4-02', [
         ['Easy', 'Anything that has mass and takes up space is called:', ['Matter', 'Sound', 'Light', 'Shadow'], 0, 'Matter occupies space and has mass.'],
         ['Easy', 'Solids have:', ['A fixed shape and fixed volume', 'No fixed volume', 'No mass', 'Gas bubbles'], 0, 'Solids keep their shape and volume.'],
-        ['Medium', 'Liquids take the shape of their:', ['Container', 'Sun', 'Shadow', 'Air'], 0, 'Liquids flow and take the container’s shape.'],
         ['Easy', 'Ice changing into water is called:', ['Melting', 'Freezing', 'Condensation', 'Boiling'], 0, 'Solid to liquid is melting.'],
         ['Medium', 'Water changing into water vapor (gas) is called:', ['Evaporation', 'Freezing', 'Melting', 'Sorting'], 0, 'Liquid turning into gas is evaporation.'],
-        ['Medium', 'Water vapor cooling down into liquid droplets is:', ['Condensation', 'Melting', 'Boiling', 'Stretching'], 0, 'Gas cooling to liquid is condensation.'],
-        ['Easy', 'Water freezing into ice happens when temperature:', ['Drops sufficiently', 'Increases to boiling', 'Stays at light speed', 'Disappears'], 0, 'Cooling water to its freezing point forms ice.'],
-        ['Medium', 'Gases have:', ['No fixed shape and no fixed volume', 'Fixed shape only', 'Hard surface', 'Fixed volume only'], 0, 'Gases spread to fill their space.'],
-        ['Easy', 'Which of these is NOT matter?', ['Heat', 'Book', 'Milk', 'Air'], 0, 'Heat is a form of energy, not matter.'],
-        ['Medium', 'Salt dissolving in water forms a:', ['Solution', 'Solid block', 'Pure gas', 'Rock'], 0, 'Salt mixes evenly in water to form a solution.']
+        ['Medium', 'Water vapor cooling down into liquid droplets is:', ['Condensation', 'Melting', 'Boiling', 'Stretching'], 0, 'Gas cooling to liquid is condensation.']
       ]),
 
-      // ================== GRADE 4 - SOCIAL STUDIES (URDU MEDIUM) - PECTAA SLOs ==================
+      // ================== GRADE 4 - SOCIAL STUDIES ==================
       ...mk('جماعت چہارم', 'sst', 'urdu', 'شہریت، حقوق اور ذمہ داریاں', 'PECTAA-SST-G4-01', [
-        ['Easy', 'اپنے علاقے یا ملک میں قانون کا احترام کرنا ایک اچھے شہری کی کیا ہے؟', ['ذمہ داری', 'بے پروائی', 'نقصان', 'غلطی'], 0, 'قوانین کی پابندی ہر شہری کی بنیادی ذمہ داری ہے۔'],
+        ['Easy', 'اپنے ملک میں قانون کا احترام کرنا ایک اچھے شہری کی کیا ہے؟', ['ذمہ داری', 'بے پروائی', 'نقصان', 'غلطی'], 0, 'قوانین کی پابندی ہر شہری کی بنیادی ذمہ داری ہے۔'],
         ['Easy', 'اسکول یا محلے میں دوسروں کے حقوق کا خیال رکھنا کیا سکھاتا ہے؟', ['باہمی احترام اور ہم آہنگی', 'لڑائی جھگڑا', 'تنہائی', 'بدنظمی'], 0, 'حقوق اور فرائض کا توازن معاشرے کو پرامن رکھتا ہے۔'],
-        ['Medium', 'سرکاری املاک (جیسے اسکول، پارک، بسیں) کی حفاظت کس کی ذمہ داری ہے؟', ['ہر شہری کی', 'صرف چوکیدار کی', 'صرف بچوں کی', 'کسی کی نہیں'], 0, 'عوامی سہولیات سب کے فائدے کے لیے ہوتی ہیں، ان کی حفاظت سب پر لازم ہے۔'],
-        ['Easy', 'مختلف مذاہب اور ثقافتوں کے لوگوں کے ساتھ کیسا سلوک کرنا چاہیے؟', ['احترام اور رواداری کا', 'نفرت کا', 'امتیاز کا', 'بے رخی کا'], 0, 'معاشرے میں رواداری اور احترام سے اتحاد پیدا ہوتا ہے۔'],
-        ['Medium', 'اگر محلے میں صفائی کا مسئلہ ہو تو شہریوں کو کیا کرنا چاہیے؟', ['مل کر صفائی اور متعلقہ ادارے کو آگاہ کرنا', 'کچرا سڑک پر پھینکنا', 'خاموش رہنا', 'پانی بہانا'], 0, 'مسائل کے حل کے لیے مثبت اور ذمہ دارانہ اقدام کرنا چاہیے۔'],
-        ['Easy', 'ہر بچے کا بنیادی حق کیا ہے؟', ['تعلیم اور محفوظ ماحول', 'مشقت کرنا', 'تعلیم سے محرومی', 'خطرناک کام'], 0, 'تعلیم اور تحفظ بچوں کے بنیادی حقوق میں شامل ہیں۔'],
-        ['Medium', 'قطار میں اپنی باری کا انتظار کرنا کس خوبی کو ظاہر کرتا ہے؟', ['صبر اور نظم و ضبط', 'جلد بازی', 'بے صبری', 'لاپروائی'], 0, 'نظم و ضبط معاشرتی آداب کا حصہ ہے۔'],
-        ['Easy', 'کسی کی رائے سننا اور احترام سے جواب دینا کیا کہلاتا ہے؟', ['مکالمہ اور رواداری', 'ضد', 'تکبر', 'خاموشی'], 0, 'دوسروں کی بات سننا اچھی شہریت کی نشانی ہے۔'],
-        ['Medium', 'کلاس روم یا اسکول کے قواعد بنانے کا مقصد کیا ہوتا ہے؟', ['سیکھنے کا منظم اور محفوظ ماحول', 'پریشانی پیدا کرنا', 'کھیل روکنا', 'وقت ضائع کرنا'], 0, 'قواعد سے نظم و نسق قائم رہتا ہے۔'],
-        ['Easy', 'بڑوں کی مدد کرنا اور چھوٹوں پر شفقت کرنا کیا ہے؟', ['اخلاقی اور معاشرتی قدر', 'نقصان دہ عمل', 'بے فائدہ کام', 'کمزوری'], 0, 'یہ اچھی معاشرتی اقدار ہیں۔']
+        ['Medium', 'سرکاری املاک کی حفاظت کس کی ذمہ داری ہے؟', ['ہر شہری کی', 'صرف چوکیدار کی', 'صرف بچوں کی', 'کسی کی نہیں'], 0, 'عوامی سہولیات سب کے فائدے کے لیے ہوتی ہیں۔'],
+        ['Easy', 'ہر بچے کا بنیادی حق کیا ہے؟', ['تعلیم اور محفوظ ماحول', 'مشقت کرنا', 'تعلیم سے محرومی', 'خطرناک کام'], 0, 'تعلیم اور تحفظ بچوں کے بنیادی حقوق ہیں۔'],
+        ['Medium', 'قطار میں اپنی باری کا انتظار کرنا کس خوبی کو ظاہر کرتا ہے؟', ['صبر اور نظم و ضبط', 'جلد بازی', 'بے صبری', 'لاپروائی'], 0, 'نظم و ضبط معاشرتی آداب کا حصہ ہے۔']
       ]),
-      ...mk('جماعت چہارم', 'sst', 'urdu', 'جغرافیہ، قدرتی وسائل اور ماحول', 'PECTAA-SST-G4-02', [
-        ['Easy', 'زمین، پانی، جنگلات اور معدنیات کیا کہلاتے ہیں؟', ['قدرتی وسائل', 'مصنوعی کھلونے', 'پلاسٹک', 'کچرا'], 0, 'یہ قدرت کی عطا کردہ نعمتیں قدرتی وسائل ہیں۔'],
-        ['Easy', 'نقشے میں شمال، جنوب، مشرق اور مغرب کیا کہلاتی ہیں؟', ['سمتیں (Directions)', 'رنگ', 'اعداد', 'عمارتیں'], 0, 'سمتوں کی مدد سے نقشے پر مقامات معلوم کیے جاتے ہیں۔'],
-        ['Medium', 'درختوں کی کٹائی بڑھنے سے ماحول پر کیا اثر پڑتا ہے؟', ['آلودگی اور درجہ حرارت میں اضافہ', 'ہوا زیادہ صاف ہونا', 'بارش کا باقاعدہ ہونا', 'مٹی کا محفوظ رہنا'], 0, 'درخت کم ہونے سے ماحولیاتی توازن بگڑتا ہے۔'],
-        ['Easy', 'پہاڑ، میدان، وادی اور صحرا کس سے متعلق ہیں؟', ['قدرتی خدوخال (Landforms)', 'کمپیوٹر', 'گھڑی', 'کتاب'], 0, 'یہ زمین کی قدرتی ساخت اور خدوخال ہیں۔'],
-        ['Medium', 'پانی کو آلودگی سے بچانے کے لیے کیا کرنا چاہیے؟', ['نالیوں اور نہروں میں زہریلا کچرا نہ ڈالنا', 'کچرا پانی میں پھینکنا', 'پانی ضائع کرنا', 'درخت کاٹنا'], 0, 'صاف پانی زندگی اور زراعت کے لیے ضروری ہے۔'],
-        ['Easy', 'پنجاب کے زیادہ تر علاقے کس جغرافیائی خطے میں آتے ہیں؟', ['زرعی میدانی علاقے', 'برفانی چوٹیاں', 'سمندری جزیرے', 'آتش فشاں'], 0, 'پنجاب زرخیز میدانی اور دریائی علاقے کے لیے جانا جاتا ہے۔'],
-        ['Medium', 'موسمیاتی تبدیلی اور گرمی کی لہر سے بچاؤ کے لیے کیا مفید ہے؟', ['شجرکاری اور توانائی کی بچت', 'دھواں بڑھانا', 'پلاسٹک جلانا', 'پانی بہانا'], 0, 'درخت لگانا ماحول کو ٹھنڈا اور محفوظ رکھتا ہے۔'],
-        ['Easy', 'نقشے پر مختلف علامات اور رنگ کس لیے استعمال ہوتے ہیں؟', ['معلومات کو آسانی سے سمجھنے کے لیے', 'سجاوٹ کے لیے', 'کھیل کے لیے', 'گنتی کے لیے'], 0, 'نقشے کی کلید (Key/Legend) علامات کی وضاحت کرتی ہے۔'],
-        ['Medium', 'اگر کسی علاقے میں سیلاب آئے تو سب سے پہلے کیا کرنا چاہیے؟', ['محفوظ بلند مقام پر منتقل ہونا', 'پانی میں تیرنا', 'بجلی کے تار چھونا', 'افواہیں پھیلانا'], 0, 'ہنگامی صورتحال میں حفاظت اولین ترجیح ہے۔'],
-        ['Easy', 'قدرتی وسائل کا دانشمندی سے استعمال کیا کہلاتا ہے؟', ['تحفظ (Conservation)', 'ضیاع', 'آلودگی', 'تباہی'], 0, 'وسائل کو آئندہ نسلوں کے لیے بچانا تحفظ ہے۔']
-      ]),
-
-      // ================== GRADE 4 - SOCIAL STUDIES (ENGLISH MEDIUM) - PECTAA SLOs ==================
-      ...mk('جماعت چہارم', 'sst', 'english', 'Civics, Citizenship & Community', 'PECTAA-SST-G4-01', [
-        ['Easy', 'Following community rules and respecting others is a duty of a:', ['Good citizen', 'Stranger only', 'No one', 'Machine'], 0, 'Citizenship involves both rights and responsibilities.'],
-        ['Easy', 'Taking care of school furniture and parks shows:', ['Civic responsibility', 'Carelessness', 'Waste', 'Anger'], 0, 'Public property belongs to the community.'],
-        ['Medium', 'Respecting people from different backgrounds promotes:', ['Social harmony', 'Conflict', 'Fear', 'Division'], 0, 'Respect for diversity builds peaceful communities.'],
-        ['Easy', 'Waiting your turn in a line demonstrates:', ['Patience and discipline', 'Rushing', 'Noise', 'Unfairness'], 0, 'Discipline helps everyone get a fair turn.'],
-        ['Medium', 'If a neighborhood has litter problems, students can:', ['Organize clean-up & inform elders/authorities', 'Throw more trash', 'Break benches', 'Ignore safety'], 0, 'Active citizens help solve local issues constructively.'],
-        ['Easy', 'Access to education and safe living conditions are:', ['Basic rights', 'Harmful habits', 'Optional toys', 'Errors'], 0, 'Children have rights to learn and stay safe.'],
-        ['Medium', 'Listening carefully to another person’s viewpoint shows:', ['Respect and tolerance', 'Impoliteness', 'Stubbornness', 'Forgetfulness'], 0, 'Healthy dialogue requires listening respectfully.'],
-        ['Easy', 'Helping an elderly neighbor carry groceries is an act of:', ['Kindness and cooperation', 'Harm', 'Waste', 'Neglect'], 0, 'Helping others strengthens community bonds.'],
-        ['Medium', 'Rules in a classroom help maintain:', ['Order and fair learning time', 'Confusion', 'Noise', 'Delays'], 0, 'Clear rules support learning for everyone.'],
-        ['Easy', 'Protecting public parks helps keep the city:', ['Clean and healthy', 'Polluted', 'Dark', 'Unsafe'], 0, 'Parks provide green spaces for community well-being.']
-      ]),
-      ...mk('جماعت چہارم', 'sst', 'english', 'Geography, Natural Resources & Environment', 'PECTAA-SST-G4-02', [
+      ...mk('جماعت چہارم', 'sst', 'english', 'Geography & Natural Resources', 'PECTAA-SST-G4-02', [
         ['Easy', 'Water, forests, soil, and minerals are examples of:', ['Natural resources', 'Plastic toys', 'Video games', 'Cartoons'], 0, 'Natural resources come from nature.'],
-        ['Easy', 'North, South, East, and West are the four:', ['Cardinal directions', 'Seasons', 'Metals', 'Languages'], 0, 'Directions help us read maps and navigate.'],
+        ['Easy', 'North, South, East, and West are the four:', ['Cardinal directions', 'Seasons', 'Metals', 'Languages'], 0, 'Directions help us read maps.'],
         ['Medium', 'Cutting down too many trees can cause:', ['More pollution and higher heat', 'Cleaner air always', 'More forests', 'Less waste'], 0, 'Trees help clean air and moderate temperature.'],
-        ['Easy', 'Mountains, plains, valleys, and deserts are:', ['Landforms', 'Machines', 'Books', 'Clocks'], 0, 'Landforms are natural features of Earth’s surface.'],
-        ['Medium', 'To keep rivers and canals clean, we should:', ['Avoid dumping waste into water', 'Throw garbage in water', 'Waste clean water', 'Cut riverbanks'], 0, 'Preventing water pollution protects health and crops.'],
-        ['Easy', 'A map key (legend) helps us understand:', ['Symbols and colors on a map', 'TV schedules', 'Math tables', 'Recipes'], 0, 'The legend explains what symbols represent.'],
-        ['Medium', 'Saving water and electricity at home is called:', ['Resource conservation', 'Pollution', 'Flooding', 'Mining'], 0, 'Conserving resources saves money and nature.'],
-        ['Easy', 'Flat, fertile land suitable for farming is called a:', ['Plain', 'Peak', 'Glacier', 'Crater'], 0, 'Plains are widely used for agriculture and settlement.'],
-        ['Medium', 'During heavy rain or flood warning, families should:', ['Move to a safe higher place', 'Play near fast water', 'Touch exposed wires', 'Ignore warnings'], 0, 'Safety comes first during extreme weather.'],
-        ['Easy', 'Planting trees around homes and schools helps:', ['Cool the surroundings and give shade', 'Increase trash', 'Block roads', 'Harm soil'], 0, 'Trees improve local climate and air quality.']
+        ['Easy', 'A map key (legend) helps us understand:', ['Symbols and colors on a map', 'TV schedules', 'Math tables', 'Recipes'], 0, 'The legend explains map symbols.'],
+        ['Medium', 'Saving water and electricity at home is called:', ['Resource conservation', 'Pollution', 'Flooding', 'Mining'], 0, 'Conserving resources protects nature.']
       ]),
 
-      // ================== GRADE 5 - SCIENCE (URDU MEDIUM) - PECTAA SLOs ==================
+      // ================== GRADE 5 - URDU ==================
+      ...mk('جماعت پنجم', 'urdu', 'urdu', 'رموزِ اوقاف', 'PECTAA-URD-G5-01', [
+        ['Easy', 'سوالیہ جملے کے آخر میں کون سی علامت لگائی جاتی ہے؟', ['ختمہ (۔)', 'سوالیہ نشان (؟)', 'سکتہ (،)', 'رابطہ (:)'], 1, 'سوال کے آخر میں (؟) آتا ہے۔'],
+        ['Easy', 'عام جملہ مکمل ہونے پر کون سی علامت آتی ہے؟', ['ختمہ (۔)', 'سوالیہ (؟)', 'فجائیہ (!)', 'سکتہ (،)'], 0, 'بیانیہ جملے کے آخر میں ختمہ لگتا ہے۔'],
+        ['Medium', 'مختصر ٹھہراؤ کے لیے کون سی علامت استعمال ہوتی ہے؟', ['سکتہ (،)', 'ختمہ (۔)', 'سوالیہ (؟)', 'واوین ("")'], 0, 'سکتہ مختصر وقفے کے لیے آتا ہے۔'],
+        ['Medium', 'حیرت یا خوشی کے اظہار کے لیے کون سی علامت لگائی جاتی ہے؟', ['فجائیہ / ندائیہ (!)', 'ختمہ (۔)', 'سکتہ (،)', 'رابطہ (:)'], 0, 'مثلاً: واہ! ہم جیت گئے۔'],
+        ['Easy', '"تمہارا نام کیا ہے" کے آخر میں کیا لگے گا؟', ['؟', '۔', '!', '،'], 0, 'یہ ایک سوالیہ جملہ ہے۔']
+      ]),
+      ...mk('جماعت پنجم', 'urdu', 'english', 'Urdu Tenses (زمانے)', 'PECTAA-URD-G5-02', [
+        ['Easy', 'What is "فعل ماضی" in English?', ['Past Tense', 'Present Tense', 'Future Tense', 'Imperative'], 0, 'فعل ماضی refers to past time.'],
+        ['Easy', 'What is "فعل حال" in English?', ['Present Tense', 'Past Tense', 'Future Tense', 'Noun'], 0, 'فعل حال refers to present time.'],
+        ['Easy', 'What is "فعل مستقبل" in English?', ['Future Tense', 'Past Tense', 'Present Tense', 'Adjective'], 0, 'فعل مستقبل refers to future time.'],
+        ['Medium', '"احمد لاہور جائے گا" is which tense?', ['فعل مستقبل (Future)', 'فعل ماضی', 'فعل حال', 'فعل امر'], 0, '"جائے گا" indicates future.'],
+        ['Medium', '"سارا نے کتاب پڑھی" is which tense?', ['فعل ماضی (Past)', 'فعل حال', 'فعل مستقبل', 'فعل نہیں'], 0, '"پڑھی" indicates a completed past action.']
+      ]),
+
+      // ================== GRADE 5 - ENGLISH ==================
+      ...mk('جماعت پنجم', 'english', 'english', 'Adverbs & Degrees', 'PECTAA-ENG-G5-01', [
+        ['Easy', 'Which word is an adverb in "He spoke politely"?', ['He', 'spoke', 'politely', 'none'], 2, 'Politely tells how he spoke.'],
+        ['Easy', 'Find the adverb: "The tortoise walked slowly."', ['tortoise', 'walked', 'slowly', 'The'], 2, 'Slowly describes the verb walked.'],
+        ['Easy', 'What is the comparative degree of "tall"?', ['tallest', 'taller', 'more tall', 'tall'], 1, 'Tall -> taller -> tallest.'],
+        ['Medium', 'Ali is ___ than Ahmad.', ['tall', 'taller', 'tallest', 'very tall'], 1, 'Than takes the comparative degree.'],
+        ['Medium', 'Mount Everest is the ___ mountain in the world.', ['high', 'higher', 'highest', 'more high'], 2, 'The + superlative degree.']
+      ]),
+      ...mk('جماعت پنجم', 'english', 'urdu', 'Adverbs (متعلق فعل)', 'PECTAA-ENG-G5-01', [
+        ['Easy', 'جملے "The tortoise walked slowly." میں Adverb کون سا ہے؟', ['tortoise', 'walked', 'slowly', 'The'], 2, 'slowly فعل کی وضاحت کرتا ہے۔'],
+        ['Easy', 'لفظ "tall" کی Comparative degree کیا ہے؟', ['taller', 'tallest', 'tall', 'more tall'], 0, 'دو چیزوں کے موازنے کے لیے taller آتا ہے۔'],
+        ['Easy', 'جملے "She sings sweetly." میں Adverb کیا ہے؟', ['She', 'sings', 'sweetly', 'none'], 2, 'sweetly گانے کا انداز بتاتا ہے۔'],
+        ['Medium', 'خالی جگہ پُر کریں: "Good, better, ___"', ['best', 'goodest', 'betterest', 'more good'], 0, 'Good کی تیسری شکل best ہے۔'],
+        ['Easy', '"He spoke politely." میں politely کیا ہے؟', ['Adverb', 'Noun', 'Pronoun', 'Article'], 0, 'politely بات کرنے کے انداز کو ظاہر کرتا ہے۔']
+      ]),
+
+      // ================== GRADE 5 - MATH ==================
+      ...mk('جماعت پنجم', 'math', 'urdu', 'محیط (Perimeter)', 'PECTAA-MAT-G5-01', [
+        ['Easy', 'ایک مربع کے ایک ضلع کی لمبائی 4 cm ہو تو اس کا محیط ہوگا:', ['8 cm', '12 cm', '16 cm', '20 cm'], 2, 'مربع کا محیط = 4 × ضلع۔'],
+        ['Easy', 'ایک مربع کا ضلع 5 cm ہے، محیط معلوم کریں:', ['10 cm', '15 cm', '20 cm', '25 cm'], 2, '4 × 5 = 20 cm۔'],
+        ['Medium', 'مستطیل کی لمبائی 6 cm اور چوڑائی 4 cm ہو تو محیط ہوگا:', ['10 cm', '20 cm', '24 cm', '12 cm'], 1, '2 × (6 + 4) = 20 cm۔'],
+        ['Easy', 'مثلث کے اضلاع 3، 4 اور 5 سینٹی میٹر ہیں، محیط کیا ہے؟', ['10 cm', '12 cm', '15 cm', '60 cm'], 1, '3 + 4 + 5 = 12 cm۔'],
+        ['Medium', 'ایک مربع کا محیط 36 cm ہے، ایک ضلع کی لمبائی کیا ہوگی؟', ['6 cm', '9 cm', '12 cm', '18 cm'], 1, '36 ÷ 4 = 9 cm۔']
+      ]),
+      ...mk('جماعت پنجم', 'math', 'english', 'Decimals', 'PECTAA-MAT-G5-02', [
+        ['Easy', 'What is 1.25 + 0.75?', ['1.90', '2.00', '2.10', '1.85'], 1, '1.25 + 0.75 = 2.00.'],
+        ['Easy', 'What is 0.5 as a fraction?', ['1/2', '1/5', '1/4', '5/100'], 0, '0.5 = 5/10 = 1/2.'],
+        ['Easy', 'What is 2.5 + 1.5?', ['3.0', '4.0', '3.5', '4.5'], 1, '2.5 + 1.5 = 4.0.'],
+        ['Medium', 'What is 5.0 - 2.3?', ['2.7', '3.3', '2.3', '3.7'], 0, '5.0 - 2.3 = 2.7.'],
+        ['Easy', 'Which decimal is larger: 0.7 or 0.4?', ['0.7', '0.4', 'Equal', 'None'], 0, '7 tenths is greater than 4 tenths.']
+      ]),
+
+      // ================== GRADE 5 - SCIENCE ==================
       ...mk('جماعت پنجم', 'science', 'urdu', 'ماحولیاتی نظام اور جانداروں کا انحصار', 'PECTAA-SCI-G5-01', [
-        ['Easy', 'ماحولیاتی نظام (Ecosystem) میں خوراک بنانے والے جاندار کیا کہلاتے ہیں؟', ['پروڈیوسرز (Producers)', 'کنزیومرز (Consumers)', 'ڈی کمپوزرز (Decomposers)', 'شکاری'], 0, 'سبز پودے سورج کی روشنی سے خوراک بناتے ہیں اس لیے پروڈیوسرز ہیں۔'],
-        ['Easy', 'وہ جاندار جو اپنی خوراک خود نہیں بنا سکتے اور دوسروں کو کھاتے ہیں کہلاتے ہیں:', ['کنزیومرز (Consumers)', 'پروڈیوسرز', 'پودے', 'ہوا'], 0, 'جانور اور انسان کنزیومرز ہیں۔'],
-        ['Medium', 'مردہ جانداروں اور پودوں کو گلا سڑا کر مٹی میں ملانے والے جاندار کہلاتے ہیں:', ['ڈی کمپوزرز (Decomposers)', 'پروڈیوسرز', 'شکاری', 'پہاڑ'], 0, 'بیکٹیریا اور فنجائی (پھپھوندی) ڈی کمپوزرز ہیں۔'],
-        ['Easy', 'خوراک کی زنجیر (Food Chain) عام طور پر کس سے شروع ہوتی ہے؟', ['سبز پودے (پروڈیوسر)', 'شیر', 'عقاب', 'سانپ'], 0, 'توانائی کا بنیادی داخلہ سبز پودوں کے ذریعے ہوتا ہے۔'],
-        ['Medium', 'گھاس -> ٹڈا -> مینڈک میں ٹڈا کیا ہے؟', ['پرائمری کنزیومر (سبزی خور)', 'پروڈیوسر', 'ڈی کمپوزر', 'سورج'], 0, 'ٹڈا پودے/گھاس کھاتا ہے اس لیے کنزیومر ہے۔'],
-        ['Medium', 'اگر کسی جنگل سے تمام پودے ختم ہو جائیں تو کیا ہوگا؟', ['سبزی خور جانوروں کی خوراک ختم ہو جائے گی', 'جانور زیادہ ہو جائیں گے', 'کوئی فرق نہیں پڑے گا', 'آکسیجن بڑھے گی'], 0, 'پودے خوراک اور آکسیجن کی بنیاد ہیں۔'],
-        ['Easy', 'صرف پودے کھانے والے جانور کہلاتے ہیں:', ['علف خور (Herbivores)', 'لحم خور (Carnivores)', 'ہمہ خور (Omnivores)', 'ڈی کمپوزر'], 0, 'گائے اور بکری علف خور ہیں۔'],
-        ['Easy', 'صرف گوشت کھانے والے جانور کہلاتے ہیں:', ['لحم خور (Carnivores)', 'علف خور', 'ہمہ خور', 'پروڈیوسر'], 0, 'شیر اور بھیڑیا لحم خور ہیں۔'],
-        ['Medium', 'پودے اور جانور دونوں کھانے والے جانور کہلاتے ہیں:', ['ہمہ خور (Omnivores)', 'علف خور', 'لحم خور', 'معدنیات'], 0, 'انسان اور ریچھ ہمہ خور میں آتے ہیں۔'],
-        ['Hard', 'ماحولیاتی توازن برقرار رکھنے کے لیے کس چیز کی ضرورت ہے؟', ['پروڈیوسرز، کنزیومرز اور ڈی کمپوزرز کا توازن', 'صرف شکاری جانور', 'کچرے کے ڈھیر', 'درختوں کی کٹائی'], 0, 'ماحولیاتی نظام کے تمام اجزا ایک دوسرے سے جڑے ہیں۔']
-      ]),
-      ...mk('جماعت پنجم', 'science', 'urdu', 'قوت، سادہ مشینیں اور توانائی', 'PECTAA-SCI-G5-05', [
-        ['Easy', 'کسی جسم کو حرکت دینے یا روکنے یا شکل بدلنے والی چیز کہلاتی ہے:', ['قوت (Force)', 'رنگ', 'سایہ', 'آواز'], 0, 'دھکیلنا یا کھینچنا قوت کہلاتا ہے۔'],
-        ['Easy', 'زمین ہر چیز کو اپنی طرف کھینچتی ہے، اس قوت کو کہتے ہیں:', ['کششِ ثقل (Gravity)', 'رگڑ', 'مقناطیس', 'برق'], 0, 'کششِ ثقل اجسام کو زمین کی طرف کھینچتی ہے۔'],
-        ['Medium', 'دو سطحوں کے آپس میں رگڑ کھانے سے پیدا ہونے والی مزاحمت کہلاتی ہے:', ['رگڑ (Friction)', 'کششِ ثقل', 'روشنی', 'مقناطیس'], 0, 'رگڑ حرکت کو سست کرتی یا روکتی ہے۔'],
-        ['Easy', 'بھاری بوجھ اٹھانے یا کام آسان کرنے کے لیے استعمال ہونے والے اوزار کہلاتے ہیں:', ['سادہ مشینیں (Simple Machines)', 'راکٹ', 'سیٹلائٹ', 'ٹیلی ویژن'], 0, 'لیور، گھڑی (Pulley) اور مائل سطح سادہ مشینیں ہیں۔'],
-        ['Medium', 'سی سا (See-saw) اور قینچی کس سادہ مشین کی مثال ہیں؟', ['لیور (Lever)', 'پہیے کے بغیر باکس', 'پانی', 'مٹی'], 0, 'لیور ایک محوری نقطے (Fulcrum) کے گرد گھومتا ہے۔'],
-        ['Easy', 'کام کرنے کی صلاحیت کو کیا کہتے ہیں؟', ['توانائی (Energy)', 'مادہ', 'برتن', 'پتھر'], 0, 'توانائی سے کام ممکن ہوتا ہے۔'],
-        ['Medium', 'سورج سے حاصل ہونے والی توانائی کہلاتی ہے:', ['شمسی توانائی (Solar Energy)', 'صوتی توانائی', 'مقناطیسی توانائی', 'میکانی توانائی'], 0, 'سورج کی روشنی اور حرارت شمسی توانائی ہے۔'],
-        ['Easy', 'کھردری سطح پر رگڑ ہموار سطح کے مقابلے میں کیسی ہوتی ہے؟', ['زیادہ', 'کم', 'صفر', 'غائب'], 0, 'کھردری سطح زیادہ رگڑ پیدا کرتی ہے۔'],
-        ['Medium', 'مقناطیس لوہے کی بنی چیزوں کو کیا کرتا ہے؟', ['کشش (کھینچتا ہے)', 'پگھلاتا ہے', 'جلاتا ہے', 'روشنی دیتا ہے'], 0, 'مقناطیسی قوت لوہے کو اپنی طرف کھینچتی ہے۔'],
-        ['Easy', 'پکھے یا بلب کو چلانے کے لیے کون سی توانائی استعمال ہوتی ہے؟', ['برقی توانائی (Electrical Energy)', 'برف', 'ریت', 'دھواں'], 0, 'بجلی (برقی توانائی) سے آلات چلتے ہیں۔']
-      ]),
-
-      // ================== GRADE 5 - SCIENCE (ENGLISH MEDIUM) - PECTAA SLOs ==================
-      ...mk('جماعت پنجم', 'science', 'english', 'Ecosystems & Food Chains', 'PECTAA-SCI-G5-01', [
-        ['Easy', 'Organisms that make their own food using sunlight are called:', ['Producers', 'Consumers', 'Decomposers', 'Predators'], 0, 'Green plants are producers in an ecosystem.'],
-        ['Easy', 'Animals that eat plants or other animals are called:', ['Consumers', 'Producers', 'Minerals', 'Clouds'], 0, 'Consumers depend on other organisms for food.'],
-        ['Medium', 'Organisms that break down dead matter and recycle nutrients are:', ['Decomposers', 'Producers', 'Herbivores', 'Planets'], 0, 'Fungi and certain bacteria act as decomposers.'],
-        ['Easy', 'A food chain usually starts with a:', ['Producer (green plant)', 'Lion', 'Hawk', 'Snake'], 0, 'Energy enters most ecosystems through producers.'],
-        ['Medium', 'In "Grass -> Rabbit -> Fox", the rabbit is a:', ['Consumer', 'Producer', 'Decomposer', 'Sunlight'], 0, 'The rabbit eats grass, so it is a consumer.'],
-        ['Easy', 'Animals that eat only plants are called:', ['Herbivores', 'Carnivores', 'Omnivores', 'Decomposers'], 0, 'Rabbits, cows, and goats are herbivores.'],
-        ['Easy', 'Animals that eat only other animals are called:', ['Carnivores', 'Herbivores', 'Omnivores', 'Producers'], 0, 'Lions and eagles are carnivores.'],
-        ['Medium', 'Organisms that eat both plants and animals are:', ['Omnivores', 'Herbivores', 'Carnivores', 'Rocks'], 0, 'Humans and bears are omnivores.'],
-        ['Medium', 'If producers in a habitat decrease sharply, consumers will:', ['Face food shortage', 'Get unlimited food', 'Become plants', 'Stop breathing'], 0, 'Fewer plants mean less food for consumers.'],
-        ['Hard', 'A healthy ecosystem maintains a balance among:', ['Producers, consumers, and decomposers', 'Only rocks and sand', 'Only predators', 'Noise and smoke'], 0, 'All roles keep the ecosystem balanced.']
+        ['Easy', 'ماحولیاتی نظام میں خوراک بنانے والے جاندار کیا کہلاتے ہیں؟', ['پروڈیوسرز (Producers)', 'کنزیومرز', 'ڈی کمپوزرز', 'شکاری'], 0, 'سبز پودے پروڈیوسرز ہیں۔'],
+        ['Easy', 'خوراک کی زنجیر عام طور پر کس سے شروع ہوتی ہے؟', ['سبز پودے', 'شیر', 'عقاب', 'سانپ'], 0, 'توانائی سبز پودوں سے داخل ہوتی ہے۔'],
+        ['Medium', 'مردہ جانداروں کو مٹی میں ملانے والے جاندار کہلاتے ہیں:', ['ڈی کمپوزرز', 'پروڈیوسرز', 'شکاری', 'پہاڑ'], 0, 'بیکٹیریا اور فنجائی ڈی کمپوزرز ہیں۔'],
+        ['Easy', 'صرف پودے کھانے والے جانور کہلاتے ہیں:', ['علف خور (Herbivores)', 'لحم خور', 'ہمہ خور', 'ڈی کمپوزر'], 0, 'گائے اور بکری علف خور ہیں۔'],
+        ['Easy', 'صرف گوشت کھانے والے جانور کہلاتے ہیں:', ['لحم خور (Carnivores)', 'علف خور', 'ہمہ خور', 'پروڈیوسر'], 0, 'شیر اور بھیڑیا لحم خور ہیں۔']
       ]),
       ...mk('جماعت پنجم', 'science', 'english', 'Forces, Simple Machines & Energy', 'PECTAA-SCI-G5-05', [
         ['Easy', 'A push or pull that can move, stop, or change an object is a:', ['Force', 'Shadow', 'Color', 'Echo'], 0, 'Force is a push or pull.'],
-        ['Easy', 'The force that pulls objects toward the Earth is:', ['Gravity', 'Friction', 'Magnetism', 'Sound'], 0, 'Gravity keeps objects on the ground.'],
-        ['Medium', 'The force that opposes motion between two touching surfaces is:', ['Friction', 'Gravity', 'Light', 'Heat'], 0, 'Friction slows down sliding or rolling objects.'],
-        ['Easy', 'Tools that make work easier with fewer parts are called:', ['Simple machines', 'Computers', 'Satellites', 'Bridges'], 0, 'Levers, pulleys, and inclined planes are simple machines.'],
-        ['Medium', 'A seesaw and scissors work on the principle of a:', ['Lever', 'Battery', 'Thermometer', 'Compass'], 0, 'A lever pivots around a point called a fulcrum.'],
-        ['Easy', 'The ability to do work is called:', ['Energy', 'Matter', 'Volume', 'Mass'], 0, 'Energy enables work and motion.'],
-        ['Medium', 'Energy obtained from the Sun is called:', ['Solar energy', 'Sound energy', 'Magnetic energy', 'Nuclear waste'], 0, 'Solar energy provides light and heat.'],
-        ['Easy', 'Rough surfaces create ___ friction than smooth surfaces.', ['more', 'less', 'zero', 'no'], 0, 'Rough surfaces have greater friction.'],
-        ['Medium', 'A magnet attracts objects made of:', ['Iron', 'Plastic', 'Wood', 'Paper'], 0, 'Iron is attracted by magnets.'],
-        ['Easy', 'A moving bicycle stops sooner when brakes are applied due to:', ['Friction', 'Gravity', 'Sunlight', 'Color'], 0, 'Brake pads create friction against the wheel/rim.']
+        ['Easy', 'The force that pulls objects toward the Earth is:', ['Gravity', 'Friction', 'Magnetism', 'Sound'], 0, 'Gravity pulls objects downward.'],
+        ['Medium', 'The force that opposes motion between two touching surfaces is:', ['Friction', 'Gravity', 'Light', 'Heat'], 0, 'Friction opposes motion.'],
+        ['Easy', 'Energy obtained from the Sun is called:', ['Solar energy', 'Sound energy', 'Magnetic energy', 'None'], 0, 'Solar energy comes from the Sun.'],
+        ['Medium', 'A seesaw works on the principle of a:', ['Lever', 'Battery', 'Thermometer', 'Compass'], 0, 'A lever pivots around a fulcrum.']
       ]),
 
-      // ================== GRADE 5 - SOCIAL STUDIES (URDU MEDIUM) - PECTAA SLOs ==================
+      // ================== GRADE 5 - SOCIAL STUDIES ==================
       ...mk('جماعت پنجم', 'sst', 'urdu', 'حکومت، جمہوریت اور شہری حقوق', 'PECTAA-SST-G5-01', [
-        ['Easy', 'پاکستان میں شہریوں کے نمائندوں کے انتخاب کا جمہوری طریقہ کیا ہے؟', ['ووٹ / انتخابات', 'قرعہ اندازی', 'زبردستی', 'کھیل'], 0, 'جمہوریت میں لوگ ووٹ کے ذریعے اپنے نمائندے منتخب کرتے ہیں۔'],
+        ['Easy', 'پاکستان میں شہریوں کے نمائندوں کے انتخاب کا جمہوری طریقہ کیا ہے؟', ['ووٹ / انتخابات', 'قرعہ اندازی', 'زبردستی', 'کھیل'], 0, 'جمہوریت میں لوگ ووٹ کے ذریعے نمائندے منتخب کرتے ہیں۔'],
         ['Easy', 'حکومت کے عام طور پر کتنے درجے ہوتے ہیں؟', ['مقامی، صوبائی اور وفاقی', 'صرف ایک', 'کوئی نہیں', 'صرف اسکول'], 0, 'مقامی، صوبائی اور وفاقی سطح پر نظام چلتا ہے۔'],
-        ['Medium', 'آئین (Constitution) کسی ملک کے لیے کیوں ضروری ہوتا ہے؟', ['قوانین، حقوق اور اختیارات کی وضاحت کے لیے', 'صرف کھیل کے لیے', 'موسم بدلنے کے لیے', 'سفر روکنے کے لیے'], 0, 'آئین سے ریاست اور شہریوں کے حقوق و فرائض متعین ہوتے ہیں۔'],
-        ['Easy', 'اظہارِ رائے کے حق کے ساتھ کون سی ذمہ داری جڑی ہے؟', ['سچائی، احترام اور دوسروں کے حقوق کا خیال', 'جھوٹ پھیلانا', 'نفرت بڑھانا', 'بدتمیزی'], 0, 'ہر حق کے ساتھ ایک ذمہ داری بھی ہوتی ہے۔'],
-        ['Medium', 'مقامی حکومت (Local Government) کا ایک اہم کام کیا ہے؟', ['محلے یا قصبے کی صفائی، پانی اور بنیادی سہولیات', 'فضائی سفر', 'سرحدی جنگ', 'سکہ ڈھالنا'], 0, 'مقامی ادارے روزمرہ شہری سہولیات اور مسائل پر کام کرتے ہیں۔'],
+        ['Medium', 'آئین (Constitution) کسی ملک کے لیے کیوں ضروری ہوتا ہے؟', ['قوانین اور حقوق کی وضاحت کے لیے', 'صرف کھیل کے لیے', 'موسم کے لیے', 'سفر کے لیے'], 0, 'آئین سے حقوق و فرائض متعین ہوتے ہیں۔'],
         ['Easy', 'قانون کی نظر میں تمام شہری کیسے ہونے چاہئیں؟', ['برابر', 'غیر مساوی', 'بغیر حقوق', 'بے بس'], 0, 'مساوات اور انصاف معاشرے کی بنیاد ہیں۔'],
-        ['Medium', 'رائے شماری یا ووٹ دیتے وقت کس بات کو مدنظر رکھنا چاہیے؟', ['اہلیت، دیانتداری اور عوامی بھلائی', 'لالچ', 'دباؤ', 'غفلت'], 0, 'سمجھداری سے کیا گیا انتخاب معاشرے کو بہتر بناتا ہے۔'],
-        ['Easy', 'اقلیتوں کے حقوق کا تحفظ کس کی ذمہ داری ہے؟', ['ریاست اور ہر شہری کی', 'کسی کی نہیں', 'صرف بچوں کی', 'صرف سیاحوں کی'], 0, 'ملک کے ہر شہری کو یکساں تحفظ اور احترام ملنا چاہیے۔'],
-        ['Medium', 'عوامی مسائل پر پرامن طریقے سے بات چیت اور حل تلاش کرنا کیا ہے؟', ['شہری شعور اور جمہوری رویہ', 'تخریب کاری', 'خاموشی', 'نقصان'], 0, 'پرامن مکالمہ مسائل کے حل کا بہترین ذریعہ ہے۔'],
-        ['Easy', 'ٹیکس ادا کرنے کا ایک فائدہ کیا ہے؟', ['اسکول، اسپتال اور سڑکوں جیسی سہولیات کی فراہمی', 'نقصان', 'صفائی کا خاتمہ', 'تعلیم بند ہونا'], 0, 'ٹیکس سے عوامی فلاح و بہبود کے منصوبے چلتے ہیں۔']
+        ['Easy', 'ٹیکس ادا کرنے کا ایک فائدہ کیا ہے؟', ['اسکول، اسپتال اور سڑکوں کی فراہمی', 'نقصان', 'صفائی کا خاتمہ', 'تعلیم بند ہونا'], 0, 'ٹیکس سے عوامی فلاح و بہبود کے منصوبے چلتے ہیں۔']
       ]),
-      ...mk('جماعت پنجم', 'sst', 'urdu', 'معاشیات، وسائل اور محفوظ ماحول', 'PECTAA-SST-G5-02', [
-        ['Easy', 'جو چیزیں یا خدمات بنائی یا بیچی جاتی ہیں انہیں کیا کہتے ہیں؟', ['اشیا اور خدمات (Goods & Services)', 'پتھر', 'ہوا', 'سایہ'], 0, 'معاشی سرگرمیوں میں اشیا کی پیداوار اور خدمات شامل ہوتی ہیں۔'],
-        ['Easy', 'اپنی آمدنی میں سے خرچ کے بعد بچائی گئی رقم کیا کہلاتی ہے؟', ['بچت (Savings)', 'قرض', 'خسارہ', 'کچرا'], 0, 'مستقبل اور ہنگامی ضرورت کے لیے بچت مفید ہوتی ہے۔'],
-        ['Medium', 'بجٹ (Budget) بنانے کا فائدہ کیا ہے؟', ['آمدنی اور اخراجات میں توازن رکھنا', 'بے جا خرچ کرنا', 'حساب بھول جانا', 'نقصان اٹھانا'], 0, 'بجٹ سے مالی نظم و ضبط آتا ہے۔'],
-        ['Easy', 'کسان گندم یا کپاس پیدا کرتا ہے، وہ کیا کہلاتا ہے؟', ['پیدا کرنے والا (Producer)', 'صارف', 'سیاح', 'ڈرائیور'], 0, 'جو چیز تیار یا پیدا کرے وہ پروڈیوسر ہے۔'],
-        ['Medium', 'جو شخص کسی چیز کو خرید کر استعمال کرتا ہے وہ کہلاتا ہے:', ['صارف (Consumer)', 'پروڈیوسر', 'دریا', 'معدن'], 0, 'خریدار یا استعمال کنندہ صارف کہلاتا ہے۔'],
-        ['Easy', 'قدرتی آفات (جیسے زلزلہ یا سیلاب) سے بچاؤ کی تیاری کو کہتے ہیں:', ['آفات سے نمٹنے کی تیاری (Disaster Preparedness)', 'غفلت', 'آلودگی', 'تاخیر'], 0, 'پیشگی تیاری اور آگاہی سے جانی و مالی نقصان کم ہوتا ہے۔'],
-        ['Medium', 'پلاسٹک کے متبادل کے طور پر کپڑے یا کاغذ کے تھیلے استعمال کرنے سے کیا ہوتا ہے؟', ['ماحولیاتی آلودگی کم ہوتی ہے', 'کچرا بڑھتا ہے', 'درخت کٹتے ہیں', 'پانی گندا ہوتا ہے'], 0, 'پلاسٹک کا کم استعمال ماحول کے لیے مفید ہے۔'],
-        ['Easy', 'بینک میں پیسے محفوظ رکھنے کا ایک فائدہ کیا ہے؟', ['محفوظ رہتے ہیں اور بچت کی عادت بنتی ہے', 'کھو جاتے ہیں', 'ٹوٹ جاتے ہیں', 'کوئی فائدہ نہیں'], 0, 'بینک محفوظ طریقے سے رقم رکھنے اور بچت میں مدد دیتے ہیں۔'],
-        ['Medium', 'ضرورت اور خواہش میں کیا فرق ہے؟', ['ضرورت بقا کے لیے لازم ہے جبکہ خواہش اضافی ہوتی ہے', 'دونوں ایک ہیں', 'خواہش لازمی ہے', 'ضرورت غیر اہم ہے'], 0, 'پانی اور خوراک بنیادی ضرورت ہیں، جب کہ مہنگا کھلونا خواہش ہو سکتی ہے۔'],
-        ['Easy', 'ماحول دوست عادات اپنانے سے کس کا فائدہ ہوتا ہے؟', ['انسان، جانوروں اور پوری زمین کا', 'صرف ایک شخص کا', 'کسی کا نہیں', 'صرف گاڑیوں کا'], 0, 'صاف ماحول سب کے لیے فائدہ مند ہے۔']
-      ]),
-
-      // ================== GRADE 5 - SOCIAL STUDIES (ENGLISH MEDIUM) - PECTAA SLOs ==================
-      ...mk('جماعت پنجم', 'sst', 'english', 'Governance, Democracy & Civic Rights', 'PECTAA-SST-G5-01', [
-        ['Easy', 'In a democracy, citizens choose their representatives through:', ['Voting / Elections', 'Chance coins', 'Force', 'Guesses'], 0, 'Elections allow citizens to participate in governance.'],
-        ['Easy', 'Key tiers of government typically include:', ['Local, provincial, and national levels', 'Only one person', 'No rules', 'Only playgrounds'], 0, 'Different tiers handle local and broader responsibilities.'],
-        ['Medium', 'A constitution sets out:', ['Fundamental rights, duties, and how government works', 'Sports scores', 'Weather forecasts', 'Shopping lists'], 0, 'It provides the basic legal framework of a country.'],
-        ['Easy', 'Freedom of expression comes with the responsibility to:', ['Speak truthfully and respect others', 'Spread false rumors', 'Harm others', 'Break laws'], 0, 'Rights and responsibilities go together.'],
-        ['Medium', 'Local government bodies commonly help manage:', ['Sanitation, clean water, and local services', 'Space travel', 'Ocean tides', 'Volcanoes'], 0, 'Local councils address community services and issues.'],
-        ['Easy', 'Equal treatment of all citizens under the law is called:', ['Equality / Justice', 'Bias', 'Favoritism', 'Neglect'], 0, 'Fairness and equality strengthen society.'],
-        ['Medium', 'Protecting the rights of minority communities shows:', ['Inclusive citizenship and fairness', 'Unfairness', 'Isolation', 'Hostility'], 0, 'Inclusive societies respect everyone’s rights.'],
-        ['Easy', 'Public taxes help fund services like:', ['Schools, hospitals, and roads', 'Trash heaps', 'Pollution', 'Floods'], 0, 'Public funds support community infrastructure.'],
-        ['Medium', 'Resolving public disagreements peacefully involves:', ['Dialogue, respect, and rules', 'Shouting', 'Vandalism', 'Refusal to listen'], 0, 'Peaceful problem-solving builds trust.'],
-        ['Easy', 'Being informed about community issues helps citizens make:', ['Wise decisions', 'Careless choices', 'Harmful habits', 'Delays'], 0, 'Awareness supports active and responsible citizenship.']
-      ]),
-      ...mk('جماعت پنجم', 'sst', 'english', 'Economics, Financial Literacy & Sustainability', 'PECTAA-SST-G5-02', [
-        ['Easy', 'Things made for sale and work done for others are:', ['Goods and services', 'Clouds and stars', 'Shadows', 'Echoes'], 0, 'Economies involve producing goods and offering services.'],
+      ...mk('جماعت پنجم', 'sst', 'english', 'Economics & Sustainability', 'PECTAA-SST-G5-02', [
         ['Easy', 'Money kept aside and not spent right away is called:', ['Savings', 'Loss', 'Waste', 'Debt'], 0, 'Saving helps prepare for future needs.'],
-        ['Medium', 'A simple budget helps a person or family:', ['Plan income and expenses wisely', 'Spend without limit', 'Lose track of money', 'Waste resources'], 0, 'Budgeting balances earning and spending.'],
-        ['Easy', 'A farmer growing crops such as wheat or cotton is a:', ['Producer', 'Consumer', 'Cloud', 'Shadow'], 0, 'Producers make or grow goods.'],
-        ['Medium', 'A person who buys and uses goods or services is a:', ['Consumer', 'Producer', 'Mountain', 'River'], 0, 'Consumers purchase and use goods/services.'],
-        ['Easy', 'Planning ahead for floods or earthquakes is part of:', ['Disaster preparedness', 'Carelessness', 'Pollution', 'Ignoring safety'], 0, 'Preparedness reduces harm during emergencies.'],
-        ['Medium', 'Using reusable bags instead of single-use plastic bags helps:', ['Reduce plastic waste and pollution', 'Increase litter', 'Harm rivers', 'Waste cloth'], 0, 'Reusing bags lowers waste in the environment.'],
-        ['Easy', 'A basic need is something required for:', ['Survival and well-being', 'Decoration only', 'Entertainment only', 'Waste'], 0, 'Clean water, food, and shelter are basic needs.'],
-        ['Medium', 'A want is something:', ['Desired but not strictly needed for survival', 'Required every second', 'Always free', 'Always harmful'], 0, 'Distinguishing needs from wants helps smart choices.'],
-        ['Easy', 'Sustainable habits protect nature for:', ['Present and future generations', 'Nobody', 'Pollution only', 'Waste only'], 0, 'Sustainability keeps resources usable over time.']
+        ['Medium', 'A simple budget helps a family:', ['Plan income and expenses wisely', 'Spend without limit', 'Lose money', 'Waste resources'], 0, 'Budgeting balances earning and spending.'],
+        ['Easy', 'A farmer growing wheat or cotton is a:', ['Producer', 'Consumer', 'Cloud', 'Shadow'], 0, 'Producers grow or make goods.'],
+        ['Medium', 'A person who buys and uses goods or services is a:', ['Consumer', 'Producer', 'Mountain', 'River'], 0, 'Consumers purchase and use goods.'],
+        ['Easy', 'A basic need is something required for:', ['Survival and well-being', 'Decoration only', 'Waste', 'None'], 0, 'Food, water, and shelter are basic needs.']
       ])
     ];
 
@@ -785,11 +757,11 @@
         card.className = `subject-card ${state.selectedSubject === sub.id ? 'selected' : ''}`;
         card.onclick = () => { state.selectedSubject = sub.id; state.selectedSlo = 'ALL'; renderHomeSelectors(); };
         card.innerHTML = `
-          <div style="display:flex; justify-content:space-between; align-items:center;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
             <strong>${sub.ur} (${sub.en})</strong>
             <span class="badge">${count} سوالات</span>
           </div>
-          <p style="font-size:0.84rem; color:var(--muted); margin-top:6px;">${sub.desc}</p>
+          <p style="font-size:0.82rem; color:var(--muted); margin-top:6px;">${sub.desc}</p>
         `;
         cardsBox.appendChild(card);
       });
@@ -1131,7 +1103,7 @@
 
     function exportBackupJson() {
       const blob = new Blob([JSON.stringify({ questions: getQuestions(), results: getResults() }, null, 2)], { type: 'application/json' });
-      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'uks-pectaa-sci-sst-backup.json'; a.click();
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'uks-pectaa-all5-backup.json'; a.click();
     }
 
     function resetAllData() {
